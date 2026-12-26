@@ -10,7 +10,6 @@
   "70f8bb9a8a": "Accueil",
   "9db108ba6b": "Politique de confidentialité",
   "52a16a943e": "Comment TubeBook collecte, utilise et protège vos informations lorsque vous utilisez notre site web et nos applications.",
-  "307fa504be": "Dernière mise à jour : 25 août 2026",
   "f5cbdf6bfb": "Sommaire",
   "ca195d50ca": "Informations que nous collectons",
   "98a72067ee": "Utilisation des informations",
@@ -89,8 +88,9 @@
   "d3dc068a67": "<strong>Serper</strong> — résultats de recherche Google, pour trouver des articles sources candidats.",
   "c9e3dd8282": "Pour signaler les risques potentiels de propriété intellectuelle, le <strong>titre, le sous-titre, la description, les mots-clés, les catégories et les titres de chapitres</strong> de votre livre sont envoyés aux mêmes fournisseurs d'IA décrits ci-dessus. Le texte du corps de vos chapitres ne l'est pas.",
   "b05d9a5c25": "Nous n'envoyons <strong>pas</strong> quoi que ce soit à un service de registre des marques. Lorsque la vérification nomme une marque, TubeBook vous montre un lien vers le registre public ; le suivre est votre choix, et la requête est effectuée par votre navigateur plutôt que par nous.",
-  "2664f5bcb4": "Les ebooks générés sont conservés pendant <strong>30 jours</strong>, puis archivés/supprimés. Téléchargez tout ce que vous souhaitez conserver.",
-  "3be47189bc": "La narration d'audiobook &mdash; les masters sans perte et tout ce qui en est dérivé &mdash; est supprimée selon la <strong>même horloge de 30 jours</strong> que le livre auquel elle appartient. L'audio n'est pas conservé plus longtemps que l'ebook.",
   "d9a0394f1a": "Les résultats de recherche de sujet sont mis en cache pendant <strong>14 jours</strong>, après quoi la même niche est recherchée à nouveau. L'enregistrement de vos propres recherches passées reste disponible sur votre compte jusqu'à la suppression de votre compte.",
-  "9a0da03cef": "Calculateur KDP"
+  "9a0da03cef": "Calculateur KDP",
+  "452dbe6cf0": "La narration d'audiobook &mdash; les masters sans perte et tout ce qui en est dérivé &mdash; est conservée et supprimée <strong>en même temps que le livre</strong> auquel elle appartient. L'audio n'est pas conservé plus longtemps que l'ebook.",
+  "41cd147702": "Dernière mise à jour : 26 décembre 2026",
+  "8893e12a00": "Les ebooks générés sont conservés <strong>jusqu'à ce que vous les supprimiez</strong>, ou jusqu'à la suppression de votre compte. Supprimer un livre dans l'application supprime aussi ses fichiers de notre stockage."
 }

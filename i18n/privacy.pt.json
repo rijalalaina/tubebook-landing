@@ -10,7 +10,6 @@
   "70f8bb9a8a": "Início",
   "9db108ba6b": "Política de Privacidade",
   "52a16a943e": "Como a TubeBook coleta, usa e protege suas informações quando você usa nosso site e aplicativos.",
-  "307fa504be": "Última atualização: 25 de agosto de 2026",
   "f5cbdf6bfb": "Conteúdo",
   "ca195d50ca": "Informações que coletamos",
   "98a72067ee": "Como usamos as informações",
@@ -89,8 +88,9 @@
   "d3dc068a67": "<strong>Serper</strong> — resultados de pesquisa do Google, para encontrar artigos de origem candidatos.",
   "c9e3dd8282": "Para sinalizar possíveis riscos de propriedade intelectual, o <strong>título, subtítulo, descrição, palavras-chave, categorias e títulos de capítulos</strong> do seu livro são enviados aos mesmos provedores de IA descritos acima. O texto do corpo dos seus capítulos não é.",
   "b05d9a5c25": "Nós <strong>não</strong> enviamos nada a um serviço de registro de marcas. Quando a verificação menciona uma marca, a TubeBook mostra um link para o registro público; segui-lo é sua escolha, e a solicitação é feita pelo seu navegador, não por nós.",
-  "2664f5bcb4": "Ebooks gerados são retidos por <strong>30 dias</strong> e depois arquivados/excluídos. Baixe tudo o que quiser manter.",
-  "3be47189bc": "Narração de audiolivro &mdash; os masters sem perda e tudo o que for construído a partir deles &mdash; é excluída no <strong>mesmo prazo de 30 dias</strong> do livro a que pertence. O áudio não é mantido por mais tempo que o ebook.",
   "d9a0394f1a": "Os resultados da pesquisa de tópico são armazenados em cache por <strong>14 dias</strong>, após os quais o mesmo nicho é pesquisado novamente. O registro armazenado de suas próprias pesquisas anteriores permanece disponível na sua conta até que você a exclua.",
-  "9a0da03cef": "Calculadora KDP"
+  "9a0da03cef": "Calculadora KDP",
+  "452dbe6cf0": "Narração de audiolivro &mdash; os masters sem perda e tudo o que for construído a partir deles &mdash; é mantida e excluída <strong>junto com o livro</strong> a que pertence. O áudio não é mantido por mais tempo que o ebook.",
+  "41cd147702": "Última atualização: 26 de dezembro de 2026",
+  "8893e12a00": "Ebooks gerados são mantidos <strong>até você apagá-los</strong> ou até sua conta ser excluída. Apagar um livro no aplicativo também apaga os arquivos dele do nosso armazenamento."
 }

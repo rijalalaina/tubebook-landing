@@ -172,7 +172,6 @@
   "d47387b5df": "Narrateurs masculins et féminins dans 10 langues",
   "fc37b48b74": "Un fichier par partie, ou combinez les parties de votre choix en un seul fichier",
   "0363511230": "Pack de distribution &mdash; masters 192 kbps, couverture carrée, échantillon de vente au détail",
-  "66a50b608b": "Masters WAV sans perte, téléchargeables par chapitre pendant 30 jours",
   "df930f2b8f": "Deuxième fournisseur de narration en attente",
   "5411c230dd": "Commencer avec Pro Audio",
   "41b634ed24": "Options supplémentaires",
@@ -220,7 +219,6 @@
   "71566a609b": "Dois-je partir d'une vidéo ?",
   "03c96754ea": "Non. Un livre peut être construit à partir d'articles web, de documents Word, de présentations PowerPoint et de PDF ainsi que de vidéos, et vous pouvez les mélanger dans un seul livre. Si vous n'avez aucun sujet, commencez par les tableaux de tendances et la recherche de sujet — ils montrent ce que les gens recherchent réellement avant que vous engagiez des crédits pour écrire quoi que ce soit.",
   "fdd0c1d608": "Combien de temps mes livres sont-ils conservés ?",
-  "7b8bc36943": "Les fichiers restent 30 jours, avec un compte à rebours sur chaque carte du tableau de bord, puis les actifs sont supprimés tandis que l'enregistrement du livre reste dans votre compte. La narration du livre audio expire sur la même horloge que le livre auquel elle appartient. Téléchargez tout ce que vous voulez conserver — rien ne vous empêche de le télécharger à nouveau aussi souvent que vous le souhaitez dans cette fenêtre.",
   "0a69b3d975": "Le plan gratuit est-il vraiment gratuit ?",
   "69253de080": "Dois-je savoir quel type de livre je veux ?",
   "85e15b9b2c": "Non — c'est à cela que servent les modèles. Choisissez parmi douze types (guide pratique, plan de 7 jours, cahier d'exercices, lecture quotidienne, études de cas, guide de terrain, manuel de référence et plus) et la longueur, le ton et la structure des chapitres sont définis pour vous. Ce n'est pas juste une étiquette : un guide de terrain construit chaque chapitre à partir des trois mêmes temps, une lecture quotidienne rend chaque entrée autonome, un cahier d'exercices donne plus d'espace à vos exercices qu'à l'explication. Tout ce qu'un modèle définit est un contrôle que vous pouvez toujours modifier, et le sauter entièrement est acceptable.",
@@ -349,5 +347,7 @@
   "e81e3ef25c": "<sup>$</sup>79",
   "4c25f8b395": "Tarif fondateur 49 $/an pour les 100 premiers",
   "fcdb72c765": "<sup>$</sup>129",
-  "d35f00df1c": "Tarif fondateur 99 $/an pour les 100 premiers"
+  "d35f00df1c": "Tarif fondateur 99 $/an pour les 100 premiers",
+  "598dd4d8a7": "Masters WAV sans perte, téléchargeables par chapitre",
+  "14f2329bf6": "Jusqu'à ce que vous les supprimiez. Chaque fichier reste dans votre compte : l'ebook, la couverture, les fichiers du livre broché et le livre audio s'il y en a un. Revenez quand vous voulez pour les télécharger à nouveau ou modifier le livre."
 }

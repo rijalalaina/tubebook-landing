@@ -171,7 +171,6 @@
   "d47387b5df": "Narradores masculinos y femeninos en 10 idiomas",
   "fc37b48b74": "Un archivo por parte, o combina las partes que elijas en un solo archivo",
   "0363511230": "Paquete de distribución &mdash; masters de 192 kbps, portada cuadrada, muestra para tiendas",
-  "66a50b608b": "Masters WAV sin pérdida, descargables por capítulo durante 30 días",
   "df930f2b8f": "Segundo proveedor de narración en espera",
   "5411c230dd": "Empezar con Pro Audio",
   "41b634ed24": "Complementos",
@@ -219,7 +218,6 @@
   "71566a609b": "¿Tengo que empezar con un video?",
   "03c96754ea": "No. Un libro se puede construir a partir de artículos web, documentos de Word, presentaciones de PowerPoint y PDFs, además de videos, y puedes mezclarlos en un solo libro. Si no tienes ningún tema, empieza con los paneles de tendencias y la investigación de temas: muestran lo que la gente realmente busca antes de que comprometas créditos para escribir algo.",
   "fdd0c1d608": "¿Cuánto tiempo se conservan mis libros?",
-  "7b8bc36943": "Los archivos se guardan durante 30 días, con una cuenta regresiva en cada tarjeta del panel, luego se eliminan los activos mientras el registro del libro permanece en tu cuenta. La narración del audiolibro caduca en el mismo plazo que el libro al que pertenece. Descarga lo que quieras conservar; nada te impide volver a descargarlo tantas veces como quieras dentro del período.",
   "0a69b3d975": "¿El plan gratuito es realmente gratis?",
   "69253de080": "¿Tengo que saber qué tipo de libro quiero?",
   "85e15b9b2c": "No, para eso están las plantillas. Elige entre doce tipos (guía práctica, plan de 7 días, cuaderno de trabajo, lectura diaria, casos de estudio, guía de campo, manual de referencia y más) y la extensión, el tono y la estructura de capítulos se establecen por ti. No es solo una etiqueta: una guía de campo construye cada capítulo con los mismos tres compases, una lectura diaria hace que cada entrada sea independiente, un cuaderno de trabajo da más espacio a tus ejercicios que a la explicación. Todo lo que establece una plantilla es un control que aún puedes cambiar, y omitirlo por completo está bien.",
@@ -349,5 +347,7 @@
   "e81e3ef25c": "<sup>$</sup>79",
   "4c25f8b395": "Precio de fundador $49/año para los primeros 100",
   "fcdb72c765": "<sup>$</sup>129",
-  "d35f00df1c": "Precio de fundador $99/año para los primeros 100"
+  "d35f00df1c": "Precio de fundador $99/año para los primeros 100",
+  "598dd4d8a7": "Masters WAV sin pérdida, descargables por capítulo",
+  "14f2329bf6": "Hasta que tú los elimines. Todos los archivos se quedan en tu cuenta: el ebook, la portada, los archivos de la edición en papel y el audiolibro, si lo hay. Vuelve cuando quieras para descargarlos de nuevo o cambiar el libro."
 }

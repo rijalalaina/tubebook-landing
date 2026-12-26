@@ -179,7 +179,6 @@
   "d47387b5df": "Narradores masculinos e femininos em 10 idiomas",
   "fc37b48b74": "Um arquivo por parte, ou combine as partes escolhidas em um único arquivo",
   "0363511230": "Pacote de distribuição &mdash; masters em 192 kbps, capa quadrada, amostra para varejo",
-  "66a50b608b": "Masters WAV sem perda, download por capítulo por 30 dias",
   "df930f2b8f": "Segundo provedor de narração em espera",
   "5411c230dd": "Começar Pro Audio",
   "41b634ed24": "Extras",
@@ -227,7 +226,6 @@
   "71566a609b": "Preciso começar de um vídeo?",
   "03c96754ea": "Não. Um livro pode ser construído a partir de artigos da web, documentos do Word, apresentações do PowerPoint e PDFs, além de vídeos, e você pode misturá-los em um livro. Se você não tem nenhum tópico, comece pelos quadros de tendências e pesquisa de tópicos — eles mostram o que as pessoas realmente procuram antes de você comprometer créditos para escrever qualquer coisa.",
   "fdd0c1d608": "Por quanto tempo meus livros são mantidos?",
-  "7b8bc36943": "Os arquivos ficam por 30 dias, com uma contagem regressiva em cada cartão do painel, depois os ativos são excluídos enquanto o registro do livro permanece na sua conta. A narração do audiolivro expira no mesmo prazo do livro a que pertence. Baixe o que quiser manter — nada impede que você baixe novamente quantas vezes quiser dentro do prazo.",
   "0a69b3d975": "O plano gratuito é realmente gratuito?",
   "69253de080": "Preciso saber que tipo de livro quero?",
   "85e15b9b2c": "Não — é para isso que servem os modelos. Escolha entre doze tipos (guia prático, plano de 7 dias, livro de exercícios, leitura diária, estudos de caso, guia de campo, manual de referência e mais) e o tamanho, tom e estrutura de capítulos são definidos para você. Não é apenas um rótulo: um guia de campo constrói cada capítulo com os mesmos três ritmos, uma leitura diária faz cada entrada ser independente, um livro de exercícios dá mais espaço aos seus exercícios do que à explicação. Tudo o que um modelo define é um controle que você ainda pode alterar, e pular tudo isso também é permitido.",
@@ -349,5 +347,7 @@
   "e81e3ef25c": "<sup>$</sup>79",
   "4c25f8b395": "Preço de fundador $49/ano para os primeiros 100",
   "fcdb72c765": "<sup>$</sup>129",
-  "d35f00df1c": "Preço de fundador $99/ano para os primeiros 100"
+  "d35f00df1c": "Preço de fundador $99/ano para os primeiros 100",
+  "598dd4d8a7": "Masters WAV sem perda, download por capítulo",
+  "14f2329bf6": "Até você apagá-los. Todos os arquivos ficam na sua conta: o ebook, a capa, os arquivos do livro impresso e o audiolivro, se houver. Volte quando quiser para baixá-los de novo ou mudar o livro."
 }

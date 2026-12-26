@@ -179,7 +179,6 @@
   "04628d2ef2": "≈ 3 kommerzielle Hörbücher mit der Premium-Stimme oder 7 mit Standard",
   "d47387b5df": "Männliche und weibliche Sprecher in 10 Sprachen",
   "fc37b48b74": "Eine Datei pro Teil oder kombinieren Sie die gewählten Teile zu einer Datei",
-  "66a50b608b": "Verlustfreie WAV-Master, pro Kapitel 30 Tage lang herunterladbar",
   "df930f2b8f": "Zweiter Sprecher-Anbieter in Bereitschaft",
   "5411c230dd": "Pro Audio starten",
   "41b634ed24": "Zusatzoptionen",
@@ -227,7 +226,6 @@
   "71566a609b": "Muss ich mit einem Video beginnen?",
   "03c96754ea": "Nein. Ein Buch kann aus Webartikeln, Word-Dokumenten, PowerPoint-Präsentationen und PDFs sowie Videos erstellt werden, und Sie können sie in einem Buch mischen. Wenn Sie gar kein Thema haben, beginnen Sie stattdessen mit den Trend-Boards und der Themenrecherche – sie zeigen, wonach Menschen tatsächlich suchen, bevor Sie Credits für das Schreiben ausgeben.",
   "fdd0c1d608": "Wie lange werden meine Bücher aufbewahrt?",
-  "7b8bc36943": "Dateien bleiben 30 Tage lang gespeichert, mit einem Countdown auf jeder Dashboard-Karte, dann werden die Assets gelöscht, während der Datensatz des Buches in Ihrem Konto erhalten bleibt. Die Hörbuch-Vertonung verfällt nach demselben Zeitraum wie das zugehörige Buch. Laden Sie alles herunter, was Sie behalten möchten – es spricht nichts dagegen, es innerhalb des Zeitfensters so oft wie nötig erneut herunterzuladen.",
   "0a69b3d975": "Ist der kostenlose Plan wirklich kostenlos?",
   "69253de080": "Muss ich wissen, welche Art von Buch ich möchte?",
   "85e15b9b2c": "Nein – dafür gibt es die Vorlagen. Wählen Sie aus zwölf Arten (Anleitung, 7-Tage-Plan, Arbeitsbuch, Tageslektüre, Fallstudien, Feldführer, Nachschlagewerk und mehr) und Länge, Ton und Kapitelstruktur werden für Sie festgelegt. Es ist nicht nur ein Etikett: Ein Feldführer baut jedes Kapitel aus denselben drei Schlägen auf, ein Tagesleser macht jeden Eintrag eigenständig, ein Arbeitsbuch gibt Ihren Übungen mehr Raum als der Erklärung. Alles, was eine Vorlage festlegt, ist ein Steuerelement, das Sie ändern können, und es ganz zu überspringen ist in Ordnung.",
@@ -349,5 +347,7 @@
   "e81e3ef25c": "<sup>$</sup>79",
   "4c25f8b395": "Gründerpreis $49/Jahr für die ersten 100",
   "fcdb72c765": "<sup>$</sup>129",
-  "d35f00df1c": "Gründerpreis $99/Jahr für die ersten 100"
+  "d35f00df1c": "Gründerpreis $99/Jahr für die ersten 100",
+  "598dd4d8a7": "Verlustfreie WAV-Master, pro Kapitel herunterladbar",
+  "14f2329bf6": "Bis Sie sie löschen. Jede Datei bleibt in Ihrem Konto: das E-Book, das Cover, die Taschenbuchdateien und jedes Hörbuch. Kommen Sie jederzeit zurück, um sie erneut herunterzuladen oder das Buch zu ändern."
 }

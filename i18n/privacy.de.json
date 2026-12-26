@@ -10,7 +10,6 @@
   "70f8bb9a8a": "Start",
   "9db108ba6b": "Datenschutzerklärung",
   "52a16a943e": "Wie TubeBook Ihre Informationen erhebt, verwendet und schützt, wenn Sie unsere Website und Anwendungen nutzen.",
-  "307fa504be": "Zuletzt aktualisiert: 25. August 2026",
   "f5cbdf6bfb": "Inhalt",
   "ca195d50ca": "Welche Daten wir erheben",
   "98a72067ee": "Wie wir Daten verwenden",
@@ -89,8 +88,9 @@
   "d3dc068a67": "<strong>Serper</strong> – Google-Suchergebnisse, um Kandidaten-Quellartikel zu finden.",
   "c9e3dd8282": "Um mögliche Risiken in Bezug auf geistiges Eigentum zu kennzeichnen, werden der <strong>Titel, Untertitel, die Beschreibung, Schlüsselwörter, Kategorien und Kapitelüberschriften</strong> Ihres Buches an dieselben KI-Anbieter gesendet, die oben beschrieben wurden. Der Fließtext Ihrer Kapitel wird nicht gesendet.",
   "b05d9a5c25": "Wir senden <strong>nichts</strong> an einen Markenregister-Dienst. Wenn die Prüfung eine Marke nennt, zeigt TubeBook Ihnen einen Link zum öffentlichen Register; das Folgen ist Ihre Wahl, und die Anfrage wird von Ihrem Browser gestellt, nicht von uns.",
-  "2664f5bcb4": "Generierte ebooks werden <strong>30 Tage</strong> lang aufbewahrt und dann archiviert/gelöscht. Laden Sie alles herunter, was Sie behalten möchten.",
-  "3be47189bc": "Hörbuch-Narration &mdash; die verlustfreien Master und alles, was daraus erstellt wurde &mdash; wird nach dem <strong>gleichen 30-Tage-Zeitraum</strong> gelöscht wie das zugehörige Buch. Audio wird nicht länger aufbewahrt als das ebook.",
   "d9a0394f1a": "Topic-Rechercheergebnisse werden <strong>14 Tage</strong> lang zwischengespeichert, danach wird dieselbe Nische neu recherchiert. Der gespeicherte Datensatz Ihrer eigenen früheren Suchen bleibt in Ihrem Konto verfügbar, bis Sie Ihr Konto löschen.",
-  "9a0da03cef": "KDP-Rechner"
+  "9a0da03cef": "KDP-Rechner",
+  "452dbe6cf0": "Hörbuch-Narration &mdash; die verlustfreien Master und alles, was daraus erstellt wurde &mdash; wird <strong>zusammen mit dem zugehörigen Buch</strong> aufbewahrt und gelöscht. Audio wird nicht länger aufbewahrt als das ebook.",
+  "41cd147702": "Zuletzt aktualisiert: 26. Dezember 2026",
+  "8893e12a00": "Generierte ebooks werden aufbewahrt, <strong>bis Sie sie löschen</strong> oder bis Ihr Konto gelöscht wird. Wenn Sie ein Buch in der App löschen, werden auch seine Dateien aus unserem Speicher gelöscht."
 }

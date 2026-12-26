@@ -10,7 +10,6 @@
   "70f8bb9a8a": "Inicio",
   "9db108ba6b": "Política de Privacidad",
   "52a16a943e": "Cómo TubeBook recopila, utiliza y protege tu información cuando usas nuestro sitio web y aplicaciones.",
-  "307fa504be": "Última actualización: 25 de agosto de 2026",
   "f5cbdf6bfb": "Contenido",
   "ca195d50ca": "Información que recopilamos",
   "98a72067ee": "Cómo usamos la información",
@@ -89,8 +88,9 @@
   "d3dc068a67": "<strong>Serper</strong> — resultados de búsqueda de Google, para encontrar artículos fuente candidatos.",
   "c9e3dd8282": "Para señalar posibles riesgos de propiedad intelectual, el <strong>título, subtítulo, descripción, palabras clave, categorías y encabezados de capítulos</strong> de tu libro se envían a los mismos proveedores de IA descritos anteriormente. El texto del cuerpo de tus capítulos no se envía.",
   "b05d9a5c25": "No enviamos <strong>nada</strong> a un servicio de registro de marcas. Cuando la verificación menciona una marca, TubeBook te muestra un enlace al registro público; seguirlo es tu elección, y la solicitud la realiza tu navegador, no nosotros.",
-  "2664f5bcb4": "Los ebooks generados se conservan durante <strong>30 días</strong> y luego se archivan/eliminan. Descarga todo lo que quieras conservar.",
-  "3be47189bc": "La narración del audiolibro &mdash; las masters sin pérdida y todo lo que se construye a partir de ellas &mdash; se elimina en el <strong>mismo plazo de 30 días</strong> que el libro al que pertenece. El audio no se conserva más tiempo que el ebook.",
   "d9a0394f1a": "Los resultados de la investigación de temas se almacenan en caché durante <strong>14 días</strong>, después de los cuales el mismo nicho se investiga de nuevo. El registro almacenado de tus propias búsquedas pasadas permanece disponible en tu cuenta hasta que elimines tu cuenta.",
-  "9a0da03cef": "Calculadora KDP"
+  "9a0da03cef": "Calculadora KDP",
+  "452dbe6cf0": "La narración del audiolibro &mdash; las masters sin pérdida y todo lo que se construye a partir de ellas &mdash; se conserva y se elimina <strong>junto con el libro</strong> al que pertenece. El audio no se conserva más tiempo que el ebook.",
+  "41cd147702": "Última actualización: 26 de diciembre de 2026",
+  "8893e12a00": "Los ebooks generados se conservan <strong>hasta que los elimines</strong>, o hasta que se elimine tu cuenta. Al eliminar un libro en la aplicación también se eliminan sus archivos de nuestro almacenamiento."
 }

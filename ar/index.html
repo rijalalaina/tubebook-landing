@@ -269,9 +269,10 @@ footer{background:var(--bg2);border-top:0.5mm solid var(--amber);padding:3.5rem 
 .fade-in-up.visible{opacity:1;transform:translateY(0);}
 
 /* RESPONSIVE */
+.samples-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:2rem;max-width:1000px;margin:3rem auto 0;}.sample-card{display:flex;flex-direction:column;text-decoration:none;color:var(--text);}.sample-card img{width:100%;height:auto;border-radius:10px;box-shadow:0 18px 40px rgba(0,0,0,0.35);transition:transform 0.2s;}.sample-card:hover img,.sample-card:focus-visible img{transform:translateY(-4px);}.sample-card strong{display:block;margin-top:1.2rem;font-size:1.05rem;line-height:1.35;}.sample-card small{display:block;margin-top:0.4rem;color:var(--muted2);font-size:0.88rem;}.samples-more{text-align:center;margin-top:2.5rem;}
 @media(max-width:1400px){.steps-grid{grid-template-columns:repeat(3,1fr);}.step-card.step-wide{grid-column:auto;}.pricing-grid{grid-template-columns:repeat(2,1fr);}}
 @media(max-width:1000px){.steps-grid{grid-template-columns:1fr 1fr;}.fidelity-grid{grid-template-columns:1fr;}.styles-layout{grid-template-columns:1fr;gap:2.5rem;}.analysis-layout{grid-template-columns:1fr;gap:2.5rem;}.features-grid{grid-template-columns:1fr 1fr;}.testi-grid{grid-template-columns:1fr;}.pricing-grid{grid-template-columns:1fr;}}
-@media(max-width:760px){nav{padding:1rem 1.5rem;}.nav-links{display:none;}section{padding:4.5rem 1.5rem;}.logos-section{padding:2rem 1.5rem;}.steps-grid{grid-template-columns:1fr;}.features-grid{grid-template-columns:1fr;}footer{padding:2.5rem 1.5rem;}}
+@media(max-width:760px){nav{padding:1rem 1.5rem;}.nav-links{display:none;}section{padding:4.5rem 1.5rem;}.logos-section{padding:2rem 1.5rem;}.steps-grid{grid-template-columns:1fr;}.features-grid{grid-template-columns:1fr;}.samples-grid{grid-template-columns:1fr;max-width:300px;}footer{padding:2.5rem 1.5rem;}}
 
     .faq-section { padding: 6rem 4rem; background: var(--bg2); }
     .faq-inner { max-width: 820px; margin: 0 auto; }
@@ -324,6 +325,7 @@ footer{background:var(--bg2);border-top:0.5mm solid var(--amber);padding:3.5rem 
   <div class="nav-links">
     <a href="#how-it-works">كيف يعمل</a>
     <a href="#fidelity">أوضاع الدقة</a>
+    <a href="#samples">كتب نموذجية</a>
     <a href="#features">الميزات</a>
     <a href="#pricing">الأسعار</a>
     <a href="#faq">الأسئلة الشائعة</a>
@@ -452,6 +454,30 @@ footer{background:var(--bg2);border-top:0.5mm solid var(--amber);padding:3.5rem 
       </div>
     </div>
   </div>
+</section>
+
+<!-- SAMPLE BOOKS -->
+<section id="samples">
+  <div style="text-align:center;" class="fade-in-up">
+    <span class="section-label">كتب نموذجية</span>
+    <h2 class="section-title">شاهد النتيجة</h2>
+    <p class="section-sub" style="margin-left:auto;margin-right:auto;">ثلاثة كتب مكتملة، كل منها بجانب الفيديو الذي صُنع منه. اقرأ فصلًا أو نزّل الكتاب كاملًا. لا حاجة إلى حساب.</p>
+  </div>
+  <div class="samples-grid fade-in-up">
+      <a class="sample-card" href="https://app.tubebook.org/samples/teach-yourself-anything">
+        <img src="/assets/samples/teach-yourself-anything.jpg" width="403" height="600" loading="lazy" alt="">
+        <strong>Teach Yourself Anything</strong> <small>بالإنجليزية. أداة جذب عملاء، 37 صفحة، من فيديو واحد</small>
+      </a>
+      <a class="sample-card" href="https://app.tubebook.org/samples/food-gardeners-playbook">
+        <img src="/assets/samples/food-gardeners-playbook.jpg" width="403" height="600" loading="lazy" alt="">
+        <strong>The First-Time Food Gardener’s Playbook</strong> <small>بالإنجليزية. كتاب قصير، 72 صفحة، من فيديوهين</small>
+      </a>
+      <a class="sample-card" href="https://app.tubebook.org/samples/parler-avec-eloquence">
+        <img src="/assets/samples/parler-avec-eloquence.jpg" width="403" height="600" loading="lazy" alt="">
+        <strong lang="fr">Parler avec éloquence, ça s'apprend</strong> <small>بالفرنسية. كتاب قصير، 71 صفحة، من فيديوهين</small>
+      </a>
+  </div>
+  <p class="samples-more"><a href="https://app.tubebook.org/samples" class="btn-secondary">اقرأ الكتب النموذجية</a></p>
 </section>
 
 <!-- FIDELITY MODES -->
@@ -689,8 +715,8 @@ footer{background:var(--bg2);border-top:0.5mm solid var(--amber);padding:3.5rem 
       </div>
       <div class="feat-card">
         <div class="feat-icon green"><svg viewBox="0 0 24 24"><path d="M2 12h20"/><path d="M12 2a15 15 0 010 20 15 15 0 010-20z"/><circle cx="12" cy="12" r="10"/></svg></div>
-        <h3>سبع لغات <span class="feat-new">جديد</span></h3>
-        <p>سبع لغات إجمالاً: نسختك الإنجليزية الأصلية بالإضافة إلى الفرنسية والإسبانية والألمانية والبرتغالية والإيطالية والهولندية. كل واحدة تصبح <strong>كتابًا خاصًا بها</strong> — وهو ما تحتاجه أمازون، لأن كل لغة هي قائمة منفصلة. يُعاد استخدام فن الغلاف والرسوم التوضيحية، ويُبحث عن الكلمات المفتاحية من جديد لتلك السوق، لذا تكلف الطبعة الثانية حوالي 40% من الأولى. <strong>يمكن سرد كل واحدة منها أيضًا</strong>، ذكرًا أو أنثى، لذا يمكن أن تصدر الطبعة المترجمة ككتاب صوتي تمامًا مثل الأصل.</p>
+        <h3>اثنتا عشرة لغة <span class="feat-new">جديد</span></h3>
+        <p>الإنجليزية والفرنسية والإسبانية والبرتغالية والألمانية والإيطالية والهولندية والروسية والكورية والعربية والصينية بكتابتيها. كل واحدة تصبح <strong>كتابًا خاصًا بها</strong> — وهو ما تحتاجه أمازون، لأن كل لغة هي قائمة منفصلة. يُعاد استخدام فن الغلاف والرسوم التوضيحية، ويُبحث عن الكلمات المفتاحية من جديد لتلك السوق، لذا تكلف الطبعة الثانية حوالي 40% من الأولى. <strong>يمكن أيضًا سرد عشر لغات</strong>، بصوت رجل أو امرأة، لذا يمكن أن تصدر الطبعة المترجمة ككتاب صوتي مثل الأصل. لا يمكن سرد الروسية والعربية بعد.</p>
       </div>
       <div class="feat-card">
         <div class="feat-icon blue"><svg viewBox="0 0 24 24"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0110 0v4"/></svg></div>
@@ -965,7 +991,7 @@ footer{background:var(--bg2);border-top:0.5mm solid var(--amber);padding:3.5rem 
       </details>
       <details class="faq-item">
         <summary>ما اللغات التي يمكنني النشر والسرد بها؟</summary>
-        <div class="faq-a"><p>يمكنك النشر بـ<strong>سبع</strong> لغات — الإنجليزية، الفرنسية، الإسبانية، البرتغالية، الألمانية، الإيطالية والهولندية — وتصبح كل ترجمة كتابًا مستقلًا، وهو ما تحتاجه أمازون، لأن كل لغة قائمة منفصلة. السرد يغطي <strong>كل تلك اللغات السبع بالإضافة إلى الصينية واليابانية والكورية</strong> — عشر لغات إجمالًا، مع راوٍ وراوية لكل لغة. كل إصدار يمكنك نشره، يمكنك أيضًا تحويله إلى كتاب صوتي.</p></div>
+        <div class="faq-a"><p>يمكنك النشر بـ<strong>اثنتي عشرة</strong> لغة — الإنجليزية، الفرنسية، الإسبانية، البرتغالية، الألمانية، الإيطالية، الهولندية، الروسية، الكورية، العربية، والصينية المبسطة والتقليدية — وتصبح كل ترجمة كتابًا مستقلًا، وهو ما تحتاجه أمازون، لأن كل لغة قائمة منفصلة. السرد يغطي <strong>عشر لغات</strong>: الإنجليزية والفرنسية والإسبانية والبرتغالية والألمانية والإيطالية والهولندية والصينية واليابانية والكورية، مع راوٍ وراوية لكل لغة. لا يمكن سرد الطبعات الروسية والعربية بعد.</p></div>
       </details>
       <details class="faq-item">
         <summary>هل يمكنني بيع الكتاب الصوتي على Audible؟</summary>

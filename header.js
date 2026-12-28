@@ -20,17 +20,19 @@
     { code: "de", name: "Deutsch", dir: "ltr", flag: '<path d="M0 0h24v5.4H0z"/><path fill="#D00" d="M0 5.3h24v5.4H0z"/><path fill="#FFCE00" d="M0 10.6h24V16H0z"/>' },
     { code: "ru", name: "Русский", dir: "ltr", flag: '<path fill="#fff" d="M0 0h24v5.4H0z"/><path fill="#0039A6" d="M0 5.3h24v5.4H0z"/><path fill="#D52B1E" d="M0 10.6h24V16H0z"/>' },
     { code: "zh", name: "中文", dir: "ltr", flag: '<path fill="#DE2910" d="M0 0h24v16H0z"/><path fill="#FFDE00" d="M4.8 1.6l.94 2.91H8.8L6.33 6.29l.94 2.91L4.8 7.4 2.33 9.2l.94-2.91L.8 4.51h3.06z"/><g fill="#FFDE00"><circle cx="9.6" cy="1.6" r=".7"/><circle cx="11.2" cy="3.2" r=".7"/><circle cx="11.2" cy="5.6" r=".7"/><circle cx="9.6" cy="7.2" r=".7"/></g>' },
+    { code: "ko", name: "한국어", dir: "ltr", flag: '<path fill="#fff" d="M0 0h24v16H0z"/><path fill="#CD2E3A" d="M9 8a3 3 0 0 1 6 0a1.5 1.5 0 0 1-3 0a1.5 1.5 0 0 0-3 0z"/><path fill="#0047A0" d="M15 8a3 3 0 0 1-6 0a1.5 1.5 0 0 1 3 0a1.5 1.5 0 0 0 3 0z"/><g transform="rotate(-33 4.2 3.4)"><path d="M2.6 2.1h3.2v.6h-3.2zM2.6 3.1h3.2v.6h-3.2zM2.6 4.1h3.2v.6h-3.2z"/></g><g transform="rotate(33 19.8 3.4)"><path d="M18.2 2.1h3.2v.6h-3.2zM18.2 3.1h3.2v.6h-3.2zM18.2 4.1h3.2v.6h-3.2z"/></g><g transform="rotate(33 4.2 12.6)"><path d="M2.6 11.3h3.2v.6h-3.2zM2.6 12.3h3.2v.6h-3.2zM2.6 13.3h3.2v.6h-3.2z"/></g><g transform="rotate(-33 19.8 12.6)"><path d="M18.2 11.3h3.2v.6h-3.2zM18.2 12.3h3.2v.6h-3.2zM18.2 13.3h3.2v.6h-3.2z"/></g>' },
     { code: "ar", name: "العربية", dir: "rtl", flag: '<path fill="#006C35" d="M0 0h24v16H0z"/><path d="M6 6.4c1-1.6 2 1.2 3 0s2-1.6 3 0 2 1.2 3 0 1.6-1 3-.4" stroke="#fff" fill="none" stroke-linecap="round"/><path fill="#fff" d="M7.5 10.4H18l-1.2.9H7.5zM6.6 9.6h.8V12h-.8z"/>' },
   ];
   var WORDS = {
-    en: ["Choose a language", "Switch to light theme", "Switch to dark theme", "Menu"],
-    fr: ["Choisir une langue", "Passer au thème clair", "Passer au thème sombre", "Menu"],
-    es: ["Elegir un idioma", "Cambiar al tema claro", "Cambiar al tema oscuro", "Menú"],
-    pt: ["Escolher um idioma", "Mudar para o tema claro", "Mudar para o tema escuro", "Menu"],
-    de: ["Sprache wählen", "Zum hellen Design wechseln", "Zum dunklen Design wechseln", "Menü"],
-    ru: ["Выбрать язык", "Включить светлую тему", "Включить тёмную тему", "Меню"],
-    zh: ["选择语言", "切换到浅色主题", "切换到深色主题", "菜单"],
-    ar: ["اختر لغة", "التبديل إلى المظهر الفاتح", "التبديل إلى المظهر الداكن", "القائمة"],
+    en: ["Choose a language", "Switch to light theme", "Switch to dark theme", "Menu", "Interface language"],
+    fr: ["Choisir une langue", "Passer au thème clair", "Passer au thème sombre", "Menu", "Langue de l’interface"],
+    es: ["Elegir un idioma", "Cambiar al tema claro", "Cambiar al tema oscuro", "Menú", "Idioma de la interfaz"],
+    pt: ["Escolher um idioma", "Mudar para o tema claro", "Mudar para o tema escuro", "Menu", "Idioma da interface"],
+    de: ["Sprache wählen", "Zum hellen Design wechseln", "Zum dunklen Design wechseln", "Menü", "Sprache der Oberfläche"],
+    ru: ["Выбрать язык", "Включить светлую тему", "Включить тёмную тему", "Меню", "Язык интерфейса"],
+    zh: ["选择语言", "切换到浅色主题", "切换到深色主题", "菜单", "界面语言"],
+    ko: ["언어 선택", "밝은 테마로 전환", "어두운 테마로 전환", "메뉴", "화면 언어"],
+    ar: ["اختر لغة", "التبديل إلى المظهر الفاتح", "التبديل إلى المظهر الداكن", "القائمة", "لغة الواجهة"],
   };
 
   function icon(paths) {
@@ -39,6 +41,7 @@
   var GLOBE = icon('<circle cx="12" cy="12" r="10"/><path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20"/><path d="M2 12h20"/>');
   var SUN = icon('<circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/>');
   var MOON = icon('<path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/>');
+  var CHECK = icon('<path d="M20 6 9 17l-5-5"/>');
   var BARS = icon('<path d="M4 6h16M4 12h16M4 18h16"/>');
 
   function setCookie(name, value) {
@@ -105,6 +108,10 @@
   function languageList() {
     var list = document.createElement("div");
     list.className = "lang-menu";
+    // The same title and check mark as the menu of the app.
+    var title = document.createElement("p");
+    title.textContent = words[4];
+    list.appendChild(title);
     LOCALES.forEach(function (l) {
       var a = document.createElement("a");
       a.href = (l.code === "en" ? "/" : "/" + l.code + "/") + page;
@@ -116,7 +123,10 @@
       name.dir = l.dir;
       name.textContent = l.name;
       a.appendChild(name);
-      if (l.code === current) a.setAttribute("aria-current", "true");
+      if (l.code === current) {
+        a.setAttribute("aria-current", "true");
+        a.insertAdjacentHTML("beforeend", CHECK);
+      }
       a.addEventListener("click", function () {
         setCookie("tubebook_locale", l.code);
         a.href = a.href.split("#")[0] + location.hash;

@@ -21,7 +21,7 @@ This is the website. The app is at https://app.tubebook.org, and its own page fo
 
 ## Languages
 
-The website is in English, French, Spanish, Portuguese, German, Russian, Chinese and Arabic.
+The website is in English, French, Spanish, Portuguese, German, Russian, Chinese, Korean and Arabic.
 
 ## Terms
 

@@ -49,7 +49,7 @@ const pages = PAGES.filter((p) => !onlyPage || p === onlyPage);
 
 const NAMES = {
   fr: "French", es: "Spanish", pt: "Brazilian Portuguese", de: "German",
-  ru: "Russian", zh: "Simplified Chinese", ar: "Modern Standard Arabic",
+  ru: "Russian", zh: "Simplified Chinese", ko: "Korean", ar: "Modern Standard Arabic",
 };
 
 /** How each language speaks to the reader. The model changes its mind between batches otherwise. */
@@ -60,6 +60,7 @@ const ADDRESS = {
   de: "Address the reader as „Sie“, never „du“.",
   ru: "Address the reader as «вы», in lower case.",
   zh: "Address the reader as 您 or leave the pronoun out.",
+  ko: "Write polite Korean in the 하십시오/해요 register that Korean software uses (~합니다, ~하세요), never 반말. Leave the pronoun out; never write 당신.",
   ar: "Address the reader in the second person masculine singular, as software in Arabic does.",
 };
 

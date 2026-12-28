@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="ko" dir="ltr">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>개인정보 처리방침 — TubeBook</title>
+<meta name="description" content="TubeBook이 개인정보와 생성한 콘텐츠를 수집·이용·보관·보호하는 방식입니다." />
+<!-- site:head -->
+<meta name="theme-color" content="#ffffff" />
+<script>(function(){var t,d=document.documentElement;try{t=(document.cookie.match(/(?:^|; )tubebook_theme=(light|dark)/)||[])[1]||localStorage.getItem("tubebook-theme")}catch(e){}var k=t?t==="dark":!matchMedia("(prefers-color-scheme: light)").matches;d.classList.toggle("dark",k);document.querySelector('meta[name="theme-color"]').content=k?"#08090d":"#ffffff"})()</script>
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-tubebook_32x32.png" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;0,900;1,700&family=Outfit:wght@400;500;600;700&display=swap" />
+<link rel="stylesheet" href="/brand.css?v=daf035fd" />
+<script src="/header.js?v=90bbe762" defer></script>
+<!-- /site:head -->
+<style>
+.rights-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 0.6rem; margin: 1rem 0; }
+.right-pill { background: var(--bg3); border-radius: 12px; padding: 0.7rem 1rem; color: var(--text); display: flex; gap: 0.6rem; }
+.right-pill::before { content: '✓'; color: var(--green); font-weight: 700; }
+@media (max-width: 500px) { .rights-grid { grid-template-columns: 1fr; } }
+</style>
+<!-- i18n:begin -->
+<link rel="alternate" hreflang="en" href="https://tubebook.org/privacy" />
+<link rel="alternate" hreflang="fr" href="https://tubebook.org/fr/privacy" />
+<link rel="alternate" hreflang="es" href="https://tubebook.org/es/privacy" />
+<link rel="alternate" hreflang="pt" href="https://tubebook.org/pt/privacy" />
+<link rel="alternate" hreflang="de" href="https://tubebook.org/de/privacy" />
+<link rel="alternate" hreflang="ru" href="https://tubebook.org/ru/privacy" />
+<link rel="alternate" hreflang="zh-Hans" href="https://tubebook.org/zh/privacy" />
+<link rel="alternate" hreflang="ko" href="https://tubebook.org/ko/privacy" />
+<link rel="alternate" hreflang="ar" href="https://tubebook.org/ar/privacy" />
+<link rel="alternate" hreflang="x-default" href="https://tubebook.org/privacy" />
+<link rel="canonical" href="https://tubebook.org/ko/privacy" />
+<!-- i18n:end -->
+</head>
+<body>
+
+<!-- site:header -->
+<nav class="site-nav">
+  <div class="nav-in">
+    <a href="/ko/" class="nav-logo"><img class="logo-light" src="/assets/logo-light.png" width="152" height="40" alt="TubeBook" /><img class="logo-dark" src="/assets/logo-dark.png" width="152" height="40" alt="TubeBook" /></a>
+    <div class="nav-links">
+      <a href="/ko/#features">기능</a>
+      <a href="https://app.tubebook.org/outline">무료 목차</a>
+      <a href="https://app.tubebook.org/samples">샘플 도서</a>
+      <a href="https://app.tubebook.org/convert">변환</a>
+      <a href="/ko/#pricing">요금</a>
+      <a href="/ko/help">도움말</a>
+    </div>
+    <div class="nav-tools"><a href="https://app.tubebook.org/login" class="nav-login">로그인</a></div>
+    <a href="https://app.tubebook.org/signup" class="nav-cta">무료로 시작하기</a>
+  </div>
+</nav>
+<!-- /site:header -->
+
+<div class="page-wrap">
+  <div class="page-header">
+    <div class="breadcrumb"><a href="/ko/">홈</a><span>/</span>개인정보 처리방침</div>
+    <h1>개인정보 처리방침</h1>
+    <p class="page-lead">TubeBook 웹사이트와 앱을 이용할 때 정보를 수집·이용·보호하는 방식입니다.</p>
+    <p class="page-meta">최종 수정일: 2026년 12월 29일</p>
+  </div>
+
+  <div class="toc-box">
+    <div class="toc-box-title">목차</div>
+    <ol>
+      <li><a href="#s1">수집하는 정보</a></li>
+      <li><a href="#s2">정보 이용 방식</a></li>
+      <li><a href="#s3">AI 처리 &amp; 하위 처리자</a></li>
+      <li><a href="#s4">데이터 보관</a></li>
+      <li><a href="#s5">쿠키</a></li>
+      <li><a href="#s6">보안</a></li>
+      <li><a href="#s7">이용자의 권리</a></li>
+      <li><a href="#s8">국제 이전</a></li>
+      <li><a href="#s9">아동</a></li>
+      <li><a href="#s10">변경</a></li>
+      <li><a href="#s11">문의</a></li>
+    </ol>
+  </div>
+
+  <p>서비스를 이용하면 여기에 설명된 방침에 동의하는 것으로 간주됩니다.</p>
+
+  <h2 id="s1"><span class="sec-num">01</span>수집하는 정보</h2>
+  <div class="card">
+    <h3>계정 데이터</h3>
+    <ul>
+      <li>이메일 주소, 표시 이름, 비밀번호 해시(또는 OAuth 식별자).</li>
+      <li>결제 데이터 — Stripe에서 처리하며, 카드 번호 전체는 저장하지 않습니다.</li>
+    </ul>
+    <h3>제공하는 콘텐츠</h3>
+    <ul>
+      <li>처리를 위해 제출하는 원본 자료: YouTube URL, 웹 페이지 URL, 붙여넣은 텍스트, 업로드한 Word·PowerPoint·PDF 문서.</li>
+      <li>제공한 웹 페이지 URL에서 가져온 텍스트. 웹 페이지를 소스로 추가하면 대신 해당 페이지를 불러오고, 추출한 텍스트를 전자책과 함께 저장해 챕터 작성에 사용합니다.</li>
+      <li>생성된 전자책, 표지, 챕터 이미지, 오디오북 파일, 번역, 수정본, 품질 검사 결과 및 관련 출판 메타데이터.</li>
+      <li>업로드한 이미지와 책 안에서 이미지를 배치한 위치.</li>
+      <li>개인 문체 프로필을 만들기 위해 제공한 글 샘플. 업로드한 파일은 읽은 뒤 삭제되며, 결과로 만들어진 문체 설명과 짧은 발췌문은 프로필에 보관되어 확인·수정·삭제할 수 있습니다.</li>
+      <li><strong>주제 조사 쿼리.</strong> 주제 찾기에 입력한 니치 또는 주제와 그에 대해 반환된 결과는 계정에 저장되어, 다시 비용을 지불하지 않고 조사를 다시 열 수 있습니다. 조사 결과는 캐시되며 다른 이용자의 동일한 쿼리에 재사용될 수 있습니다. 캐시된 기록에는 주제와 공개 시장 데이터만 포함되며, 이용자의 신원이나 원본 자료는 절대 포함되지 않습니다.</li>
+    </ul>
+    <h3>리뷰 및 메시지</h3>
+    <ul>
+      <li>피드백 페이지에서 TubeBook을 리뷰하면 별점, 작성한 내용, 표시할 이름과 직업, 선택한 책을 저장합니다. 동의한 경우에만 앱과 tubebook.org에 리뷰를 표시하며, 언제든지 그곳에서 수정하거나 삭제할 수 있습니다.</li>
+      <li>문제를 신고하거나 질문을 남기시면, 해당 메시지와 저희의 답변을 계정과 함께 저장합니다.</li>
+    </ul>
+    <h3>기술 데이터</h3>
+    <ul>
+      <li>IP 주소, 브라우저 및 기기 정보, 로그 시각.</li>
+      <li>사용 이벤트(생성 시작, 사용한 크레딧, 오류).</li>
+      <li>계정이 필요 없는 무료 개요 페이지의 경우: 영상 주소, 해당 영상으로 만든 개요, 남용 방지를 위한 IP 주소별 요청 횟수.</li>
+    </ul>
+    <h3>책 페이지의 독자</h3>
+    <ul>
+      <li>작성자는 책 페이지를 게시하고 그곳에서 챕터 하나 또는 책 전체를 제공할 수 있습니다. 요청하시면 이메일 주소, 페이지 언어, 요청 및 확인 시각을 저장합니다.</li>
+      <li>해당 책의 작성자는 회원님의 주소를 볼 수 있으며, 자신의 메일 서비스(Mailchimp, Kit 또는 Brevo)로 옮길 수 있습니다. 어떤 내용을 보낼지는 작성자가 정하고, 그에 대한 책임도 작성자에게 있습니다.</li>
+      <li>저희는 링크가 담긴 이메일만 보냅니다. 그 이메일에는 책의 목록에서 주소를 삭제하는 링크도 함께 있습니다. 작성자가 이미 자신의 메일 서비스로 옮긴 주소는 그곳에서 삭제하셔야 합니다.</li>
+    </ul>
+    <h3>초대</h3>
+    <ul>
+      <li>누군가의 초대 링크로 가입하시면 양쪽 모두 크레딧을 받을 수 있도록 초대한 계정을 저장합니다. 초대한 사람에게는 가입하고 결제한 사람의 수만 보이며, 누구인지는 보이지 않습니다.</li>
+    </ul>
+  </div>
+
+  <h2 id="s2"><span class="sec-num">02</span>정보 이용 방식</h2>
+  <ul>
+    <li>서비스 운영: 생성 처리, 내보내기 전달, 크레딧 잔액 추적.</li>
+    <li>Stripe를 통한 구독 및 크레딧 팩 결제.</li>
+    <li>서비스 안내 이메일(계정, 결제, 보안) 발송.</li>
+    <li>이메일 제공업체(Brevo)를 통해 계정 보유자에게 가끔 제품 소식과 혜택을 발송합니다. 모든 이메일에는 원클릭 수신 거부 링크가 있으며, 즉시 그리고 영구적으로 적용됩니다.</li>
+    <li>디버깅, 플랫폼 보안, 품질 개선.</li>
+  </ul>
+
+  <h2 id="s3"><span class="sec-num">03</span>AI 처리 &amp; 하위 처리자</h2>
+  <p>전자책을 생성, 편집, 검토 또는 번역하기 위해 원본과 책의 관련 내용(영상 자막, 추출한 웹 또는 문서 텍스트, 붙여넣은 텍스트, 챕터 텍스트 및 지시 사항)이 서버 측 연동을 통해 설정된 AI 모델 제공업체로 전송됩니다. 이 제공업체들은 요청한 결과를 반환하기 위해 내용을 처리하며, 적용되는 비즈니스/API 약관에 따라 API 콘텐츠를 모델 학습에 사용하지 않습니다.</p>
+  <div class="card">
+    <ul>
+      <li><strong>Supabase</strong> — 데이터베이스, 인증, 스토리지.</li>
+      <li><strong>Stripe</strong> — 결제 및 구독 관리.</li>
+      <li><strong>Cloudflare</strong> — 호스팅, 엣지 런타임, DDoS 보호, 책 백업본, 챕터 삽화와 프리미엄 낭독에 사용되는 AI 모델.</li>
+      <li><strong>Brevo</strong> — 이메일 발송.</li>
+      <li><strong>Supadata</strong> — YouTube 영상 자막 읽기. 영상 주소만 받으며, 회원님에 관한 정보는 받지 않습니다.</li>
+      <li><strong>Google</strong> — 선택하거나 대체 수단으로 사용할 때 Gemini 텍스트 및 이미지 생성.</li>
+      <li><strong>DeepSeek</strong> 및 <strong>Anthropic</strong> — TubeBook이 설정한 경우 텍스트 생성, 편집 또는 품질 검토.</li>
+    </ul>
+  </div>
+
+  <h3>오디오북 낭독</h3>
+  <p>책을 낭독하시면 <strong>해당 책의 텍스트</strong>가 음성으로 변환되도록 텍스트 음성 변환 제공업체로 전송됩니다. 이름, 이메일, 계정 식별자 등 다른 정보는 함께 전송되지 않으며, 제공업체는 오디오를 반환하고 그에 대한 권리를 보유하지 않습니다. 어떤 제공업체가 사용되는지는 선택한 음성과 가용성에 따라 달라집니다:</p>
+  <div class="card">
+    <ul>
+      <li><strong>Google Cloud Text-to-Speech</strong> — 표준 음성.</li>
+      <li><strong>Cloudflare Workers AI</strong>(Deepgram Aura) — 프리미엄 음성. 앱을 이미 호스팅하는 동일한 인프라에서 처리됩니다.</li>
+      <li><strong>OpenAI</strong> — 선택한 음성의 제공업체를 사용할 수 없을 때 대체 수단으로만 사용됩니다. OpenAI의 API 약관에 따라 이 콘텐츠는 모델 학습에 사용되지 않습니다.</li>
+    </ul>
+  </div>
+  <p>낭독은 선택 사항이며, 특정 책에서 요청하실 때만 실행됩니다. 텍스트가 음성 제공업체로 전송되는 것을 원하지 않으시면 해당 책을 낭독하지 마세요.</p>
+
+  <h3>스톡 사진 및 사용자 아트워크</h3>
+  <p><strong>스톡 사진</strong>을 선택하면 TubeBook은 책이나 챕터 주제에서 파생된 설명형 검색어를 지원되는 하나 이상의 라이브러리로 보냅니다. 이름, 이메일, 계정 식별자는 보내지 않습니다. 검색 결과에는 제공업체의 이미지 식별자, 사진작가 이름, 출처 URL, 저작자 표시 URL이 포함될 수 있으며, TubeBook은 선택한 이미지와 함께 해당 정보를 저장해 편집기와 내보낸 책에 필요한 크레딧과 링크를 넣을 수 있게 합니다.</p>
+  <div class="card">
+    <ul>
+      <li><strong>Unsplash</strong> — 스톡 사진 검색, API 가이드라인이 요구하는 다운로드 추적, 사진작가 저작자 표시 링크.</li>
+      <li><strong>Pexels</strong> 및 <strong>Pixabay</strong> — 스톡 사진 검색 및 가능한 경우 출처 표시.</li>
+    </ul>
+  </div>
+  <p>직접 아트워크를 업로드하면 파일은 책과 함께 비공개로 저장되며, 선택한 표지나 챕터 배치에만 사용됩니다. 사용 권한을 확보할 책임은 사용자에게 있습니다.</p>
+  <h3>주제 조사</h3>
+  <p>주제 찾기를 사용하면 <strong>입력한 주제 텍스트</strong>(및 그에서 파생된 문구)가 시장 데이터를 조회하기 위해 아래 서비스로 전송됩니다. 이름, 이메일, 계정 식별자, 원본 자료는 <strong>전송되지 않습니다</strong>. 이 요청은 저희 서버에서 이루어지며 사용자를 식별하는 정보를 담지 않습니다.</p>
+  <div class="card">
+    <ul>
+      <li><strong>Amazon</strong> — 쇼핑객이 입력하는 검색어를 확인하기 위한 공개 검색 제안 서비스.</li>
+      <li><strong>Google</strong> — 같은 목적의 공개 검색 제안 서비스.</li>
+      <li><strong>Google Books API</strong> — 이미 출간된 도서의 수를 세고 설명하기 위해.</li>
+      <li><strong>YouTube Data API</strong>(Google) — 후보 원본 영상을 찾기 위해.</li>
+      <li><strong>Serper</strong> — 후보 원본 기사를 찾기 위한 Google 검색 결과.</li>
+    </ul>
+  </div>
+  <p>각 제공업체는 자체 개인정보 처리방침에 따라 수신한 검색어를 기록할 수 있습니다. 검색어는 개인 데이터가 아닌 주제이며 계정 식별자 없이 전송되므로 저희는 위험을 낮게 봅니다. 다만 주제가 저희 시스템 밖으로 나가는 것을 원하지 않으시면 주제 찾기에 입력하지 마세요.</p>
+
+  <h3>출판 위험 점검</h3>
+  <p>잠재적인 지식재산권 위험을 표시하기 위해 책의 <strong>제목, 부제, 설명, 키워드, 카테고리, 챕터 제목</strong>이 위에서 설명한 것과 같은 AI 제공업체로 전송됩니다. 챕터 본문은 전송되지 않습니다.</p>
+  <p>저희는 상표 등록 서비스로 아무것도 <strong>전송하지 않습니다</strong>. 점검에서 브랜드가 지목되면 TubeBook은 공개 등록부 링크를 보여 드립니다. 링크를 여는 것은 사용자의 선택이며, 요청은 저희가 아니라 브라우저에서 이루어집니다.</p>
+
+  <h2 id="s4"><span class="sec-num">04</span>데이터 보관</h2>
+  <ul>
+    <li>생성된 전자책은 <strong>삭제할 때까지</strong> 또는 계정이 삭제될 때까지 보관됩니다. 앱에서 책을 삭제하면 저희 저장소에서도 해당 파일이 삭제됩니다.</li>
+    <li>실수나 장애 후 복구할 수 있도록 매주 한 번 책이 별도 저장소에 복사됩니다. 책이나 계정을 삭제하면 그곳의 사본도 <strong>30일 이내</strong>에 삭제됩니다.</li>
+    <li>오디오북 낭독 &mdash; 무손실 마스터와 그로부터 만들어진 모든 결과물 &mdash; 은 해당 책과 <strong>함께</strong> 보관되고 삭제됩니다. 오디오는 전자책보다 오래 보관되지 않습니다.</li>
+    <li>주제 조사 결과는 <strong>14일</strong> 동안 캐시되며, 이후 같은 니치는 새로 조사됩니다. 사용자의 과거 검색 기록은 계정을 삭제할 때까지 계정에서 확인할 수 있습니다.</li>
+    <li>독자의 이메일 주소는 독자나 저자가 삭제할 때까지, 또는 책이나 저자 계정이 삭제될 때까지 보관됩니다.</li>
+    <li>리뷰는 삭제할 때까지 보관됩니다. 리뷰와 메시지는 계정과 함께 삭제됩니다.</li>
+    <li>계정 및 결제 기록은 계정이 활성 상태인 동안 그리고 법률이 요구하는 기간(일반적으로 인보이스는 최대 7년) 동안 보관됩니다.</li>
+    <li>언제든지 계정 삭제를 요청할 수 있습니다(제7조 참조).</li>
+  </ul>
+
+  <h2 id="s5"><span class="sec-num">05</span>쿠키</h2>
+  <p>인증과 세션 관리에 꼭 필요한 쿠키와 제품 사용 현황을 파악하기 위한 최소한의 분석 쿠키를 사용합니다. 제3자 광고 추적기는 운영하지 않습니다.</p>
+  <p>쿠키 두 개가 언어와 라이트/다크 페이지 선택을 1년 동안 기억합니다. tubebook.org와 앱이 이 쿠키를 공유하므로 한 번만 선택하면 됩니다.</p>
+  <p>초대 링크를 열면 어떤 초대였는지 쿠키가 <strong>30일</strong> 동안 기억합니다. 가입 시 양쪽에 크레딧을 지급하는 데에만 사용됩니다.</p>
+
+  <h2 id="s6"><span class="sec-num">06</span>보안</h2>
+  <p>전송 중에는 TLS, 저장 시에는 암호화, 범위가 제한된 데이터베이스 접근(행 수준 보안), 최소 권한의 서버 자격 증명을 사용합니다. 완벽하게 안전한 시스템은 없습니다. 계정이 침해되었다고 생각되면 즉시 다음 주소로 연락해 주세요: <a href="mailto:support@tubebook.org">support@tubebook.org</a>.</p>
+
+  <h2 id="s7"><span class="sec-num">07</span>이용자의 권리</h2>
+  <p>관할 지역(GDPR, CCPA 등)에 따라 개인 데이터에 대해 다음과 같은 권리가 있습니다:</p>
+  <div class="rights-grid">
+    <div class="right-pill">데이터에 접근</div>
+    <div class="right-pill">부정확한 정보 정정</div>
+    <div class="right-pill">데이터 내보내기</div>
+    <div class="right-pill">계정 삭제</div>
+    <div class="right-pill">처리 제한</div>
+    <div class="right-pill">처리 반대</div>
+  </div>
+  <p>이메일 <a href="mailto:support@tubebook.org">support@tubebook.org</a> 로 권리를 행사하실 수 있습니다. 30일 이내에 답변드립니다.</p>
+
+  <h2 id="s8"><span class="sec-num">08</span>국제 이전</h2>
+  <p>회원님의 데이터는 미국 및 유럽연합에서 처리될 수 있습니다. 필요한 경우, 이전은 표준 계약 조항 또는 이에 상응하는 보호 조치를 근거로 이루어집니다.</p>
+
+  <h2 id="s9"><span class="sec-num">09</span>아동</h2>
+  <p>TubeBook은 13세 미만(EEA에서는 16세 미만) 아동을 대상으로 하지 않습니다. 당사는 아동의 데이터를 고의로 수집하지 않습니다. 해당 데이터가 확인되면 관련 계정을 즉시 삭제합니다.</p>
+
+  <h2 id="s10"><span class="sec-num">10</span>변경</h2>
+  <p>본 정책은 업데이트될 수 있습니다. 중요한 변경 사항은 시행 최소 14일 전에 이메일 또는 앱 내 공지로 안내드립니다.</p>
+
+  <h2 id="s11"><span class="sec-num">11</span>문의</h2>
+  <p>개인정보 관련 문의 및 데이터 요청: <a href="mailto:support@tubebook.org">support@tubebook.org</a></p>
+</div>
+
+<!-- site:footer -->
+<footer class="site-foot">
+  <p class="footer-note">TubeBook(tubebook.org)은 독립적인 제품이며, <strong>유사한 이름으로 운영되는 다른 어떤 법인이나 AI 애플리케이션과도 제휴 관계가 없습니다</strong>. TubeBook은 tubebook.org에서만 판매됩니다. 공식 리셀러, 평생 이용권, 무제한 요금제는 없습니다.</p>
+  <div class="footer-in">
+    <div class="footer-brand">© <span class="year">2026</span> TubeBook. 모든 권리 보유.</div>
+    <div class="footer-links">
+      <a href="https://app.tubebook.org/outline">무료 목차</a>
+      <a href="https://app.tubebook.org/samples">샘플 도서</a>
+      <a href="https://app.tubebook.org/feedback">피드백</a>
+      <a href="https://app.tubebook.org/ideas">책 아이디어</a>
+      <a href="https://app.tubebook.org/convert">무료 파일 변환기</a>
+      <a href="https://tubebook.org/kdp-spine-calculator">KDP 계산기</a>
+      <a href="/ko/help">도움말 및 튜토리얼</a>
+      <a href="/ko/privacy">개인정보</a>
+      <a href="/ko/terms">이용약관</a>
+      <a href="/ko/contact">문의</a>
+    </div>
+  </div>
+</footer>
+<script src="/promo-banner.js?v=107d2b33" defer></script>
+<!-- /site:footer -->
+</body>
+</html>

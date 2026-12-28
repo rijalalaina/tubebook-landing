@@ -16,6 +16,7 @@ This is the website. The app is at https://app.tubebook.org, and its own page fo
 
 - [Free outline](https://app.tubebook.org/outline): Paste a video link and see the title and every chapter of the book it would make.
 - [Sample books](https://app.tubebook.org/samples): Finished books to read, each made from a real video.
+- [Reviews and feedback](https://app.tubebook.org/feedback): What authors who finished a book say about TubeBook, and where to report a problem.
 - [Free file converter](https://app.tubebook.org/convert): PDF to EPUB, EPUB to PDF, JPG to SVG and SVG to JPG.
 
 ## Languages

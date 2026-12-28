@@ -13,7 +13,6 @@
   "b4178af86e": "Aide &amp; tutoriels",
   "83cbe4b7df": ".",
   "464697e91b": "Écrivez-nous depuis l'application",
-  "e5d0f07174": "Le formulaire d'assistance intégré est le moyen le plus rapide de nous joindre : votre message est envoyé instantanément via une connexion chiffrée, lié à votre compte pour que nous puissions vous aider sans allers-retours, et vous recevez une confirmation par e-mail immédiatement.",
   "822027f3c3": "Ouvrir le formulaire d'assistance →",
   "ccc7d1b98b": "Nécessite un compte TubeBook gratuit — connectez-vous et choisissez un sujet : aide, bug, facturation ou retour.",
   "70771ddd7d": "Vous préférez l'e-mail ?",
@@ -41,5 +40,6 @@
   "816ab673bc": "Compte &amp; facturation",
   "be1484a0a4": "Comparatif des offres &amp; tarifs",
   "9a0da03cef": "Calculateur KDP",
-  "58ee733a35": "<strong>Pour votre sécurité :</strong> nous n'envoyons des e-mails qu'à partir de <strong>@tubebook.org</strong>, et nous ne vous demanderons jamais votre mot de passe, un code de vérification ou vos informations de paiement par e-mail. Si un message prétendant provenir de TubeBook vous demande cela, ce n'est pas nous — transmettez-le à notre adresse d'assistance."
+  "58ee733a35": "<strong>Pour votre sécurité :</strong> nous n'envoyons des e-mails qu'à partir de <strong>@tubebook.org</strong>, et nous ne vous demanderons jamais votre mot de passe, un code de vérification ou vos informations de paiement par e-mail. Si un message prétendant provenir de TubeBook vous demande cela, ce n'est pas nous — transmettez-le à notre adresse d'assistance.",
+  "820ecddbbc": "Le formulaire intégré est le moyen le plus rapide de nous joindre. Votre message est lié à votre compte et au livre concerné : nous pouvons ainsi vous aider sans allers-retours. La réponse arrive par email et reste sur la même page."
 }

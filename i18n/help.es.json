@@ -122,7 +122,6 @@
   "248e26ecbe": "Starter — $9/mes",
   "4bda43f04f": "Pro — $29/mes",
   "5eb8c3da57": "Pro Audio — $49/mes",
-  "13a0640eec": "La facturación anual está disponible en todos los planes de pago: Starter $90/año, Pro $290/año, Pro Audio $490/año — aproximadamente dos meses gratis.",
   "be4f6c30dc": "Paquetes de créditos adicionales",
   "4ae4f1a6fd": "Paquetes de créditos de audio",
   "2e084e6e86": "No necesitas una suscripción para hacer un audiolibro. Los créditos de audio se pueden comprar por separado, en cualquier plan, incluido el gratuito:",
@@ -439,7 +438,6 @@
   "938f5200b9": "Una página para tu libro",
   "18cc38cef8": "Abre <strong>Página del libro</strong> en un libro terminado. Tienes una página pública para compartir, con la portada, lo que incluye y un botón para cada sitio donde se vende. Mira primero la vista previa: nadie más ve la página hasta que la publicas.",
   "87807a9f9b": "Elige qué reciben tus lectores a cambio de su email: <strong>el primer capítulo</strong>, si vendes el libro, o <strong>el libro completo</strong>, si es una guía gratuita. Les enviamos el enlace por email, así que una dirección solo cuenta como confirmada cuando su dueño abre ese enlace.",
-  "8ed4950002": "Descarga tu lista de lectores cuando quieras, o conecta Mailchimp, Kit o Brevo y los lectores confirmados van allí solos. Las páginas del libro vienen en todos los planes. Los planes Pro, Pro Audio y BYOK pueden ocultar «Hecho con TubeBook».",
   "a7d655255a": "💡 La página muestra una dirección de contacto, porque los lectores te dan la suya. En muchos países también necesitas una página de privacidad cuando recoges direcciones de email: añade su enlace en el mismo formulario.",
   "d125ab2e98": "Antes de publicar en Amazon",
   "435537fe83": "El paso <strong>Amazon KDP</strong> tiene los archivos y los textos para subir, y una lista de comprobación breve ya rellenada para tu libro: si el título cabe, qué ajustes de impresión encajan con el archivo y cómo responder a la pregunta de Amazon sobre la IA.",
@@ -448,7 +446,6 @@
   "879f802101": "Etsy, Gumroad y Shopify",
   "d56c100ff2": "<strong>Otras tiendas</strong> escribe una ficha para cada una, con el título, la descripción y las etiquetas o textos de búsqueda que pide esa tienda. También muestra los archivos que hay que subir y cómo colocarlos allí.",
   "92ff23d25e": "Clientes y seudónimos",
-  "d4c43a0e9d": "Abre <strong>Clientes y seudónimos</strong> en el menú de la cuenta para hacer libros para otra persona o con otro nombre. Cada entrada tiene su propio nombre de autor, biografía, logo, página de contacto y oferta, y los tuyos quedan fuera de esos libros. Al crear un libro, indicas de quién es. Los planes Pro, Pro Audio y BYOK admiten 3 entradas.",
   "4b596a059c": "Invitar a alguien",
   "0b37beb305": "<strong>Invitar a alguien</strong>, en el mismo menú, te da un enlace propio. Cuando una persona que llegó por él paga por primera vez, tú recibes <strong>50 créditos</strong> y ella recibe <strong>20 más</strong>. Funciona para cuentas creadas en los 30 días siguientes a abrir el enlace en el mismo navegador, una vez por persona. Estos créditos no caducan.",
   "8b53c70899": "Abre <strong>Imágenes de los capítulos</strong> en el paso <strong>Portada</strong>: desmarca las que no encajen o genera nuevas opciones para ese capítulo. Escribe un",
@@ -458,5 +455,10 @@
   "27a6b70ef2": "Tu respuesta vuelve a aparecer junto al esquema. Puedes cambiarla hasta que empiece la escritura.",
   "88f86a574c": "Los subtítulos automáticos suelen escribir mal los nombres. TubeBook lee el título y la descripción del vídeo para escribirlos bien.",
   "e21ad1c19f": "Vídeos que puedes reutilizar",
-  "659b8ccca8": "Algunos creadores comparten sus vídeos con licencia Creative Commons, que permite a otros reutilizarlos si dan crédito. Cuando tu libro se hace a partir de un vídeo así de otra persona, TubeBook añade una página que nombra al creador, el vídeo y la licencia. No tienes que hacer nada."
+  "659b8ccca8": "Algunos creadores comparten sus vídeos con licencia Creative Commons, que permite a otros reutilizarlos si dan crédito. Cuando tu libro se hace a partir de un vídeo así de otra persona, TubeBook añade una página que nombra al creador, el vídeo y la licencia. No tienes que hacer nada.",
+  "d92373c9a7": "Agency — $99/mes",
+  "e96254b25d": "Todo lo de Pro Audio, con <strong>4,000 créditos/mes</strong> y espacio para <strong>25 clientes o seudónimos</strong>.",
+  "c7d3134c15": "La facturación anual está disponible en todos los planes de pago: Starter $90/año, Pro $290/año, Pro Audio $490/año, Agency $990/año — dos meses gratis.",
+  "a22c1f3633": "Descarga tu lista de lectores cuando quieras, o conecta Mailchimp, Kit o Brevo y los lectores confirmados se envían solos. Las páginas de libro vienen en todos los planes. Los planes Pro, Pro Audio, Agency y BYOK pueden ocultar «Made with TubeBook».",
+  "4d2acf5029": "Abre <strong>Clientes y seudónimos</strong> en el menú de la cuenta para crear libros para otra persona o con otro nombre. Cada entrada tiene su propio nombre de autor, biografía, logo, página de contacto y oferta, y los tuyos no aparecen en esos libros. Al crear un libro, indicas de quién es. Los planes Pro, Pro Audio y BYOK admiten 3 entradas; el plan Agency, 25."
 }

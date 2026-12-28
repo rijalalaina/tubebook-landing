@@ -180,6 +180,11 @@ footer { background: var(--bg2); border-top: 0.5mm solid var(--amber); padding: 
       <li>Muestras de escritura que proporcionas para crear un perfil de estilo personal. El archivo subido se elimina después de leerse; la descripción de estilo resultante y extractos cortos se guardan con tu perfil para que puedas revisarlos, refinarlos o eliminarlos.</li>
       <li><strong>Consultas de investigación de temas.</strong> El nicho o tema que escribes en Buscar un tema, junto con los resultados que devuelve, se guardan en tu cuenta para que puedas reabrir la investigación sin pagar de nuevo. Los resultados de la investigación se almacenan en caché y pueden reutilizarse para responder a una consulta equivalente de otro usuario; el registro en caché contiene solo el tema y los datos públicos del mercado, nunca tu identidad ni tu material fuente.</li>
     </ul>
+    <h3>Reseñas y mensajes</h3>
+    <ul>
+      <li>Si dejas una reseña de TubeBook en la página de Feedback, guardamos tu valoración, tus palabras, el nombre y la ocupación que quieras mostrar y el libro que elijas. Mostramos la reseña en la app y en tubebook.org solo si nos das tu permiso, y puedes cambiarla o eliminarla ahí en cualquier momento.</li>
+      <li>Si informas de un problema o haces una pregunta, guardamos tu mensaje y nuestras respuestas junto a tu cuenta.</li>
+    </ul>
     <h3>Datos técnicos</h3>
     <ul>
       <li>Dirección IP, información del navegador y dispositivo, marcas de tiempo de registro.</li>
@@ -213,7 +218,7 @@ footer { background: var(--bg2); border-top: 0.5mm solid var(--amber); padding: 
     <ul>
       <li><strong>Supabase</strong> — base de datos, autenticación, almacenamiento.</li>
       <li><strong>Stripe</strong> — pagos y gestión de suscripciones.</li>
-      <li><strong>Cloudflare</strong> — hosting, runtime de borde, protección DDoS y los modelos de IA utilizados para las ilustraciones de capítulos y la narración premium.</li>
+      <li><strong>Cloudflare</strong>: alojamiento, entorno de ejecución en el edge, protección DDoS, copias de seguridad de los libros y los modelos de IA usados para las ilustraciones de los capítulos y la narración premium.</li>
       <li><strong>Brevo</strong> — envío de correos.</li>
       <li><strong>Supadata</strong> — lectura de los subtítulos de los videos de YouTube. Recibe la dirección del video y nada sobre ti.</li>
       <li><strong>Google</strong> — generación de texto e imágenes con Gemini cuando se selecciona o se usa como respaldo.</li>
@@ -261,9 +266,11 @@ footer { background: var(--bg2); border-top: 0.5mm solid var(--amber); padding: 
   <h2 id="s4"><span class="sec-num">04</span>Retención de datos</h2>
   <ul>
     <li>Los ebooks generados se conservan <strong>hasta que los elimines</strong>, o hasta que se elimine tu cuenta. Al eliminar un libro en la aplicación también se eliminan sus archivos de nuestro almacenamiento.</li>
+    <li>Una vez a la semana, los libros se copian a un almacenamiento aparte, para poder recuperar uno tras un error o un fallo. Cuando eliminas un libro o tu cuenta, su copia se borra de ahí <strong>en un plazo de 30 días</strong>.</li>
     <li>La narración del audiolibro &mdash; las masters sin pérdida y todo lo que se construye a partir de ellas &mdash; se conserva y se elimina <strong>junto con el libro</strong> al que pertenece. El audio no se conserva más tiempo que el ebook.</li>
     <li>Los resultados de la investigación de temas se almacenan en caché durante <strong>14 días</strong>, después de los cuales el mismo nicho se investiga de nuevo. El registro almacenado de tus propias búsquedas pasadas permanece disponible en tu cuenta hasta que elimines tu cuenta.</li>
     <li>Las direcciones de correo de los lectores se conservan hasta que el lector o el autor las eliminen, o hasta que se elimine el libro o la cuenta del autor.</li>
+    <li>Las reseñas se conservan hasta que las elimines. Las reseñas y los mensajes se borran junto con tu cuenta.</li>
     <li>Los registros de cuenta y facturación se conservan mientras su cuenta esté activa y según lo exija la ley (normalmente hasta 7 años para facturas).</li>
     <li>Puede solicitar la eliminación de su cuenta en cualquier momento (ver Sección 7).</li>
   </ul>

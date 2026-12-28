@@ -12,7 +12,6 @@
   "abf6c7c073": "Normalmente respondemos en un día hábil. Para obtener ayuda más rápida, consulta la",
   "83cbe4b7df": "página primero.",
   "464697e91b": "Escríbenos desde la app",
-  "e5d0f07174": "El formulario de soporte dentro de la app es la forma más rápida de contactarnos: tu mensaje se envía al instante por una conexión cifrada, vinculado a tu cuenta para que podamos ayudarte sin idas y vueltas, y recibes una confirmación por correo de inmediato.",
   "822027f3c3": "Abrir formulario de soporte →",
   "ccc7d1b98b": "Requiere una cuenta gratuita de TubeBook: inicia sesión y elige un tema: ayuda, error, facturación o comentarios.",
   "70771ddd7d": "¿Prefieres el correo?",
@@ -41,5 +40,6 @@
   "816ab673bc": "Cuenta y facturación",
   "be1484a0a4": "Comparación de planes y precios",
   "9a0da03cef": "Calculadora KDP",
-  "58ee733a35": "<strong>Mantente seguro:</strong> solo enviamos correos desde <strong>@tubebook.org</strong>, y nunca te pediremos tu contraseña, un código de verificación o datos de pago por correo. Si algo que dice ser TubeBook lo hace, no somos nosotros: reenvíalo a nuestra dirección de soporte."
+  "58ee733a35": "<strong>Mantente seguro:</strong> solo enviamos correos desde <strong>@tubebook.org</strong>, y nunca te pediremos tu contraseña, un código de verificación o datos de pago por correo. Si algo que dice ser TubeBook lo hace, no somos nosotros: reenvíalo a nuestra dirección de soporte.",
+  "820ecddbbc": "El formulario de la app es la vía más rápida para contactarnos. Tu mensaje queda vinculado a tu cuenta y al libro del que trata, así podemos ayudarte sin idas y venidas. La respuesta llega por email y se queda en esta misma página."
 }

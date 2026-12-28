@@ -69,7 +69,6 @@
   "d615b20b0e": "tubebook.org",
   "8a584ed9f4": "<strong>Consultas de pesquisa de tópico.</strong> O nicho ou tópico que você digita em Encontrar um tópico, junto com os resultados retornados, são armazenados na sua conta para que você possa reabrir a pesquisa sem pagar novamente. Os resultados da pesquisa são armazenados em cache e podem ser reutilizados para responder a uma consulta equivalente de outro usuário — o registro em cache contém apenas o tópico e dados públicos de mercado, nunca sua identidade ou qualquer material de origem.",
   "aec72969df": "<strong>Stripe</strong> — pagamentos e gerenciamento de assinaturas.",
-  "e33b140838": "<strong>Cloudflare</strong> — hospedagem, runtime de borda, proteção contra DDoS e os modelos de IA usados para ilustrações de capítulos e narração premium.",
   "4767781422": "<strong>Google</strong> — geração de texto e imagem Gemini quando selecionado ou usado como fallback.",
   "d6dddb7ee3": "<strong>DeepSeek</strong> e <strong>Anthropic</strong> — geração de texto, edição ou revisão de qualidade quando configurados pela TubeBook.",
   "39eba1c5c0": "Se você narrar um livro, o <strong>texto desse livro</strong> é enviado a um provedor de texto para fala para que possa ser falado. Nada mais vai junto — nenhum nome, e-mail ou identificador de conta — e o provedor retorna o áudio e não retém direitos sobre ele. Qual provedor depende da voz escolhida e da disponibilidade:",
@@ -103,5 +102,11 @@
   "59fe96fcef": "<strong>Brevo</strong> — envio de e-mails.",
   "f3e8b1afba": "<strong>Supadata</strong> — leitura das legendas dos vídeos do YouTube. Recebe o endereço do vídeo e nada sobre você.",
   "46cf6647c8": "Os endereços de e-mail dos leitores são mantidos até que o leitor ou o autor os remova, ou até que o livro ou a conta do autor seja excluída.",
-  "2f4ac8674b": "Se você abrir um link de convite, um cookie lembra por <strong>30 dias</strong> qual foi o convite. Ele serve apenas para creditar os dois lados se você se cadastrar."
+  "2f4ac8674b": "Se você abrir um link de convite, um cookie lembra por <strong>30 dias</strong> qual foi o convite. Ele serve apenas para creditar os dois lados se você se cadastrar.",
+  "8ed997d25d": "Avaliações e mensagens",
+  "623a3ee55e": "Se você avaliar o TubeBook na página de Feedback, guardamos sua nota, seu texto, o nome e a profissão que você quiser exibir e o livro que você escolher. Mostramos a avaliação no app e em tubebook.org só se você concordar, e você pode alterá-la ou removê-la lá a qualquer momento.",
+  "05f118d007": "Se você relatar um problema ou fizer uma pergunta, guardamos sua mensagem e nossas respostas junto com sua conta.",
+  "866528db7d": "<strong>Cloudflare</strong> — hospedagem, runtime de borda, proteção contra DDoS, cópias de backup dos livros e os modelos de IA usados nas ilustrações dos capítulos e na narração premium.",
+  "8b26237e49": "Uma vez por semana, os livros são copiados para um armazenamento separado, para que um deles possa ser recuperado depois de um erro ou de uma falha. Quando você exclui um livro ou sua conta, a cópia dele é apagada lá <strong>em até 30 dias</strong>.",
+  "f5f12b0a3e": "As avaliações ficam guardadas até você removê-las. Avaliações e mensagens são excluídas junto com sua conta."
 }

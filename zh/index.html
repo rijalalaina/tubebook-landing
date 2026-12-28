@@ -230,6 +230,22 @@ section{padding:6rem 4rem;}
 .plan-target{font-size:0.78rem;font-weight:600;color:var(--amber);margin:0.5rem 0;}
 .plan-desc{font-size:0.84rem;color:var(--muted2);margin:0.6rem 0 1.2rem;line-height:1.5;}
 .plan-divider{height:1px;background:var(--border);margin:1.2rem 0;}
+.plan-wide{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.6fr);gap:1.5rem 3rem;align-items:center;margin-top:1.25rem;text-align:start;}
+.plan-wide[hidden]{display:none;}
+.plan-wide .plan-btn{margin-top:1.2rem;}
+@media(max-width:760px){.plan-wide{grid-template-columns:minmax(0,1fr);}}
+.reviews{background:var(--bg);}
+.reviews[hidden]{display:none;}
+.reviews-inner{max-width:1000px;margin:0 auto;}
+.reviews-grid{list-style:none;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,290px),1fr));gap:1.25rem;margin-top:3rem;}
+.review{display:flex;flex-direction:column;background:var(--card);border:1px solid var(--border);border-radius:var(--radius-lg);padding:1.8rem;}
+.review-stars{color:var(--amber);letter-spacing:0.12em;font-size:1rem;}
+.review blockquote{flex:1;margin:0.9rem 0 1.2rem;font-size:0.95rem;line-height:1.65;white-space:pre-line;overflow-wrap:anywhere;}
+.review strong{display:block;font-size:0.92rem;overflow-wrap:anywhere;}
+.review small{display:block;color:var(--muted2);font-size:0.84rem;overflow-wrap:anywhere;}
+.reviews-more{text-align:center;margin-top:2.5rem;}
+.reviews-more a{color:var(--amber);font-weight:600;}
+a[href$="#byok"]{color:var(--amber);}
 .plan-features{list-style:none;display:flex;flex-direction:column;gap:0.65rem;}
 .plan-features li{font-size:0.85rem;color:var(--muted2);display:flex;align-items:flex-start;gap:8px;}
 .chk{width:16px;height:16px;flex-shrink:0;border-radius:50%;background:var(--amber-dim);border:1px solid rgba(255,107,0,0.3);display:flex;align-items:center;justify-content:center;font-size:0.6rem;color:var(--amber);margin-top:2px;}
@@ -605,7 +621,7 @@ footer{background:var(--bg2);border-top:0.5mm solid var(--amber);padding:3.5rem 
       <div class="feat-card">
         <div class="feat-icon blue"><svg viewBox="0 0 24 24"><path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 00-3-3.87"/><path d="M16 3.13a4 4 0 010 7.75"/></svg></div>
         <h3>客户和笔名</h3>
-        <p>可以为别人做书，也可以用另一个名字做书。每个客户或笔名都有自己的作者名、简介、标志、联系页面和优惠，您的信息不会出现在他们的书里。<strong>Pro 方案包含 3 个。</strong></p>
+        <p>替别人出书，或用另一个名字出书。每个身份都有自己的作者名、简介、标志、联系页面和报价，您的信息不会出现在他们的书里。<strong>Pro 含 3 个，Agency 含 25 个。</strong></p>
       </div>
       <div class="feat-card">
         <div class="feat-icon amber"><svg viewBox="0 0 24 24"><polyline points="20 12 20 22 4 22 4 12"/><rect x="2" y="7" width="20" height="5"/><line x1="12" y1="22" x2="12" y2="7"/><path d="M12 7H7.5a2.5 2.5 0 010-5C11 2 12 7 12 7z"/><path d="M12 7h4.5a2.5 2.5 0 000-5C13 2 12 7 12 7z"/></svg></div>
@@ -831,7 +847,7 @@ footer{background:var(--bg2);border-top:0.5mm solid var(--amber);padding:3.5rem 
         <div class="plan-price" data-period="monthly"><sup>$</sup>29<span class="per">/月</span></div>
         <div class="plan-price" data-period="yearly"><sup>$</sup>290<span class="per">/年</span></div>
         <div class="plan-yearly-note" data-period="yearly">$24.17/月，按年计费 · 免2个月</div>
-        <div class="plan-target">1,000 credits/month</div>
+        <div class="plan-target">每月 1,000 积分</div>
         <p class="plan-desc">适合严肃创作者，在KDP、Gumroad或自有网站上销售完整电子书。</p>
         <div class="plan-divider"></div>
         <ul class="plan-features">
@@ -868,6 +884,25 @@ footer{background:var(--bg2);border-top:0.5mm solid var(--amber);padding:3.5rem 
         </ul>
         <a href="https://app.tubebook.org/signup?plan=pro_audio" class="plan-btn outline">开始使用 Pro Audio</a>
       </div>
+    </div>
+    <!-- Shown by promo-banner.js once the app sells it -->
+    <div class="plan-card plan-wide" id="agency" hidden>
+      <div>
+        <div class="plan-name">Agency</div>
+        <div class="plan-price" data-period="monthly"><sup>$</sup>99<span class="per">/月</span></div>
+        <div class="plan-price" data-period="yearly"><sup>$</sup>990<span class="per">/年</span></div>
+        <div class="plan-yearly-note" data-period="yearly">$82.50/月，按年计费 · 免2个月</div>
+        <div class="plan-target">每月 4,000 积分 + 900 音频积分</div>
+        <p class="plan-desc">适合为众多客户出书的代理机构和出版商。</p>
+        <a href="https://app.tubebook.org/signup?plan=agency" class="plan-btn outline">开始使用 Agency</a>
+      </div>
+      <ul class="plan-features">
+        <li><span class="chk">✓</span>包含 Pro Audio 的全部功能，另加：</li>
+        <li><span class="chk">✓</span>25 个客户或笔名，每个都有自己的作者名、简介、标志、联系页面和报价</li>
+        <li><span class="chk">✓</span>每月 4,000 积分（约 133 个 lead magnet 或 40 本商业电子书，或混合使用）</li>
+        <li><span class="chk">✓</span>每月 900 音频积分（约 3 本高级音色的商业有声书，或 7 本标准音色）</li>
+        <li><span class="chk">✓</span>积分每月补充——未用积分不结转</li>
+      </ul>
     </div>
     <p style="text-align:center;margin-top:2rem;font-size:0.84rem;color:var(--muted);">
       随时取消 · 年付方案支付10个月费用，获得12个月积分 · 每个计费周期（包括年付）积分按月补充，未用积分不结转 · 积分包永不过期 · 先用50个免费积分体验
@@ -968,6 +1003,17 @@ footer{background:var(--bg2);border-top:0.5mm solid var(--amber);padding:3.5rem 
 </section>
 
 <!-- FAQ -->
+<!-- Filled and shown by reviews.js once the app has published reviews -->
+<section class="reviews" id="reviews" hidden>
+  <div class="reviews-inner">
+    <span class="section-label">评价</span>
+    <h2 class="section-title">作者怎么说</h2>
+    <p class="section-sub">只有用 TubeBook 完成过一本书的人才能在这里留言，我们不会改动他们的话。</p>
+    <ul class="reviews-grid"></ul>
+    <p class="reviews-more"><a href="https://app.tubebook.org/feedback">查看全部，或写下您的评价</a></p>
+  </div>
+</section>
+
 <section class="faq-section" id="faq">
   <div class="faq-inner">
     <div class="hiw-header fade-in-up">
@@ -1030,7 +1076,7 @@ footer{background:var(--bg2);border-top:0.5mm solid var(--amber);padding:3.5rem 
       </details>
       <details class="faq-item">
         <summary>我能为客户做书吗？</summary>
-        <div class="faq-a"><p>可以。Pro、Pro Audio 和 BYOK 方案可容纳 3 个客户或笔名。每个都有自己的作者名、简介、标志、联系页面和优惠，创建书籍时指定归属即可。需要更多？欢迎联系我们。</p></div>
+        <div class="faq-a"><p>可以。Pro、Pro Audio 和 BYOK 方案可建 3 个客户或笔名，Agency 方案可建 25 个。每个都有自己的作者名、简介、标志、联系页面和报价，创建书籍时您指定它属于谁。</p></div>
       </details>
       <details class="faq-item">
         <summary>我的书会保留多久？</summary>
@@ -1100,6 +1146,7 @@ footer{background:var(--bg2);border-top:0.5mm solid var(--amber);padding:3.5rem 
     <a href="https://tubebook.org/kdp-spine-calculator">KDP 计算器</a>
     <a href="/zh/privacy">隐私政策</a>
     <a href="/zh/terms">条款</a>
+    <a href="https://app.tubebook.org/feedback">评价与反馈</a>
     <a href="/zh/contact">联系我们</a>
   </div>
   <div class="footer-note">TubeBook（tubebook.org）是独立产品，<strong>与任何其他同名实体或AI应用均无关联</strong>。TubeBook仅通过tubebook.org销售——我们没有授权经销商、终身优惠或无限套餐。</div>
@@ -1165,5 +1212,6 @@ document.querySelectorAll('.fade-in-up').forEach(el=>obs.observe(el));
 })();
 </script>
 <script src="/promo-banner.js" defer></script>
+<script src="/reviews.js" defer></script>
 </body>
 </html>

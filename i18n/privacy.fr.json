@@ -69,7 +69,6 @@
   "83af583e44": "Traitement IA &amp; sous-traitants",
   "8a584ed9f4": "<strong>Requêtes de recherche de sujet.</strong> Le sujet ou la niche que vous saisissez dans « Trouver un sujet », ainsi que les résultats correspondants, sont enregistrés sur votre compte afin que vous puissiez rouvrir la recherche sans la payer à nouveau. Les résultats de recherche sont mis en cache et peuvent être réutilisés pour répondre à une requête équivalente d'un autre utilisateur — l'enregistrement en cache ne contient que le sujet et les données publiques du marché, jamais votre identité ni aucun de vos documents sources.",
   "aec72969df": "<strong>Stripe</strong> — paiements et gestion des abonnements.",
-  "e33b140838": "<strong>Cloudflare</strong> — hébergement, exécution en périphérie, protection DDoS, et les modèles d'IA utilisés pour les illustrations de chapitres et la narration premium.",
   "4767781422": "<strong>Google</strong> — génération de texte et d'images Gemini lorsqu'il est sélectionné ou utilisé en secours.",
   "d6dddb7ee3": "<strong>DeepSeek</strong> et <strong>Anthropic</strong> — génération de texte, édition ou revue de qualité lorsqu'ils sont configurés par TubeBook.",
   "39eba1c5c0": "Si vous narrez un livre, le <strong>texte de ce livre</strong> est envoyé à un fournisseur de synthèse vocale afin qu'il puisse être lu. Rien d'autre ne l'accompagne — ni nom, ni e-mail, ni identifiant de compte — et le fournisseur renvoie l'audio et n'en conserve aucun droit. Le fournisseur dépend de la voix que vous avez choisie et de sa disponibilité :",
@@ -103,5 +102,11 @@
   "59fe96fcef": "<strong>Brevo</strong> — envoi des e-mails.",
   "f3e8b1afba": "<strong>Supadata</strong> — lecture des sous-titres des vidéos YouTube. Il reçoit l'adresse de la vidéo, et rien sur vous.",
   "46cf6647c8": "Les adresses e-mail des lecteurs sont conservées jusqu'à ce que le lecteur ou l'auteur les retire, ou jusqu'à la suppression du livre ou du compte de l'auteur.",
-  "2f4ac8674b": "Si vous ouvrez un lien d'invitation, un cookie retient pendant <strong>30 jours</strong> de quelle invitation il s'agit. Il sert uniquement à créditer les deux parties si vous vous inscrivez."
+  "2f4ac8674b": "Si vous ouvrez un lien d'invitation, un cookie retient pendant <strong>30 jours</strong> de quelle invitation il s'agit. Il sert uniquement à créditer les deux parties si vous vous inscrivez.",
+  "8ed997d25d": "Avis et messages",
+  "623a3ee55e": "Si vous laissez un avis sur TubeBook dans la page Feedback, nous conservons votre note, vos mots, le nom et la profession que vous souhaitez afficher, ainsi que le livre que vous choisissez. Nous affichons l'avis dans l'application et sur tubebook.org uniquement si vous l'acceptez, et vous pouvez le modifier ou le supprimer à tout moment depuis cette page.",
+  "05f118d007": "Si vous signalez un problème ou posez une question, nous conservons votre message et nos réponses avec votre compte.",
+  "866528db7d": "<strong>Cloudflare</strong> — hébergement, edge runtime, protection DDoS, copies de sauvegarde des livres et modèles d'IA utilisés pour les illustrations de chapitres et la narration premium.",
+  "8b26237e49": "Une fois par semaine, les livres sont copiés vers un stockage distinct, afin de pouvoir en restaurer un après une erreur ou une panne. Lorsque vous supprimez un livre ou votre compte, sa copie y est supprimée <strong>sous 30 jours</strong>.",
+  "f5f12b0a3e": "Les avis sont conservés jusqu'à ce que vous les supprimiez. Les avis et les messages sont supprimés avec votre compte."
 }

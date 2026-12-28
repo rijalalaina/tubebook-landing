@@ -130,7 +130,6 @@
   "248e26ecbe": "Starter – 9 $/Monat",
   "4bda43f04f": "Pro – 29 $/Monat",
   "5eb8c3da57": "Pro Audio – 49 $/Monat",
-  "13a0640eec": "Jährliche Abrechnung ist bei jedem kostenpflichtigen Plan verfügbar: Starter 90 $/Jahr, Pro 290 $/Jahr, Pro Audio 490 $/Jahr – etwa zwei Monate gratis.",
   "be4f6c30dc": "Credit-Pakete zum Aufladen",
   "4ae4f1a6fd": "Audio-Credit-Pakete",
   "2e084e6e86": "Sie benötigen kein Abonnement, um ein Hörbuch zu erstellen. Audioguthaben können separat gekauft werden, auf jedem Plan, auch im kostenlosen:",
@@ -438,7 +437,6 @@
   "938f5200b9": "Eine Seite für Ihr Buch",
   "18cc38cef8": "Öffnen Sie <strong>Buchseite</strong> in einem fertigen Buch. Sie erhalten eine öffentliche Seite zum Teilen, mit Cover, Inhalt und einem Button für jeden Ort, an dem das Buch verkauft wird. Sehen Sie sich zuerst die Vorschau an: Niemand sonst sieht die Seite, bis Sie sie veröffentlichen.",
   "87807a9f9b": "Wählen Sie, was Leser für ihre E-Mail-Adresse bekommen: <strong>das erste Kapitel</strong> bei einem Buch, das Sie verkaufen, oder <strong>das ganze Buch</strong> bei einem kostenlosen Ratgeber. Wir senden ihnen den Link per E-Mail, daher gilt eine Adresse erst als bestätigt, wenn ihr Inhaber den Link geöffnet hat.",
-  "8ed4950002": "Laden Sie Ihre Leserliste herunter, wann Sie möchten, oder verbinden Sie Mailchimp, Kit oder Brevo, dann landen bestätigte Leser von selbst dort. Buchseiten sind in jedem Tarif enthalten. In den Tarifen Pro, Pro Audio und BYOK können Sie „Erstellt mit TubeBook“ ausblenden.",
   "a7d655255a": "💡 Die Seite zeigt eine Kontaktadresse, denn Leser geben Ihnen ihre. In vielen Ländern brauchen Sie außerdem eine Datenschutzseite, sobald Sie E-Mail-Adressen sammeln: Fügen Sie deren Link im selben Formular hinzu.",
   "d125ab2e98": "Bevor Sie bei Amazon veröffentlichen",
   "435537fe83": "Der Schritt <strong>Amazon KDP</strong> enthält die Dateien und Texte zum Hochladen sowie eine kurze, für Ihr Buch ausgefüllte Checkliste: ob der Titel passt, welche Druckeinstellungen zur Datei gehören und wie Sie Amazons Frage zu KI beantworten.",
@@ -447,7 +445,6 @@
   "879f802101": "Etsy, Gumroad und Shopify",
   "d56c100ff2": "<strong>Andere Shops</strong> schreibt für jeden davon einen Eintrag, mit Titel, Beschreibung und den Tags oder Suchtexten, die der Shop verlangt. Es zeigt außerdem die Dateien zum Hochladen und wie Sie sie dort ablegen.",
   "92ff23d25e": "Kunden und Pseudonyme",
-  "d4c43a0e9d": "Öffnen Sie <strong>Kunden und Pseudonyme</strong> im Kontomenü, um Bücher für jemand anderen oder unter einem anderen Namen zu erstellen. Jeder Eintrag hat seinen eigenen Autorennamen, seine Biografie, sein Logo, seine Kontaktseite und sein Angebot, und Ihre eigenen Daten bleiben aus diesen Büchern heraus. Beim Erstellen eines Buchs geben Sie an, wem es gehört. Die Tarife Pro, Pro Audio und BYOK umfassen 3 Einträge.",
   "4b596a059c": "Jemanden einladen",
   "0b37beb305": "<strong>Jemanden einladen</strong> im selben Menü gibt Ihnen einen eigenen Link. Zahlt eine Person, die über ihn gekommen ist, zum ersten Mal, erhalten Sie <strong>50 Credits</strong> und sie <strong>20 obendrauf</strong>. Das gilt für Konten, die innerhalb von 30 Tagen nach dem Öffnen des Links im selben Browser erstellt wurden, einmal pro Person. Diese Credits verfallen nie.",
   "8b53c70899": "Öffnen Sie <strong>Kapitelbilder</strong> im Schritt <strong>Cover</strong>: Entfernen Sie das Häkchen bei allen, die nicht passen, oder lassen Sie für dieses eine Kapitel neue Vorschläge zeichnen. Schreiben Sie ein",
@@ -458,5 +455,10 @@
   "27a6b70ef2": "Ihre Antwort erscheint erneut neben der Gliederung. Sie können sie ändern, bis das Schreiben beginnt.",
   "88f86a574c": "Automatische Untertitel schreiben Namen oft falsch. TubeBook liest Titel und Beschreibung des Videos, um sie richtig zu schreiben.",
   "e21ad1c19f": "Videos, die Sie wiederverwenden dürfen",
-  "659b8ccca8": "Manche Creator teilen ihre Videos unter einer Creative-Commons-Lizenz, die anderen die Wiederverwendung erlaubt, wenn sie den Urheber nennen. Entsteht Ihr Buch aus einem solchen Video von jemand anderem, fügt TubeBook eine Seite hinzu, die Creator, Video und Lizenz nennt. Sie müssen nichts tun."
+  "659b8ccca8": "Manche Creator teilen ihre Videos unter einer Creative-Commons-Lizenz, die anderen die Wiederverwendung erlaubt, wenn sie den Urheber nennen. Entsteht Ihr Buch aus einem solchen Video von jemand anderem, fügt TubeBook eine Seite hinzu, die Creator, Video und Lizenz nennt. Sie müssen nichts tun.",
+  "d92373c9a7": "Agency – 99 $/Monat",
+  "e96254b25d": "Alles aus Pro Audio, mit <strong>4.000 Credits/Monat</strong> und Platz für <strong>25 Kunden oder Pseudonyme</strong>.",
+  "c7d3134c15": "Jährliche Abrechnung ist bei jedem kostenpflichtigen Tarif möglich: Starter $90/Jahr, Pro $290/Jahr, Pro Audio $490/Jahr, Agency $990/Jahr — zwei Monate gratis.",
+  "a22c1f3633": "Laden Sie Ihre Leserliste herunter, wann Sie möchten, oder verbinden Sie Mailchimp, Kit oder Brevo, dann landen bestätigte Leser von selbst dort. Buchseiten sind in jedem Tarif enthalten. Mit Pro, Pro Audio, Agency und BYOK können Sie „Made with TubeBook“ ausblenden.",
+  "4d2acf5029": "Öffnen Sie <strong>Kunden und Pseudonyme</strong> im Kontomenü, um Bücher für andere oder unter einem anderen Namen zu erstellen. Jeder Eintrag hat eigenen Autorennamen, eigene Biografie, Logo, Kontaktseite und eigenes Angebot, und Ihre Daten bleiben aus diesen Büchern heraus. Beim Anlegen eines Buchs geben Sie an, wem es gehört. Pro, Pro Audio und BYOK bieten 3 Einträge, der Agency-Plan 25."
 }

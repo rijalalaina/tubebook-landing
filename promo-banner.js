@@ -114,6 +114,9 @@ var PROMO_ENDPOINT = 'https://app.tubebook.org/api/public/promo';
   }
 
   function render(promo) {
+    // The plan is on the page from the day the app can sell it.
+    var agency = document.getElementById('agency');
+    if (agency && promo && promo.agency) agency.hidden = false;
     if (promo && promo.sale) {
       hideStaticPromoCopy();
       applySaleToCards(promo.sale);

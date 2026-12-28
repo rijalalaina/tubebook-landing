@@ -180,6 +180,11 @@ footer { background: var(--bg2); border-top: 0.5mm solid var(--amber); padding: 
       <li>Schreibproben, die Sie bereitstellen, um ein persönliches Stilprofil zu erstellen. Die hochgeladene Datei wird nach dem Lesen gelöscht; die resultierende Stilbeschreibung und kurze Auszüge werden in Ihrem Profil gespeichert, damit Sie sie überprüfen, verfeinern oder löschen können.</li>
       <li><strong>Topic-Rechercheanfragen.</strong> Die Nische oder das Thema, das Sie in „Thema finden“ eingeben, sowie die dafür zurückgegebenen Ergebnisse werden in Ihrem Konto gespeichert, damit Sie die Recherche erneut öffnen können, ohne erneut zu bezahlen. Die Rechercheergebnisse werden zwischengespeichert und können wiederverwendet werden, um eine ähnliche Anfrage eines anderen Benutzers zu beantworten – der zwischengespeicherte Datensatz enthält nur das Thema und öffentliche Marktdaten, niemals Ihre Identität oder Ihr Quellenmaterial.</li>
     </ul>
+    <h3>Bewertungen und Nachrichten</h3>
+    <ul>
+      <li>Wenn Sie TubeBook auf der Feedback-Seite bewerten, speichern wir Ihre Bewertung, Ihren Text, den Namen und Beruf, die Sie anzeigen möchten, und das Buch, das Sie auswählen. Wir zeigen die Bewertung in der App und auf tubebook.org nur, wenn Sie zustimmen, und Sie können sie dort jederzeit ändern oder entfernen.</li>
+      <li>Wenn Sie ein Problem melden oder eine Frage stellen, speichern wir Ihre Nachricht und unsere Antworten zusammen mit Ihrem Konto.</li>
+    </ul>
     <h3>Technische Daten</h3>
     <ul>
       <li>IP-Adresse, Browser- und Geräteinformationen, Protokollzeitstempel.</li>
@@ -213,7 +218,7 @@ footer { background: var(--bg2); border-top: 0.5mm solid var(--amber); padding: 
     <ul>
       <li><strong>Supabase</strong> – Datenbank, Authentifizierung, Speicher.</li>
       <li><strong>Stripe</strong> – Zahlungen und Abonnementverwaltung.</li>
-      <li><strong>Cloudflare</strong> – Hosting, Edge-Runtime, DDoS-Schutz und die KI-Modelle für Kapitelillustrationen und Premium-Narration.</li>
+      <li><strong>Cloudflare</strong> — Hosting, Edge-Runtime, DDoS-Schutz, Sicherungskopien von Büchern und die KI-Modelle für Kapitelillustrationen und Premium-Narration.</li>
       <li><strong>Brevo</strong> – Versand von E-Mails.</li>
       <li><strong>Supadata</strong> – Lesen der Untertitel von YouTube-Videos. Der Dienst erhält die Adresse des Videos und nichts über Sie.</li>
       <li><strong>Google</strong> – Gemini-Text- und Bildgenerierung, wenn ausgewählt oder als Fallback verwendet.</li>
@@ -261,9 +266,11 @@ footer { background: var(--bg2); border-top: 0.5mm solid var(--amber); padding: 
   <h2 id="s4"><span class="sec-num">04</span>Datenaufbewahrung</h2>
   <ul>
     <li>Generierte E-Books werden aufbewahrt, <strong>bis Sie sie löschen</strong> oder bis Ihr Konto gelöscht wird. Wenn Sie ein Buch in der App löschen, werden auch seine Dateien aus unserem Speicher gelöscht.</li>
+    <li>Einmal pro Woche werden Bücher in einen separaten Speicher kopiert, damit eines nach einem Fehler oder Ausfall wiederhergestellt werden kann. Wenn Sie ein Buch oder Ihr Konto löschen, wird seine Kopie dort <strong>innerhalb von 30 Tagen</strong> gelöscht.</li>
     <li>Hörbuch-Narration &mdash; die verlustfreien Master und alles, was daraus erstellt wurde &mdash; wird <strong>zusammen mit dem zugehörigen Buch</strong> aufbewahrt und gelöscht. Audio wird nicht länger aufbewahrt als das ebook.</li>
     <li>Topic-Rechercheergebnisse werden <strong>14 Tage</strong> lang zwischengespeichert, danach wird dieselbe Nische neu recherchiert. Der gespeicherte Datensatz Ihrer eigenen früheren Suchen bleibt in Ihrem Konto verfügbar, bis Sie Ihr Konto löschen.</li>
     <li>E-Mail-Adressen von Lesern werden aufbewahrt, bis sie vom Leser oder vom Autor entfernt werden oder bis das Buch oder das Konto des Autors gelöscht wird.</li>
+    <li>Bewertungen werden aufbewahrt, bis Sie sie entfernen. Bewertungen und Nachrichten werden mit Ihrem Konto gelöscht.</li>
     <li>Konto- und Abrechnungsdaten werden aufbewahrt, solange Ihr Konto aktiv ist und wie gesetzlich vorgeschrieben (in der Regel bis zu 7 Jahre für Rechnungen).</li>
     <li>Sie können jederzeit die Löschung Ihres Kontos beantragen (siehe Abschnitt 7).</li>
   </ul>

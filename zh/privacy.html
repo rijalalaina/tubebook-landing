@@ -180,6 +180,11 @@ footer { background: var(--bg2); border-top: 0.5mm solid var(--amber); padding: 
       <li>您提供的写作样本，用于构建个人风格档案。上传的文件在读取后被删除；生成的风格描述和简短摘录会保留在您的档案中，以便您查看、修改或删除。</li>
       <li><strong>主题研究查询。</strong>您在“查找主题”中输入的主题或利基，以及为其返回的结果，都会与您的账户关联存储，以便您无需再次付费即可重新打开研究。研究结果会被缓存，并可能被用来回答其他用户的等效查询——缓存记录仅包含主题和公开市场数据，绝不包含您的身份或任何源材料。</li>
     </ul>
+    <h3>评价与消息</h3>
+    <ul>
+      <li>如果您在反馈页面评价 TubeBook，我们会保存您的评分、评语、您希望显示的名字和职业，以及您选择的那本书。只有在您同意后，我们才会在应用内和 tubebook.org 上展示该评价，您随时可以在那里修改或删除。</li>
+      <li>如果您报告问题或提出问题，我们会将您的消息和我们的回复与您的账户一并保存。</li>
+    </ul>
     <h3>技术数据</h3>
     <ul>
       <li>IP地址、浏览器和设备信息、日志时间戳。</li>
@@ -213,7 +218,7 @@ footer { background: var(--bg2); border-top: 0.5mm solid var(--amber); padding: 
     <ul>
       <li><strong>Supabase</strong>——数据库、身份验证、存储。</li>
       <li><strong>Stripe</strong>——支付和订阅管理。</li>
-      <li><strong>Cloudflare</strong>——托管、边缘运行时、DDoS 保护，以及用于章节插图和高级旁白的 AI 模型。</li>
+      <li><strong>Cloudflare</strong> — 托管、边缘运行时、DDoS 防护、电子书备份副本，以及用于章节插图和高级旁白的 AI 模型。</li>
       <li><strong>Brevo</strong>——发送电子邮件。</li>
       <li><strong>Supadata</strong>——读取 YouTube 视频的字幕。它只接收视频地址，不会收到任何关于您的信息。</li>
       <li><strong>Google</strong>——Gemini 文本和图像生成（当选中或作为后备时）。</li>
@@ -261,9 +266,11 @@ footer { background: var(--bg2); border-top: 0.5mm solid var(--amber); padding: 
   <h2 id="s4"><span class="sec-num">04</span>数据保留</h2>
   <ul>
     <li>生成的电子书会一直保留，<strong>直到您将其删除</strong>或您的账户被删除为止。在应用中删除一本书时，其文件也会从我们的存储中删除。</li>
+    <li>每周会将电子书复制到单独的存储中，以便在出现误操作或故障后恢复。当您删除电子书或账户时，其副本会在 <strong>30 天内</strong>从那里删除。</li>
     <li>有声书旁白——无损母带及其衍生的所有内容——会<strong>与其所属书籍一起</strong>保留和删除。音频不会比电子书保留更长时间。</li>
     <li>主题研究结果缓存<strong>14 天</strong>，之后同一利基将重新研究。您自己过去搜索的存储记录在您的账户中保持可用，直到您删除账户。</li>
     <li>读者的电子邮箱地址会一直保留，直到读者或作者将其移除，或该书或作者账户被删除。</li>
+    <li>评价会一直保留，直到您将其删除。评价和消息会随您的账户一并删除。</li>
     <li>账户和账单记录在您的账户活跃期间以及法律要求的时间内保留（通常最多7年，用于发票）。</li>
     <li>您可以随时请求删除您的账户（见第7节）。</li>
   </ul>

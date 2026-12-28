@@ -69,7 +69,6 @@
   "d615b20b0e": "tubebook.org",
   "8a584ed9f4": "<strong>Topic-Rechercheanfragen.</strong> Die Nische oder das Thema, das Sie in „Thema finden“ eingeben, sowie die dafür zurückgegebenen Ergebnisse werden in Ihrem Konto gespeichert, damit Sie die Recherche erneut öffnen können, ohne erneut zu bezahlen. Die Rechercheergebnisse werden zwischengespeichert und können wiederverwendet werden, um eine ähnliche Anfrage eines anderen Benutzers zu beantworten – der zwischengespeicherte Datensatz enthält nur das Thema und öffentliche Marktdaten, niemals Ihre Identität oder Ihr Quellenmaterial.",
   "aec72969df": "<strong>Stripe</strong> – Zahlungen und Abonnementverwaltung.",
-  "e33b140838": "<strong>Cloudflare</strong> – Hosting, Edge-Runtime, DDoS-Schutz und die KI-Modelle für Kapitelillustrationen und Premium-Narration.",
   "4767781422": "<strong>Google</strong> – Gemini-Text- und Bildgenerierung, wenn ausgewählt oder als Fallback verwendet.",
   "d6dddb7ee3": "<strong>DeepSeek</strong> und <strong>Anthropic</strong> – Textgenerierung, Bearbeitung oder Qualitätsprüfung, wenn von TubeBook konfiguriert.",
   "39eba1c5c0": "Wenn Sie ein Buch vertonen, wird der <strong>Text dieses Buches</strong> an einen Text-to-Speech-Anbieter gesendet, damit er gesprochen werden kann. Sonst wird nichts mitgesendet – kein Name, keine E-Mail, keine Kontokennung – und der Anbieter gibt Audio zurück und behält keine Rechte daran. Welcher Anbieter verwendet wird, hängt von der gewählten Stimme und der Verfügbarkeit ab:",
@@ -103,5 +102,11 @@
   "59fe96fcef": "<strong>Brevo</strong> – Versand von E-Mails.",
   "f3e8b1afba": "<strong>Supadata</strong> – Lesen der Untertitel von YouTube-Videos. Der Dienst erhält die Adresse des Videos und nichts über Sie.",
   "46cf6647c8": "E-Mail-Adressen von Lesern werden aufbewahrt, bis sie vom Leser oder vom Autor entfernt werden oder bis das Buch oder das Konto des Autors gelöscht wird.",
-  "2f4ac8674b": "Wenn Sie einen Einladungslink öffnen, merkt sich ein Cookie <strong>30 Tage</strong> lang, welche Einladung es war. Es dient nur dazu, beiden Seiten die Credits gutzuschreiben, wenn Sie sich anmelden."
+  "2f4ac8674b": "Wenn Sie einen Einladungslink öffnen, merkt sich ein Cookie <strong>30 Tage</strong> lang, welche Einladung es war. Es dient nur dazu, beiden Seiten die Credits gutzuschreiben, wenn Sie sich anmelden.",
+  "8ed997d25d": "Bewertungen und Nachrichten",
+  "623a3ee55e": "Wenn Sie TubeBook auf der Feedback-Seite bewerten, speichern wir Ihre Bewertung, Ihren Text, den Namen und Beruf, die Sie anzeigen möchten, und das Buch, das Sie auswählen. Wir zeigen die Bewertung in der App und auf tubebook.org nur, wenn Sie zustimmen, und Sie können sie dort jederzeit ändern oder entfernen.",
+  "05f118d007": "Wenn Sie ein Problem melden oder eine Frage stellen, speichern wir Ihre Nachricht und unsere Antworten zusammen mit Ihrem Konto.",
+  "866528db7d": "<strong>Cloudflare</strong> — Hosting, Edge-Runtime, DDoS-Schutz, Sicherungskopien von Büchern und die KI-Modelle für Kapitelillustrationen und Premium-Narration.",
+  "8b26237e49": "Einmal pro Woche werden Bücher in einen separaten Speicher kopiert, damit eines nach einem Fehler oder Ausfall wiederhergestellt werden kann. Wenn Sie ein Buch oder Ihr Konto löschen, wird seine Kopie dort <strong>innerhalb von 30 Tagen</strong> gelöscht.",
+  "f5f12b0a3e": "Bewertungen werden aufbewahrt, bis Sie sie entfernen. Bewertungen und Nachrichten werden mit Ihrem Konto gelöscht."
 }

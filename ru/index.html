@@ -230,6 +230,22 @@ section{padding:6rem 4rem;}
 .plan-target{font-size:0.78rem;font-weight:600;color:var(--amber);margin:0.5rem 0;}
 .plan-desc{font-size:0.84rem;color:var(--muted2);margin:0.6rem 0 1.2rem;line-height:1.5;}
 .plan-divider{height:1px;background:var(--border);margin:1.2rem 0;}
+.plan-wide{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.6fr);gap:1.5rem 3rem;align-items:center;margin-top:1.25rem;text-align:start;}
+.plan-wide[hidden]{display:none;}
+.plan-wide .plan-btn{margin-top:1.2rem;}
+@media(max-width:760px){.plan-wide{grid-template-columns:minmax(0,1fr);}}
+.reviews{background:var(--bg);}
+.reviews[hidden]{display:none;}
+.reviews-inner{max-width:1000px;margin:0 auto;}
+.reviews-grid{list-style:none;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,290px),1fr));gap:1.25rem;margin-top:3rem;}
+.review{display:flex;flex-direction:column;background:var(--card);border:1px solid var(--border);border-radius:var(--radius-lg);padding:1.8rem;}
+.review-stars{color:var(--amber);letter-spacing:0.12em;font-size:1rem;}
+.review blockquote{flex:1;margin:0.9rem 0 1.2rem;font-size:0.95rem;line-height:1.65;white-space:pre-line;overflow-wrap:anywhere;}
+.review strong{display:block;font-size:0.92rem;overflow-wrap:anywhere;}
+.review small{display:block;color:var(--muted2);font-size:0.84rem;overflow-wrap:anywhere;}
+.reviews-more{text-align:center;margin-top:2.5rem;}
+.reviews-more a{color:var(--amber);font-weight:600;}
+a[href$="#byok"]{color:var(--amber);}
 .plan-features{list-style:none;display:flex;flex-direction:column;gap:0.65rem;}
 .plan-features li{font-size:0.85rem;color:var(--muted2);display:flex;align-items:flex-start;gap:8px;}
 .chk{width:16px;height:16px;flex-shrink:0;border-radius:50%;background:var(--amber-dim);border:1px solid rgba(255,107,0,0.3);display:flex;align-items:center;justify-content:center;font-size:0.6rem;color:var(--amber);margin-top:2px;}
@@ -605,7 +621,7 @@ footer{background:var(--bg2);border-top:0.5mm solid var(--amber);padding:3.5rem 
       <div class="feat-card">
         <div class="feat-icon blue"><svg viewBox="0 0 24 24"><path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 00-3-3.87"/><path d="M16 3.13a4 4 0 010 7.75"/></svg></div>
         <h3>Клиенты и псевдонимы</h3>
-        <p>Делайте книги для других или под другим именем. У каждого — своё имя автора, биография, логотип, страница контактов и предложение, а ваши данные в их книги не попадают. <strong>В Pro включено 3.</strong></p>
+        <p>Создавайте книги для других людей или под другим именем. У каждого — своё имя автора, биография, логотип, страница контактов и предложение, а ваши данные в их книги не попадают. <strong>В Pro включено 3, в Agency — 25.</strong></p>
       </div>
       <div class="feat-card">
         <div class="feat-icon amber"><svg viewBox="0 0 24 24"><polyline points="20 12 20 22 4 22 4 12"/><rect x="2" y="7" width="20" height="5"/><line x1="12" y1="22" x2="12" y2="7"/><path d="M12 7H7.5a2.5 2.5 0 010-5C11 2 12 7 12 7z"/><path d="M12 7h4.5a2.5 2.5 0 000-5C13 2 12 7 12 7z"/></svg></div>
@@ -869,6 +885,25 @@ footer{background:var(--bg2);border-top:0.5mm solid var(--amber);padding:3.5rem 
         <a href="https://app.tubebook.org/signup?plan=pro_audio" class="plan-btn outline">Начать с Pro Audio</a>
       </div>
     </div>
+    <!-- Shown by promo-banner.js once the app sells it -->
+    <div class="plan-card plan-wide" id="agency" hidden>
+      <div>
+        <div class="plan-name">Agency</div>
+        <div class="plan-price" data-period="monthly"><sup>$</sup>99<span class="per">/мес</span></div>
+        <div class="plan-price" data-period="yearly"><sup>$</sup>990<span class="per">/год</span></div>
+        <div class="plan-yearly-note" data-period="yearly">$82.50/мес, оплата за год · 2 месяца бесплатно</div>
+        <div class="plan-target">4 000 кредитов + 900 аудиокредитов/мес</div>
+        <p class="plan-desc">Для агентств и издательств, которые делают книги для многих клиентов.</p>
+        <a href="https://app.tubebook.org/signup?plan=agency" class="plan-btn outline">Начать с Agency</a>
+      </div>
+      <ul class="plan-features">
+        <li><span class="chk">✓</span>Всё из Pro Audio, плюс:</li>
+        <li><span class="chk">✓</span>25 клиентов или псевдонимов — у каждого своё имя автора, биография, логотип, страница контактов и предложение</li>
+        <li><span class="chk">✓</span>4 000 кредитов/мес (≈ 133 лид-магнита или 40 коммерческих электронных книг — или комбинируйте)</li>
+        <li><span class="chk">✓</span>900 аудиокредитов/мес (≈ 3 коммерческие аудиокниги на премиум-голосе или 7 на стандартном)</li>
+        <li><span class="chk">✓</span>Кредиты пополняются ежемесячно — неиспользованные не переносятся</li>
+      </ul>
+    </div>
     <p style="text-align:center;margin-top:2rem;font-size:0.84rem;color:var(--muted);">
       Отмена в любой момент · Годовые планы стоят как 10 месяцев и дают 12 месяцев кредитов · Кредиты плана пополняются каждый месяц в любом цикле оплаты, включая годовой, неиспользованные не переносятся · Пакеты кредитов не сгорают · Попробуйте с 50 бесплатными кредитами
     </p>
@@ -968,6 +1003,17 @@ footer{background:var(--bg2);border-top:0.5mm solid var(--amber);padding:3.5rem 
 </section>
 
 <!-- FAQ -->
+<!-- Filled and shown by reviews.js once the app has published reviews -->
+<section class="reviews" id="reviews" hidden>
+  <div class="reviews-inner">
+    <span class="section-label">Отзывы</span>
+    <h2 class="section-title">Что говорят авторы</h2>
+    <p class="section-sub">Писать здесь могут только те, кто закончил книгу с TubeBook, и мы не меняем их слова.</p>
+    <ul class="reviews-grid"></ul>
+    <p class="reviews-more"><a href="https://app.tubebook.org/feedback">Читать все или оставить свой</a></p>
+  </div>
+</section>
+
 <section class="faq-section" id="faq">
   <div class="faq-inner">
     <div class="hiw-header fade-in-up">
@@ -1030,7 +1076,7 @@ footer{background:var(--bg2);border-top:0.5mm solid var(--amber);padding:3.5rem 
       </details>
       <details class="faq-item">
         <summary>Можно делать книги для клиентов?</summary>
-        <div class="faq-a"><p>Да. На тарифах Pro, Pro Audio и BYOK можно вести 3 клиента или псевдонима. У каждого — своё имя автора, биография, логотип, страница контактов и предложение, а при создании книги вы указываете, чья она. Нужно больше? Напишите нам.</p></div>
+        <div class="faq-a"><p>Да. В тарифах Pro, Pro Audio и BYOK — 3 клиента или псевдонима, в Agency — 25. У каждого своё имя автора, биография, логотип, страница контактов и предложение, а при создании книги вы указываете, чья она.</p></div>
       </details>
       <details class="faq-item">
         <summary>Как долго хранятся мои книги?</summary>
@@ -1100,6 +1146,7 @@ footer{background:var(--bg2);border-top:0.5mm solid var(--amber);padding:3.5rem 
     <a href="https://tubebook.org/kdp-spine-calculator">Калькулятор KDP</a>
     <a href="/ru/privacy">Политика конфиденциальности</a>
     <a href="/ru/terms">Условия</a>
+    <a href="https://app.tubebook.org/feedback">Отзывы и обратная связь</a>
     <a href="/ru/contact">Контакты</a>
   </div>
   <div class="footer-note">TubeBook (tubebook.org) — независимый продукт и <strong>не аффилирован с другими организациями или ИИ-приложениями, работающими под похожим названием</strong>. TubeBook продаётся исключительно через tubebook.org — у нас нет авторизованных реселлеров, пожизненных сделок или безлимитных планов.</div>
@@ -1165,5 +1212,6 @@ document.querySelectorAll('.fade-in-up').forEach(el=>obs.observe(el));
 })();
 </script>
 <script src="/promo-banner.js" defer></script>
+<script src="/reviews.js" defer></script>
 </body>
 </html>

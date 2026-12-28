@@ -180,6 +180,11 @@ footer { background: var(--bg2); border-top: 0.5mm solid var(--amber); padding: 
       <li>Échantillons d'écriture que vous fournissez pour créer un profil de style personnel. Le fichier téléversé est supprimé après lecture ; la description de style et les courts extraits sont conservés avec votre profil afin que vous puissiez les consulter, les affiner ou les supprimer.</li>
       <li><strong>Requêtes de recherche de sujet.</strong> Le sujet ou la niche que vous saisissez dans « Trouver un sujet », ainsi que les résultats correspondants, sont enregistrés sur votre compte afin que vous puissiez rouvrir la recherche sans la payer à nouveau. Les résultats de recherche sont mis en cache et peuvent être réutilisés pour répondre à une requête équivalente d'un autre utilisateur — l'enregistrement en cache ne contient que le sujet et les données publiques du marché, jamais votre identité ni aucun de vos documents sources.</li>
     </ul>
+    <h3>Avis et messages</h3>
+    <ul>
+      <li>Si vous laissez un avis sur TubeBook dans la page Feedback, nous conservons votre note, vos mots, le nom et la profession que vous souhaitez afficher, ainsi que le livre que vous choisissez. Nous affichons l'avis dans l'application et sur tubebook.org uniquement si vous l'acceptez, et vous pouvez le modifier ou le supprimer à tout moment depuis cette page.</li>
+      <li>Si vous signalez un problème ou posez une question, nous conservons votre message et nos réponses avec votre compte.</li>
+    </ul>
     <h3>Données techniques</h3>
     <ul>
       <li>Adresse IP, informations sur le navigateur et l'appareil, horodatages des journaux.</li>
@@ -213,7 +218,7 @@ footer { background: var(--bg2); border-top: 0.5mm solid var(--amber); padding: 
     <ul>
       <li><strong>Supabase</strong> — base de données, authentification, stockage.</li>
       <li><strong>Stripe</strong> — paiements et gestion des abonnements.</li>
-      <li><strong>Cloudflare</strong> — hébergement, exécution en périphérie, protection DDoS, et les modèles d'IA utilisés pour les illustrations de chapitres et la narration premium.</li>
+      <li><strong>Cloudflare</strong> — hébergement, edge runtime, protection DDoS, copies de sauvegarde des livres et modèles d'IA utilisés pour les illustrations de chapitres et la narration premium.</li>
       <li><strong>Brevo</strong> — envoi des e-mails.</li>
       <li><strong>Supadata</strong> — lecture des sous-titres des vidéos YouTube. Il reçoit l'adresse de la vidéo, et rien sur vous.</li>
       <li><strong>Google</strong> — génération de texte et d'images Gemini lorsqu'il est sélectionné ou utilisé en secours.</li>
@@ -261,9 +266,11 @@ footer { background: var(--bg2); border-top: 0.5mm solid var(--amber); padding: 
   <h2 id="s4"><span class="sec-num">04</span>Conservation des données</h2>
   <ul>
     <li>Les ebooks générés sont conservés <strong>jusqu'à ce que vous les supprimiez</strong>, ou jusqu'à la suppression de votre compte. Supprimer un livre dans l'application supprime aussi ses fichiers de notre stockage.</li>
+    <li>Une fois par semaine, les livres sont copiés vers un stockage distinct, afin de pouvoir en restaurer un après une erreur ou une panne. Lorsque vous supprimez un livre ou votre compte, sa copie y est supprimée <strong>sous 30 jours</strong>.</li>
     <li>La narration d'audiobook &mdash; les masters sans perte et tout ce qui en est dérivé &mdash; est conservée et supprimée <strong>en même temps que le livre</strong> auquel elle appartient. L'audio n'est pas conservé plus longtemps que l'ebook.</li>
     <li>Les résultats de recherche de sujet sont mis en cache pendant <strong>14 jours</strong>, après quoi la même niche est recherchée à nouveau. L'enregistrement de vos propres recherches passées reste disponible sur votre compte jusqu'à la suppression de votre compte.</li>
     <li>Les adresses e-mail des lecteurs sont conservées jusqu'à ce que le lecteur ou l'auteur les retire, ou jusqu'à la suppression du livre ou du compte de l'auteur.</li>
+    <li>Les avis sont conservés jusqu'à ce que vous les supprimiez. Les avis et les messages sont supprimés avec votre compte.</li>
     <li>Les enregistrements de compte et de facturation sont conservés tant que votre compte est actif et comme l'exige la loi (généralement jusqu'à 7 ans pour les factures).</li>
     <li>Vous pouvez demander la suppression de votre compte à tout moment (voir Section 7).</li>
   </ul>

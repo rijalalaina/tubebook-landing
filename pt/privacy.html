@@ -180,6 +180,11 @@ footer { background: var(--bg2); border-top: 0.5mm solid var(--amber); padding: 
       <li>Amostras de escrita que você fornece para criar um perfil de estilo pessoal. O arquivo enviado é excluído após ser lido; a descrição de estilo resultante e trechos curtos são mantidos com seu perfil para que você possa revisar, refinar ou excluí-los.</li>
       <li><strong>Consultas de pesquisa de tópico.</strong> O nicho ou tópico que você digita em Encontrar um tópico, junto com os resultados retornados, são armazenados na sua conta para que você possa reabrir a pesquisa sem pagar novamente. Os resultados da pesquisa são armazenados em cache e podem ser reutilizados para responder a uma consulta equivalente de outro usuário — o registro em cache contém apenas o tópico e dados públicos de mercado, nunca sua identidade ou qualquer material de origem.</li>
     </ul>
+    <h3>Avaliações e mensagens</h3>
+    <ul>
+      <li>Se você avaliar o TubeBook na página de Feedback, guardamos sua nota, seu texto, o nome e a profissão que você quiser exibir e o livro que você escolher. Mostramos a avaliação no app e em tubebook.org só se você concordar, e você pode alterá-la ou removê-la lá a qualquer momento.</li>
+      <li>Se você relatar um problema ou fizer uma pergunta, guardamos sua mensagem e nossas respostas junto com sua conta.</li>
+    </ul>
     <h3>Dados técnicos</h3>
     <ul>
       <li>Endereço IP, informações do navegador e dispositivo, registros de data e hora.</li>
@@ -213,7 +218,7 @@ footer { background: var(--bg2); border-top: 0.5mm solid var(--amber); padding: 
     <ul>
       <li><strong>Supabase</strong> — banco de dados, autenticação, armazenamento.</li>
       <li><strong>Stripe</strong> — pagamentos e gerenciamento de assinaturas.</li>
-      <li><strong>Cloudflare</strong> — hospedagem, runtime de borda, proteção contra DDoS e os modelos de IA usados para ilustrações de capítulos e narração premium.</li>
+      <li><strong>Cloudflare</strong> — hospedagem, runtime de borda, proteção contra DDoS, cópias de backup dos livros e os modelos de IA usados nas ilustrações dos capítulos e na narração premium.</li>
       <li><strong>Brevo</strong> — envio de e-mails.</li>
       <li><strong>Supadata</strong> — leitura das legendas dos vídeos do YouTube. Recebe o endereço do vídeo e nada sobre você.</li>
       <li><strong>Google</strong> — geração de texto e imagem Gemini quando selecionado ou usado como fallback.</li>
@@ -261,9 +266,11 @@ footer { background: var(--bg2); border-top: 0.5mm solid var(--amber); padding: 
   <h2 id="s4"><span class="sec-num">04</span>Retenção de dados</h2>
   <ul>
     <li>Ebooks gerados são mantidos <strong>até você apagá-los</strong> ou até sua conta ser excluída. Apagar um livro no aplicativo também apaga os arquivos dele do nosso armazenamento.</li>
+    <li>Uma vez por semana, os livros são copiados para um armazenamento separado, para que um deles possa ser recuperado depois de um erro ou de uma falha. Quando você exclui um livro ou sua conta, a cópia dele é apagada lá <strong>em até 30 dias</strong>.</li>
     <li>Narração de audiolivro &mdash; os masters sem perda e tudo o que for construído a partir deles &mdash; é mantida e excluída <strong>junto com o livro</strong> a que pertence. O áudio não é mantido por mais tempo que o ebook.</li>
     <li>Os resultados da pesquisa de tópico são armazenados em cache por <strong>14 dias</strong>, após os quais o mesmo nicho é pesquisado novamente. O registro armazenado de suas próprias pesquisas anteriores permanece disponível na sua conta até que você a exclua.</li>
     <li>Os endereços de e-mail dos leitores são mantidos até que o leitor ou o autor os remova, ou até que o livro ou a conta do autor seja excluída.</li>
+    <li>As avaliações ficam guardadas até você removê-las. Avaliações e mensagens são excluídas junto com sua conta.</li>
     <li>Registros de conta e cobrança são retidos enquanto sua conta estiver ativa e conforme exigido por lei (geralmente até 7 anos para faturas).</li>
     <li>Você pode solicitar a exclusão da sua conta a qualquer momento (consulte a Seção 7).</li>
   </ul>

@@ -180,6 +180,11 @@ footer { background: var(--bg2); border-top: 0.5mm solid var(--amber); padding: 
       <li>Writing samples you provide to build a personal style profile. The uploaded file is deleted after it is read; the resulting style description and short excerpts are kept with your profile so you can review, refine or delete them.</li>
       <li><strong>Topic research queries.</strong> The niche or topic you type into Find a topic, together with the results returned for it, are stored against your account so you can reopen the research without paying for it again. Research results are cached and may be reused to answer an equivalent query from another user — the cached record contains only the topic and public market data, never your identity or any of your source material.</li>
     </ul>
+    <h3>Reviews and messages</h3>
+    <ul>
+      <li>If you review TubeBook on the Feedback page, we store your rating, your words, the name and occupation you want to show, and the book you choose. We show the review in the app and on tubebook.org only if you agree to it, and you can change or remove it there at any time.</li>
+      <li>If you report a problem or ask a question, we store your message and our answers with your account.</li>
+    </ul>
     <h3>Technical data</h3>
     <ul>
       <li>IP address, browser and device info, log timestamps.</li>
@@ -213,7 +218,7 @@ footer { background: var(--bg2); border-top: 0.5mm solid var(--amber); padding: 
     <ul>
       <li><strong>Supabase</strong> — database, authentication, storage.</li>
       <li><strong>Stripe</strong> — payments and subscription management.</li>
-      <li><strong>Cloudflare</strong> — hosting, edge runtime, DDoS protection, and the AI models used for chapter illustrations and premium narration.</li>
+      <li><strong>Cloudflare</strong> — hosting, edge runtime, DDoS protection, backup copies of books, and the AI models used for chapter illustrations and premium narration.</li>
       <li><strong>Brevo</strong> — sending emails.</li>
       <li><strong>Supadata</strong> — reading the captions of YouTube videos. It receives the address of the video, and nothing about you.</li>
       <li><strong>Google</strong> — Gemini text and image generation when selected or used as a fallback.</li>
@@ -261,9 +266,11 @@ footer { background: var(--bg2); border-top: 0.5mm solid var(--amber); padding: 
   <h2 id="s4"><span class="sec-num">04</span>Data retention</h2>
   <ul>
     <li>Generated ebooks are kept <strong>until you delete them</strong>, or until your account is deleted. Deleting a book in the app also deletes its files from our storage.</li>
+    <li>Once a week, books are copied to a separate storage, so that one can be brought back after a mistake or a failure. When you delete a book or your account, its copy is deleted there <strong>within 30 days</strong>.</li>
     <li>Audiobook narration &mdash; the lossless masters and everything built from them &mdash; is kept and deleted <strong>together with the book</strong> it belongs to. Audio is not kept longer than the ebook.</li>
     <li>Topic research results are cached for <strong>14 days</strong>, after which the same niche is researched afresh. The stored record of your own past searches remains available in your account until you delete your account.</li>
     <li>Email addresses of readers are kept until the reader or the author removes them, or until the book or the author's account is deleted.</li>
+    <li>Reviews are kept until you remove them. Reviews and messages are deleted with your account.</li>
     <li>Account and billing records are retained while your account is active and as required by law (typically up to 7 years for invoices).</li>
     <li>You may request deletion of your account at any time (see Section 7).</li>
   </ul>

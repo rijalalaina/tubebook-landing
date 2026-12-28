@@ -69,7 +69,6 @@
   "83af583e44": "Procesamiento de IA y subprocesadores",
   "8a584ed9f4": "<strong>Consultas de investigación de temas.</strong> El nicho o tema que escribes en Buscar un tema, junto con los resultados que devuelve, se guardan en tu cuenta para que puedas reabrir la investigación sin pagar de nuevo. Los resultados de la investigación se almacenan en caché y pueden reutilizarse para responder a una consulta equivalente de otro usuario; el registro en caché contiene solo el tema y los datos públicos del mercado, nunca tu identidad ni tu material fuente.",
   "aec72969df": "<strong>Stripe</strong> — pagos y gestión de suscripciones.",
-  "e33b140838": "<strong>Cloudflare</strong> — hosting, runtime de borde, protección DDoS y los modelos de IA utilizados para las ilustraciones de capítulos y la narración premium.",
   "4767781422": "<strong>Google</strong> — generación de texto e imágenes con Gemini cuando se selecciona o se usa como respaldo.",
   "d6dddb7ee3": "<strong>DeepSeek</strong> y <strong>Anthropic</strong> — generación de texto, edición o revisión de calidad cuando TubeBook los configura.",
   "39eba1c5c0": "Si narras un libro, el <strong>texto de ese libro</strong> se envía a un proveedor de texto a voz para que pueda ser leído. No se envía nada más: ni nombre, ni correo electrónico, ni identificador de cuenta. El proveedor devuelve el audio y no conserva ningún derecho sobre él. El proveedor depende de la voz que elijas y de la disponibilidad:",
@@ -103,5 +102,11 @@
   "59fe96fcef": "<strong>Brevo</strong> — envío de correos.",
   "f3e8b1afba": "<strong>Supadata</strong> — lectura de los subtítulos de los videos de YouTube. Recibe la dirección del video y nada sobre ti.",
   "46cf6647c8": "Las direcciones de correo de los lectores se conservan hasta que el lector o el autor las eliminen, o hasta que se elimine el libro o la cuenta del autor.",
-  "2f4ac8674b": "Si abres un enlace de invitación, una cookie recuerda durante <strong>30 días</strong> qué invitación era. Solo se usa para dar los créditos a ambas partes si te registras."
+  "2f4ac8674b": "Si abres un enlace de invitación, una cookie recuerda durante <strong>30 días</strong> qué invitación era. Solo se usa para dar los créditos a ambas partes si te registras.",
+  "8ed997d25d": "Reseñas y mensajes",
+  "623a3ee55e": "Si dejas una reseña de TubeBook en la página de Feedback, guardamos tu valoración, tus palabras, el nombre y la ocupación que quieras mostrar y el libro que elijas. Mostramos la reseña en la app y en tubebook.org solo si nos das tu permiso, y puedes cambiarla o eliminarla ahí en cualquier momento.",
+  "05f118d007": "Si informas de un problema o haces una pregunta, guardamos tu mensaje y nuestras respuestas junto a tu cuenta.",
+  "866528db7d": "<strong>Cloudflare</strong>: alojamiento, entorno de ejecución en el edge, protección DDoS, copias de seguridad de los libros y los modelos de IA usados para las ilustraciones de los capítulos y la narración premium.",
+  "8b26237e49": "Una vez a la semana, los libros se copian a un almacenamiento aparte, para poder recuperar uno tras un error o un fallo. Cuando eliminas un libro o tu cuenta, su copia se borra de ahí <strong>en un plazo de 30 días</strong>.",
+  "f5f12b0a3e": "Las reseñas se conservan hasta que las elimines. Las reseñas y los mensajes se borran junto con tu cuenta."
 }

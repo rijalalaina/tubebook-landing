@@ -45,16 +45,17 @@ var PROMO_ENDPOINT = 'https://app.tubebook.org/api/public/promo';
   // An automatic sale, when one is running, replaces the free-credit banner
   // and shows the sale price on the pricing cards. The app applies the real
   // discount at checkout; this only announces it, with the same rules:
-  // founding prices are never discounted.
+  // founding prices are never discounted. The last sentence is for people who
+  // already subscribe: the offer also counts when they move to a higher plan.
   var SALE_TEXT = {
-    en: ['{name}: {p}% off all plans', 'Monthly plans: first {m} months. Yearly plans: first year. Until {d}.', 'See prices', '{p}% off your first {m} months', '{p}% off your first year'],
-    fr: ['{name} : -{p} % sur toutes les formules', 'Mensuel : vos {m} premiers mois. Annuel : votre première année. Jusqu’au {d}.', 'Voir les prix', '-{p} % sur vos {m} premiers mois', '-{p} % sur votre première année'],
-    es: ['{name}: {p} % de descuento en todos los planes', 'Mensual: primeros {m} meses. Anual: primer año. Hasta el {d}.', 'Ver precios', '{p} % de descuento en tus primeros {m} meses', '{p} % de descuento en tu primer año'],
-    pt: ['{name}: {p}% de desconto em todos os planos', 'Mensal: primeiros {m} meses. Anual: primeiro ano. Até {d}.', 'Ver preços', '{p}% de desconto nos primeiros {m} meses', '{p}% de desconto no primeiro ano'],
-    de: ['{name}: {p} % Rabatt auf alle Pläne', 'Monatlich: erste {m} Monate. Jährlich: erstes Jahr. Bis {d}.', 'Preise ansehen', '{p} % Rabatt auf Ihre ersten {m} Monate', '{p} % Rabatt auf Ihr erstes Jahr'],
-    ru: ['{name}: скидка {p}% на все планы', 'Ежемесячно: первые {m} мес. Ежегодно: первый год. До {d}.', 'Смотреть цены', 'Скидка {p}% на первые {m} мес.', 'Скидка {p}% на первый год'],
-    zh: ['{name}：全部方案减 {p}%', '月付：前 {m} 个月。年付：首年。截止 {d}。', '查看价格', '前 {m} 个月减 {p}%', '首年减 {p}%'],
-    ar: ['{name}: خصم {p}% على جميع الخطط', 'الشهري: أول {m} أشهر. السنوي: السنة الأولى. حتى {d}.', 'عرض الأسعار', 'خصم {p}% على أول {m} أشهر', 'خصم {p}% على السنة الأولى'],
+    en: ['{name}: {p}% off all plans', 'Monthly plans: first {m} months. Yearly plans: first year. Until {d}.', 'See prices', '{p}% off your first {m} months', '{p}% off your first year', 'Also when you move to a higher plan.'],
+    fr: ['{name} : -{p} % sur toutes les formules', 'Mensuel : vos {m} premiers mois. Annuel : votre première année. Jusqu’au {d}.', 'Voir les prix', '-{p} % sur vos {m} premiers mois', '-{p} % sur votre première année', 'Aussi en passant à une formule supérieure.'],
+    es: ['{name}: {p} % de descuento en todos los planes', 'Mensual: primeros {m} meses. Anual: primer año. Hasta el {d}.', 'Ver precios', '{p} % de descuento en tus primeros {m} meses', '{p} % de descuento en tu primer año', 'También al pasar a un plan superior.'],
+    pt: ['{name}: {p}% de desconto em todos os planos', 'Mensal: primeiros {m} meses. Anual: primeiro ano. Até {d}.', 'Ver preços', '{p}% de desconto nos primeiros {m} meses', '{p}% de desconto no primeiro ano', 'Também ao mudar para um plano superior.'],
+    de: ['{name}: {p} % Rabatt auf alle Pläne', 'Monatlich: erste {m} Monate. Jährlich: erstes Jahr. Bis {d}.', 'Preise ansehen', '{p} % Rabatt auf Ihre ersten {m} Monate', '{p} % Rabatt auf Ihr erstes Jahr', 'Auch beim Wechsel zu einem höheren Plan.'],
+    ru: ['{name}: скидка {p}% на все планы', 'Ежемесячно: первые {m} мес. Ежегодно: первый год. До {d}.', 'Смотреть цены', 'Скидка {p}% на первые {m} мес.', 'Скидка {p}% на первый год', 'Также при переходе на более высокий план.'],
+    zh: ['{name}：全部方案减 {p}%', '月付：前 {m} 个月。年付：首年。截止 {d}。', '查看价格', '前 {m} 个月减 {p}%', '首年减 {p}%', '升级到更高方案同样适用。'],
+    ar: ['{name}: خصم {p}% على جميع الخطط', 'الشهري: أول {m} أشهر. السنوي: السنة الأولى. حتى {d}.', 'عرض الأسعار', 'خصم {p}% على أول {m} أشهر', 'خصم {p}% على السنة الأولى', 'يسري أيضًا عند الانتقال إلى خطة أعلى.'],
   };
 
   function saleText(i, sale) {
@@ -107,10 +108,18 @@ var PROMO_ENDPOINT = 'https://app.tubebook.org/api/public/promo';
     }
     var style = document.createElement('style');
     style.textContent =
-      '.tb-was{font-family:Outfit,sans-serif;font-size:1rem;font-weight:400;color:#7b7d8a;margin-inline-start:0.5rem;}' +
-      '.tb-sale-note{font-size:0.8rem;font-weight:700;color:#ff9542;margin:-0.1rem 0 0.4rem;}' +
+      '.tb-was{font-family:Outfit,sans-serif;font-size:1rem;font-weight:400;color:var(--muted);margin-inline-start:0.5rem;}' +
+      '.tb-sale-note{font-size:0.8rem;font-weight:700;color:var(--amber);margin:-0.1rem 0 0.4rem;}' +
+      '.tb-sale-up{font-weight:600;color:var(--amber);margin:1rem 0 0;}' +
       '#pricing[data-billing="monthly"] .tb-sale-note[data-period="yearly"],#pricing[data-billing="yearly"] .tb-sale-note[data-period="monthly"]{display:none;}';
     document.head.appendChild(style);
+    var grid = document.querySelector('#pricing .pricing-grid');
+    if (grid) {
+      var up = document.createElement('p');
+      up.className = 'tb-sale-up';
+      up.textContent = saleText(0, sale) + (lang === 'zh' ? '。' : '. ') + saleText(5, sale);
+      grid.parentNode.insertBefore(up, grid);
+    }
   }
 
   function render(promo) {
@@ -150,24 +159,22 @@ var PROMO_ENDPOINT = 'https://app.tubebook.org/api/public/promo';
     var style = document.createElement('style');
     style.textContent = [
       '.tb-promo{position:fixed;top:0;left:0;right:0;z-index:200;display:flex;align-items:center;',
-      'justify-content:center;gap:14px;flex-wrap:wrap;padding:9px 44px 9px 20px;',
-      'background:linear-gradient(90deg,#ff6200 0%,#ff8c42 100%);color:#12131a;',
+      'justify-content:center;gap:14px;flex-wrap:wrap;padding:9px 44px;',
+      'background:linear-gradient(90deg,#ff6200 0%,#ff8c42 100%);color:#12131a;font-family:Outfit,sans-serif;',
       'font-size:0.86rem;font-weight:500;line-height:1.35;text-align:center;}',
-      '.tb-promo strong{font-weight:800;}',
+      '.tb-promo strong{font-weight:800;color:inherit;}',
       '.tb-promo a.tb-promo-cta{background:#12131a;color:#fff;text-decoration:none;',
       'padding:4px 14px;border-radius:999px;font-weight:700;font-size:0.82rem;white-space:nowrap;}',
       '.tb-promo a.tb-promo-cta:hover{opacity:0.85;}',
-      '.tb-promo button{position:absolute;right:12px;top:50%;transform:translateY(-50%);',
+      '.tb-promo button{position:absolute;inset-inline-end:12px;top:50%;transform:translateY(-50%);',
       'background:none;border:0;color:#12131a;font-size:20px;line-height:1;cursor:pointer;',
       'opacity:0.55;padding:4px 8px;}',
       '.tb-promo button:hover{opacity:1;}',
-      // index.html's nav is position:fixed and the other four are sticky. A
-      // fixed nav is out of flow and would sit UNDER this banner unless its own
-      // top moves; a sticky one only needs the body pushed down, and then
-      // sticks just below the banner. Both rules together handle both pages.
+      // The header is sticky: the page moves down by the height of this bar, and
+      // the header then stops just below it.
       'html.tb-promo-on body{padding-top:var(--tb-promo-h,44px);}',
-      'html.tb-promo-on nav{top:var(--tb-promo-h,44px);}',
-      '@media(max-width:760px){.tb-promo{font-size:0.78rem;padding:8px 40px 8px 14px;}}',
+      'html.tb-promo-on .site-nav{top:var(--tb-promo-h,44px);}',
+      '@media(max-width:760px){.tb-promo{font-size:0.78rem;padding:8px 40px;}}',
     ].join('');
     document.head.appendChild(style);
 

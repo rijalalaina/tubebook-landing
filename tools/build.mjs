@@ -11,6 +11,7 @@ import { readFileSync, writeFileSync, mkdirSync, existsSync, copyFileSync } from
 import { join, dirname } from "node:path";
 import { fileURLToPath } from "node:url";
 import { LOCALES, DEFAULT_LOCALE, PAGES, keyOf, walk, escapeAttr } from "./i18n.mjs";
+import { frame } from "./frame.mjs";
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..");
 const SITE = "https://tubebook.org";
@@ -30,12 +31,12 @@ function localizeLinks(html, locale) {
     // one path for the whole site — copying the logo into eight directories to
     // satisfy a rewrite would be eight times the bytes for no benefit.
     if (!url.startsWith("/") || url.startsWith("//")) return whole;
-    if (/\.(png|jpe?g|svg|ico|css|js|webp|gif|pdf|xml|txt)$/i.test(url)) return whole;
+    if (/\.(png|jpe?g|svg|ico|css|js|webp|gif|pdf|xml|txt)(\?.*)?$/i.test(url)) return whole;
     return `${attr}="${prefix}${url === "/" ? "/" : url}"`;
   });
 }
 
-/** hreflang, canonical and the switcher — the same block on every page. */
+/** hreflang and canonical — the same block on every page. */
 function headBlock(page, locale) {
   const path = page === "index" ? "/" : `/${page}`;
   const href = (code) =>
@@ -53,7 +54,6 @@ function headBlock(page, locale) {
     `<link rel="alternate" hreflang="x-default" href="${escapeAttr(href(DEFAULT_LOCALE))}" />`,
   );
   lines.push(`<link rel="canonical" href="${escapeAttr(href(locale))}" />`);
-  lines.push(`<script src="/lang-switcher.js" defer></script>`);
   lines.push(END);
   return lines.join("\n");
 }
@@ -67,6 +67,8 @@ function injectHead(html, block) {
   const withoutCanonical = cleaned.replace(/<link rel="canonical"[^>]*>\n?/g, "");
   return withoutCanonical.replace(/<\/head>/i, `${block}\n</head>`);
 }
+
+frame();
 
 let built = 0;
 const gaps = [];
@@ -101,6 +103,8 @@ for (const { code: locale, dir } of targets) {
         `<html lang="${locale}" dir="${dir}">`,
       );
       html = localizeLinks(html, locale);
+      // The pictures of the app's screens exist in every language.
+      html = html.replaceAll("/assets/tour/en-", `/assets/tour/${locale}-`);
     }
 
     // A translated page must have exactly the markup the English one has.

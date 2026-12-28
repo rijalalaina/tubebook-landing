@@ -3,110 +3,23 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<link rel="icon" type="image/png" sizes="32x32" href="/favicon-tubebook_32x32.png" />
 <title>隐私政策 — TubeBook</title>
 <meta name="description" content="TubeBook 如何收集、使用、存储和保护您的个人数据及您生成的内容。" />
+<!-- site:head -->
+<meta name="theme-color" content="#ffffff" />
+<script>(function(){var t,d=document.documentElement;try{t=(document.cookie.match(/(?:^|; )tubebook_theme=(light|dark)/)||[])[1]||localStorage.getItem("tubebook-theme")}catch(e){}var k=t?t==="dark":!matchMedia("(prefers-color-scheme: light)").matches;d.classList.toggle("dark",k);document.querySelector('meta[name="theme-color"]').content=k?"#08090d":"#ffffff"})()</script>
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-tubebook_32x32.png" />
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400;1,700&family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;0,900;1,700&family=Outfit:wght@400;500;600;700&display=swap" />
+<link rel="stylesheet" href="/brand.css?v=7cfbea99" />
+<script src="/header.js?v=e7c6e585" defer></script>
+<!-- /site:head -->
 <style>
-/* ─── TUBEBOOK INNER PAGE — SHARED CSS ─── */
-*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
-:root {
-  --bg: #08090d; --bg2: #0f1118; --bg3: #14171f; --card: #131620;
-  --border: rgba(255,255,255,0.07); --border2: rgba(255,255,255,0.12);
-  --amber:#ff6b00; --amber2:#ff9542; --amber-dim: rgba(255,107,0,0.12);
-  --red: #ff3b3b; --red-dim: rgba(255,59,59,0.12);
-  --green: #2ecc71; --green-dim: rgba(46,204,113,0.11);
-  --text: #f0eee8; --muted: #7b7d8a; --muted2: #a0a3b1;
-  --radius: 14px; --radius-lg: 20px;
-}
-html { scroll-behavior: smooth; }
-body { font-family: 'Outfit', sans-serif; background: var(--bg); color: var(--text); line-height: 1.65; overflow-x: hidden; }
-a { color: var(--amber); text-decoration: none; transition: color 0.2s; }
-a:hover { color: var(--amber2); text-decoration: underline; }
-strong { color: var(--text); font-weight: 600; }
-code, kbd { background: var(--bg3); border: 1px solid var(--border); padding: 2px 7px; border-radius: 5px; font-size: .85em; font-family: 'DM Mono', 'Fira Code', monospace; color: var(--amber2); }
-
-/* NAV */
-nav { position: sticky; top: 0; z-index: 100; display: flex; align-items: center; justify-content: space-between; padding: 1rem 4rem; background: rgba(8,9,13,0.88); backdrop-filter: blur(18px); border-bottom: 1px solid var(--border); }
-.nav-logo { display: flex; align-items: center; gap: 10px; font-size: 1.2rem; font-weight: 700; color: var(--text); text-decoration: none; }
-.nav-logo:hover { text-decoration: none; }
-.logo-icon { width: 30px; height: 30px; border-radius: 8px; background: linear-gradient(135deg, #ff6b00 0%, #cc5700 100%); display: flex; align-items: center; justify-content: center; font-size: 12px; font-weight: 700; color: #fff; flex-shrink: 0; }
-.logo-text span { color: var(--amber); }
-.nav-links { display: flex; align-items: center; gap: 2rem; }
-.nav-links a { color: var(--muted2); font-size: 0.875rem; text-decoration: none; transition: color 0.2s; }
-.nav-links a:hover, .nav-links a.active { color: var(--amber); text-decoration: none; }
-.nav-cta { background: var(--amber); color: #1a1200 !important; font-size: 0.85rem; font-weight: 600; padding: 0.5rem 1.2rem; border-radius: 8px; text-decoration: none !important; transition: background 0.2s; }
-.nav-cta:hover { background: var(--amber2); }
-
-/* LAYOUT */
-.page-wrap { max-width: 860px; margin: 0 auto; padding: 0 2rem 6rem; }
-.page-header { padding: 4rem 0 2.5rem; border-bottom: 1px solid var(--border); margin-bottom: 3rem; position: relative; overflow: hidden; }
-.page-header::after { content: ''; position: absolute; top: 0; inset-inline-end: -40px; width: 340px; height: 220px; background: radial-gradient(ellipse, rgba(255,107,0,0.06) 0%, transparent 70%); pointer-events: none; }
-.breadcrumb { font-size: 0.78rem; color: var(--muted); margin-bottom: 1rem; display: flex; align-items: center; gap: 6px; }
-.breadcrumb a { color: var(--muted); text-decoration: none; }
-.breadcrumb a:hover { color: var(--amber); }
-.breadcrumb span { opacity: 0.4; }
-h1 { font-family: 'Playfair Display', serif; font-size: clamp(2rem, 5vw, 2.8rem); font-weight: 900; line-height: 1.15; letter-spacing: -0.02em; color: var(--text); }
-.page-lead { font-size: 1.05rem; color: var(--muted2); margin-top: 0.8rem; max-width: 580px; line-height: 1.7; }
-.page-meta { font-size: 0.8rem; color: var(--muted); margin-top: 0.6rem; }
-
-/* TYPOGRAPHY */
-h2 { font-family: 'Playfair Display', serif; font-size: 1.45rem; font-weight: 700; color: var(--text); margin: 3rem 0 1rem; letter-spacing: -0.01em; padding-bottom: 0.6rem; border-bottom: 1px solid var(--border); display: flex; align-items: center; gap: 10px; }
-.sec-num { font-family: 'Outfit', sans-serif; font-size: 0.7rem; font-weight: 600; color: var(--amber); background: var(--amber-dim); border: 1px solid rgba(255,107,0,0.22); padding: 0.15rem 0.55rem; border-radius: 100px; letter-spacing: 0.05em; flex-shrink: 0; }
-h3 { font-size: 0.97rem; font-weight: 600; color: var(--text); margin: 1.5rem 0 0.5rem; }
-p { color: var(--muted2); line-height: 1.75; margin-bottom: 0.8rem; }
-ul, ol { color: var(--muted2); padding-inline-start: 1.4rem; line-height: 1.75; }
-li { margin-bottom: 0.45rem; }
-
-/* CARDS */
-.card { background: var(--card); border: 1px solid var(--border); border-radius: var(--radius); padding: 1.6rem 1.8rem; margin: 1rem 0; position: relative; overflow: hidden; }
-.card::before { content: ''; position: absolute; top: 0; inset-inline-start: 0; inset-inline-end: 0; height: 1px; background: linear-gradient(90deg, transparent, rgba(255,107,0,0.18), transparent); }
-
-/* TOC */
-.toc-box { background: var(--bg2); border: 1px solid var(--border); border-radius: var(--radius); padding: 1.4rem 1.8rem; margin-bottom: 2.5rem; }
-.toc-box-title { font-size: 0.72rem; font-weight: 600; color: var(--muted); letter-spacing: 0.1em; text-transform: uppercase; margin-bottom: 0.8rem; }
-.toc-box ol { padding-inline-start: 1.2rem; }
-.toc-box li { margin-bottom: 0.3rem; }
-.toc-box a { font-size: 0.88rem; color: var(--muted2); text-decoration: none; }
-.toc-box a:hover { color: var(--amber); }
-
-/* TABLES */
-table { width: 100%; border-collapse: collapse; margin: 1rem 0; font-size: 0.9rem; }
-th { text-align:start; padding: 0.7rem 0.9rem; font-size: 0.75rem; font-weight: 600; color: var(--muted); letter-spacing: 0.06em; text-transform: uppercase; border-bottom: 1px solid var(--border2); }
-td { padding: 0.7rem 0.9rem; color: var(--muted2); border-bottom: 1px solid var(--border); }
-tr:last-child td { border-bottom: none; }
-td strong { color: var(--text); }
-
-/* PILLS */
-.pill { display: inline-block; background: var(--amber-dim); border: 1px solid rgba(255,107,0,0.25); color: var(--amber2); font-size: 0.72rem; font-weight: 600; padding: 0.2rem 0.65rem; border-radius: 100px; letter-spacing: 0.04em; margin-inline-end: 6px; vertical-align: middle; }
-
-/* ALERT BOXES */
-.alert-warn { background: rgba(255,59,59,0.07); border: 1px solid rgba(255,59,59,0.2); border-radius: var(--radius); padding: 1rem 1.2rem; margin: 1rem 0; font-size: 0.88rem; color: #ff9a9a; }
-.alert-tip { background: var(--green-dim); border: 1px solid rgba(46,204,113,0.2); border-radius: var(--radius); padding: 1rem 1.2rem; margin: 1rem 0; font-size: 0.88rem; color: #7be8a8; }
-.alert-info { background: var(--amber-dim); border: 1px solid rgba(255,107,0,0.2); border-radius: var(--radius); padding: 1rem 1.2rem; margin: 1rem 0; font-size: 0.88rem; color: var(--amber2); }
-
-/* FOOTER */
-footer { background: var(--bg2); border-top: 0.5mm solid var(--amber); padding: 2.5rem 4rem; }
-.footer-inner { max-width: 860px; margin: 0 auto; display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 1rem; }
-.footer-brand { font-size: 0.82rem; color: var(--muted); }
-.footer-brand a { color: var(--amber); text-decoration: none; }
-.footer-links { display: flex; gap: 1.8rem; flex-wrap: wrap; }
-.footer-links a { font-size: 1rem; font-weight: 600; color: var(--text); text-decoration: none; transition: color 0.2s; }
-.footer-links a:hover { color: var(--amber); }
-
-@media (max-width: 760px) {
-  nav { padding: 0.9rem 1.2rem; }
-  .nav-links { display: none; }
-  .page-wrap { padding: 0 1.2rem 4rem; }
-  footer { padding: 2rem 1.2rem; }
-}
-.rights-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin: 1rem 0; }
+.rights-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 0.6rem; margin: 1rem 0; }
+.right-pill { background: var(--bg3); border-radius: 12px; padding: 0.7rem 1rem; color: var(--text); display: flex; gap: 0.6rem; }
+.right-pill::before { content: '✓'; color: var(--green); font-weight: 700; }
 @media (max-width: 500px) { .rights-grid { grid-template-columns: 1fr; } }
-.right-pill { background: var(--card); border: 1px solid var(--border); border-radius: 10px; padding: 0.7rem 1rem; font-size: 0.84rem; color: var(--muted2); display: flex; align-items: center; gap: 8px; }
-.right-pill::before { content: '✓'; color: var(--amber); font-weight: 700; flex-shrink: 0; }
-
 </style>
 <!-- i18n:begin -->
 <link rel="alternate" hreflang="en" href="https://tubebook.org/privacy" />
@@ -119,30 +32,34 @@ footer { background: var(--bg2); border-top: 0.5mm solid var(--amber); padding: 
 <link rel="alternate" hreflang="ar" href="https://tubebook.org/ar/privacy" />
 <link rel="alternate" hreflang="x-default" href="https://tubebook.org/privacy" />
 <link rel="canonical" href="https://tubebook.org/zh/privacy" />
-<script src="/lang-switcher.js" defer></script>
 <!-- i18n:end -->
 </head>
 <body>
 
-<nav>
-  <a href="/zh/" class="nav-logo" style="padding:0;">
-    <img src="/logo-tubebook-1500x450.png" alt="TubeBook" style="height:48px;width:auto;display:block;" />
-  </a>
-  <div class="nav-links">
-    <a href="/zh/help">帮助</a>
-    <a href="/zh/privacy" class="active">隐私</a>
-    <a href="/zh/terms">条款</a>
-    <a href="/zh/contact">联系</a>
+<!-- site:header -->
+<nav class="site-nav">
+  <div class="nav-in">
+    <a href="/zh/" class="nav-logo"><img class="logo-light" src="/assets/logo-light.png" width="152" height="40" alt="TubeBook" /><img class="logo-dark" src="/assets/logo-dark.png" width="152" height="40" alt="TubeBook" /></a>
+    <div class="nav-links">
+      <a href="/zh/#features">功能</a>
+      <a href="https://app.tubebook.org/outline">免费大纲</a>
+      <a href="https://app.tubebook.org/samples">样书</a>
+      <a href="https://app.tubebook.org/convert">转换</a>
+      <a href="/zh/#pricing">价格</a>
+      <a href="/zh/help">帮助</a>
+    </div>
+    <div class="nav-tools"><a href="https://app.tubebook.org/login" class="nav-login">登录</a></div>
+    <a href="https://app.tubebook.org/signup" class="nav-cta">免费开始</a>
   </div>
-  <a href="https://app.tubebook.org" class="nav-cta">打开应用 →</a>
 </nav>
+<!-- /site:header -->
 
 <div class="page-wrap">
   <div class="page-header">
     <div class="breadcrumb"><a href="/zh/">首页</a><span>/</span>隐私政策</div>
     <h1>隐私政策</h1>
     <p class="page-lead">当您使用我们的网站和应用时，TubeBook 如何收集、使用和保护您的信息。</p>
-    <p class="page-meta">最后更新：2026年12月28日</p>
+    <p class="page-meta">最后更新：2026年12月29日</p>
   </div>
 
   <div class="toc-box">
@@ -162,7 +79,7 @@ footer { background: var(--bg2); border-top: 0.5mm solid var(--amber); padding: 
     </ol>
   </div>
 
-  <p style="color:var(--muted2);">使用本服务即表示您同意此处所述的做法。</p>
+  <p>使用本服务即表示您同意此处所述的做法。</p>
 
   <h2 id="s1"><span class="sec-num">01</span>我们收集的信息</h2>
   <div class="card">
@@ -277,6 +194,7 @@ footer { background: var(--bg2); border-top: 0.5mm solid var(--amber); padding: 
 
   <h2 id="s5"><span class="sec-num">05</span>Cookie</h2>
   <p>我们使用严格必要的cookie进行身份验证和会话管理，并使用最少的分析cookie来了解产品使用情况。我们不运行第三方广告跟踪器。</p>
+  <p>两个 cookie 会记住您的语言和浅色或深色页面选择，有效期一年。tubebook.org 与应用共用这两个 cookie，因此您只需选择一次。</p>
   <p>如果您打开邀请链接，一个 cookie 会在 <strong>30 天</strong>内记住是哪个邀请。它仅用于在您注册后为双方发放积分。</p>
 
   <h2 id="s6"><span class="sec-num">06</span>安全</h2>
@@ -307,15 +225,26 @@ footer { background: var(--bg2); border-top: 0.5mm solid var(--amber); padding: 
   <p>隐私问题与数据请求： <a href="mailto:support@tubebook.org">support@tubebook.org</a></p>
 </div>
 
-<footer>
-  <div class="footer-inner">
-    <div class="footer-brand">© <span id="y"></span> TubeBook · <a href="https://tubebook.org">tubebook.org</a></div>
+<!-- site:footer -->
+<footer class="site-foot">
+  <p class="footer-note">TubeBook（tubebook.org）是独立产品，<strong>与任何其他同名实体或AI应用均无关联</strong>。TubeBook仅通过tubebook.org销售——我们没有授权经销商、终身优惠或无限套餐。</p>
+  <div class="footer-in">
+    <div class="footer-brand">© <span class="year">2026</span> TubeBook。保留所有权利。</div>
     <div class="footer-links">
-      <a href="/zh/">首页</a><a href="/zh/help">帮助</a><a href="https://tubebook.org/kdp-spine-calculator">KDP 计算器</a><a href="/zh/privacy">隐私</a><a href="/zh/terms">条款</a><a href="/zh/contact">联系</a>
+      <a href="https://app.tubebook.org/outline">免费大纲</a>
+      <a href="https://app.tubebook.org/samples">样书</a>
+      <a href="https://app.tubebook.org/feedback">反馈</a>
+      <a href="https://app.tubebook.org/ideas">书籍创意</a>
+      <a href="https://app.tubebook.org/convert">免费文件转换器</a>
+      <a href="https://tubebook.org/kdp-spine-calculator">KDP 计算器</a>
+      <a href="/zh/help">帮助与教程</a>
+      <a href="/zh/privacy">隐私</a>
+      <a href="/zh/terms">条款</a>
+      <a href="/zh/contact">联系</a>
     </div>
   </div>
 </footer>
-<script>document.getElementById('y').textContent = new Date().getFullYear();</script>
-<script src="/promo-banner.js" defer></script>
+<script src="/promo-banner.js?v=3e5fb409" defer></script>
+<!-- /site:footer -->
 </body>
 </html>

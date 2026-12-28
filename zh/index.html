@@ -3,7 +3,6 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<link rel="icon" type="image/png" sizes="32x32" href="/favicon-tubebook_32x32.png" />
 <title>TubeBook — 将YouTube视频和文章转化为可出版的电子书</title>
 <meta name="description" content="注册即送 50 个免费积分。把视频、文章、文档或书稿变成一本完整撰写、配有插图的电子书——先用 lead magnet 免费试用，任意一次购买即可解锁所有书籍篇幅。" />
 <meta property="og:type" content="website" />
@@ -15,302 +14,191 @@
 <meta property="og:image:height" content="600" />
 <meta name="twitter:card" content="summary_large_image" />
 <meta name="twitter:image" content="https://tubebook.org/banner-tubebook_1200x600.png" />
+<!-- site:head -->
+<meta name="theme-color" content="#ffffff" />
+<script>(function(){var t,d=document.documentElement;try{t=(document.cookie.match(/(?:^|; )tubebook_theme=(light|dark)/)||[])[1]||localStorage.getItem("tubebook-theme")}catch(e){}var k=t?t==="dark":!matchMedia("(prefers-color-scheme: light)").matches;d.classList.toggle("dark",k);document.querySelector('meta[name="theme-color"]').content=k?"#08090d":"#ffffff"})()</script>
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-tubebook_32x32.png" />
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400;1,700&family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;0,900;1,700&family=Outfit:wght@400;500;600;700&display=swap" />
+<link rel="stylesheet" href="/brand.css?v=7cfbea99" />
+<script src="/header.js?v=e7c6e585" defer></script>
+<!-- /site:head -->
 <style>
-*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
-:root {
-  --bg:#08090d;--bg2:#0f1118;--bg3:#14171f;--card:#131620;
-  --border:rgba(255,255,255,0.07);--border2:rgba(255,255,255,0.12);
-  --amber:#ff6b00;--amber2:#ff9542;--amber-dim:rgba(255,107,0,0.12);
-  --red:#ff3b3b;--red-dim:rgba(255,59,59,0.12);
-  --green:#2ecc71;--green-dim:rgba(46,204,113,0.11);
-  --yellow:#f5c842;--yellow-dim:rgba(245,200,66,0.11);
-  --text:#f0eee8;--muted:#7b7d8a;--muted2:#a0a3b1;
-  --radius:14px;--radius-lg:20px;
-}
-html{scroll-behavior:smooth;}
-body{font-family:'Outfit',sans-serif;background:var(--bg);color:var(--text);overflow-x:hidden;line-height:1.6;}
-nav{position:fixed;top:0;inset-inline-start:0;inset-inline-end:0;z-index:100;display:flex;align-items:center;justify-content:space-between;padding:1.1rem 4rem;background:rgba(8,9,13,0.80);backdrop-filter:blur(18px);border-bottom:1px solid var(--border);}
-.nav-logo{display:flex;align-items:center;gap:10px;font-size:1.35rem;font-weight:700;color:var(--text);text-decoration:none;}
-.logo-icon{width:34px;height:34px;border-radius:9px;background:linear-gradient(135deg,var(--red) 0%,#b72a2a 100%);display:flex;align-items:center;justify-content:center;font-size:14px;font-weight:700;color:#fff;flex-shrink:0;}
-.logo-text span{color:var(--amber);}
-.nav-links{display:flex;align-items:center;gap:2rem;}
-.nav-links a{color:var(--muted2);font-size:0.9rem;text-decoration:none;font-weight:400;transition:color 0.2s;}
-.nav-links a:hover{color:var(--text);}
-.nav-cta{background:var(--amber);color:#1a1200;font-size:0.875rem;font-weight:600;padding:0.55rem 1.35rem;border-radius:8px;text-decoration:none;transition:background 0.2s,transform 0.15s;}
-.nav-cta:hover{background:var(--amber2);transform:translateY(-1px);}
+section { max-width: 1152px; margin: 0 auto; padding: 0 1.5rem 5rem; }
+section h2 { font-size: clamp(1.75rem, 3.4vw, 2.1rem); font-weight: 700; max-width: 46rem; }
+section h3 { font-size: 1.16rem; font-weight: 700; }
+.lead { margin-top: 0.9rem; max-width: 46rem; font-size: 1.1rem; color: var(--muted2); }
+.fine { margin-top: 1.4rem; font-size: 0.95rem; color: var(--muted); }
 
 /* HERO */
-.hero{min-height:100vh;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:7.5rem 1.5rem 5rem;position:relative;overflow:hidden;}
-.hero-orb-1{position:absolute;top:-180px;left:50%;transform:translateX(-50%);width:700px;height:700px;border-radius:50%;background:radial-gradient(circle,rgba(255,107,0,0.08) 0%,transparent 70%);pointer-events:none;}
-.hero-orb-2{position:absolute;bottom:-120px;inset-inline-end:-160px;width:500px;height:500px;border-radius:50%;background:radial-gradient(circle,rgba(255,59,59,0.07) 0%,transparent 70%);pointer-events:none;}
-.hero-badge{display:inline-flex;align-items:center;gap:8px;background:var(--amber-dim);border:1px solid rgba(255,107,0,0.25);color:var(--amber2);font-size:0.8rem;font-weight:500;padding:0.4rem 1rem;border-radius:100px;margin-bottom:1.6rem;animation:fadeDown 0.6s ease both;}
-.hero-badge svg{width:14px;height:14px;fill:var(--amber2);}
-h1{font-family:'Playfair Display',serif;font-size:clamp(2.1rem,4.6vw,3.9rem);font-weight:900;line-height:1.12;letter-spacing:-0.02em;color:var(--text);max-width:980px;animation:fadeUp 0.7s 0.1s ease both;}
-h1 em{font-style:italic;color:var(--amber);display:block;}
-.hero-sub{max-width:700px;margin:1.4rem auto 0;font-size:1.1rem;color:var(--muted2);line-height:1.7;animation:fadeUp 0.7s 0.2s ease both;}
-.hero-sub strong{color:var(--text);}
-.hero-actions{display:flex;align-items:center;gap:1rem;margin-top:2.8rem;flex-wrap:wrap;justify-content:center;animation:fadeUp 0.7s 0.3s ease both;}
-.btn-primary{background:var(--amber);color:#1a1200;font-size:1rem;font-weight:700;padding:0.85rem 2.2rem;border-radius:10px;text-decoration:none;display:flex;align-items:center;gap:8px;transition:background 0.2s,transform 0.15s,box-shadow 0.2s;box-shadow:0 4px 24px rgba(255,107,0,0.25);}
-.btn-primary:hover{background:var(--amber2);transform:translateY(-2px);box-shadow:0 8px 36px rgba(255,107,0,0.35);}
-.btn-secondary{background:transparent;color:var(--muted2);font-size:1rem;font-weight:500;padding:0.85rem 1.8rem;border-radius:10px;text-decoration:none;border:1px solid var(--border2);transition:border-color 0.2s,color 0.2s;}
-.btn-secondary:hover{border-color:var(--amber);color:var(--amber);}
-.hero-try{width:100%;max-width:640px;margin:1.9rem auto 0;animation:fadeUp 0.7s 0.3s ease both;}
-.hero-try label{display:block;font-size:0.95rem;font-weight:600;color:var(--text);margin-bottom:0.7rem;}
-.hero-try-row{display:flex;gap:0.6rem;}
-.hero-try input{flex:1;min-width:0;height:54px;padding:0 1.1rem;border-radius:10px;border:1px solid var(--border2);background:var(--card);color:var(--text);font:inherit;font-size:1rem;}
-.hero-try input::placeholder{color:var(--muted);}
-.hero-try input:focus-visible{outline:2px solid var(--amber);outline-offset:1px;border-color:var(--amber);}
-.hero-try button{height:54px;border:0;cursor:pointer;font-family:inherit;white-space:nowrap;justify-content:center;padding:0 1.6rem;}
-.hero-try p{margin-top:0.8rem;font-size:0.9rem;color:var(--muted2);}
-.hero-try+.hero-actions{margin-top:1.8rem;}
-@media(max-width:600px){.hero-try-row{flex-direction:column;}.hero-try input{flex:none;}.hero-try button{white-space:normal;}}
-.hero-note{margin-top:1.2rem;font-size:0.82rem;color:var(--muted);animation:fadeUp 0.7s 0.4s ease both;}
+.hero { max-width: 900px; padding: 4rem 1.5rem 4rem; text-align: center; }
+.hero h1 { font-size: clamp(2.3rem, 6.4vw, 3.75rem); }
+.hero-new { font-weight: 500; margin-bottom: 1.3rem; }
+.hero-sub { max-width: 42rem; margin: 1.25rem auto 0; font-size: 1.12rem; color: var(--muted2); }
+.hero-try { display: flex; gap: 0.75rem; max-width: 42rem; margin: 2rem auto 0; }
+.hero-try input { flex: 1; min-width: 0; height: 54px; padding: 0 1rem; border: var(--bw) solid var(--border2); border-radius: 12px; background: var(--field); color: var(--text); font: inherit; font-size: 1rem; }
+.hero-try input::placeholder { color: var(--muted); opacity: 1; }
+.hero-try .btn-primary { min-height: 54px; }
+.hero-free { margin-top: 0.8rem; color: var(--muted2); }
+.hero-actions { display: flex; flex-wrap: wrap; justify-content: center; gap: 0.75rem; margin-top: 1.5rem; }
 
-/* DEMO CARD */
-.demo-wrap{margin-top:4.5rem;width:100%;max-width:700px;animation:fadeUp 0.8s 0.5s ease both;}
-.demo-card{background:var(--card);border:1px solid var(--border2);border-radius:var(--radius-lg);padding:1.6rem 1.8rem;position:relative;overflow:hidden;}
-.demo-card::before{content:'';position:absolute;top:0;inset-inline-start:0;inset-inline-end:0;height:1px;background:linear-gradient(90deg,transparent,var(--amber),transparent);}
-.demo-row{display:flex;align-items:center;gap:10px;margin-bottom:1.2rem;}
-.demo-yt{background:var(--red-dim);border:1px solid rgba(255,59,59,0.2);border-radius:8px;padding:0.55rem 0.9rem;font-size:0.8rem;color:#ff7b7b;font-weight:500;display:flex;align-items:center;gap:7px;flex:1;overflow:hidden;white-space:nowrap;text-overflow:ellipsis;}
-.demo-arrow{color:var(--amber);font-size:1.1rem;font-weight:700;flex-shrink:0;animation:pulse 1.5s infinite;}
-.demo-book-tag{background:var(--amber-dim);border:1px solid rgba(255,107,0,0.25);border-radius:8px;padding:0.55rem 0.9rem;font-size:0.8rem;color:var(--amber2);font-weight:500;display:flex;align-items:center;gap:6px;flex-shrink:0;}
-.demo-controls{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-bottom:1rem;}
-.demo-control-chip{background:var(--bg3);border:1px solid var(--border);border-radius:8px;padding:0.55rem 0.85rem;font-size:0.72rem;}
-.chip-label{color:var(--muted);margin-bottom:2px;}
-.chip-value{color:var(--text);font-weight:600;display:flex;align-items:center;gap:6px;}
-.chip-dot{width:7px;height:7px;border-radius:50%;flex-shrink:0;}
-.chip-dot.green{background:var(--green);}
-.chip-dot.yellow{background:var(--yellow);}
-.chip-dot.red{background:var(--red);}
-.demo-steps{display:grid;grid-template-columns:repeat(6,1fr);gap:6px;}
-.demo-step{background:var(--bg3);border:1px solid var(--border);border-radius:8px;padding:0.6rem 0.4rem;text-align:center;font-size:0.66rem;color:var(--muted);line-height:1.3;}
-.demo-step.active{border-color:rgba(255,107,0,0.35);color:var(--amber2);background:var(--amber-dim);}
-.demo-step .step-icon{font-size:0.95rem;margin-bottom:3px;display:block;}
-
-/* LOGOS */
-.logos-section{padding:2.8rem 4rem;border-top:1px solid var(--border);border-bottom:1px solid var(--border);text-align:center;}
-.logos-label{font-size:0.78rem;color:var(--muted);letter-spacing:0.1em;text-transform:uppercase;margin-bottom:1.6rem;}
-.logos-row{display:flex;align-items:center;justify-content:center;gap:3rem;flex-wrap:wrap;}
-.logo-badge{font-size:0.88rem;color:var(--muted);font-weight:500;display:flex;align-items:center;gap:7px;opacity:0.55;filter:grayscale(1);transition:opacity 0.2s,filter 0.2s;}
-.logo-badge:hover{opacity:1;filter:none;}
-.logo-badge .dot{width:6px;height:6px;border-radius:50%;background:var(--amber);opacity:0.5;}
-
-/* SECTIONS */
-section{padding:6rem 4rem;}
-.section-label{display:inline-block;font-size:0.75rem;font-weight:600;color:var(--amber);letter-spacing:0.12em;text-transform:uppercase;margin-bottom:1rem;}
-.section-title{font-family:'Playfair Display',serif;font-size:clamp(2rem,4vw,3rem);font-weight:700;line-height:1.2;letter-spacing:-0.02em;margin-bottom:1rem;}
-.section-sub{font-size:1.05rem;color:var(--muted2);max-width:520px;line-height:1.7;}
+/* SAMPLE BOOKS */
+.samples { display: grid; grid-template-columns: 1fr 1.3fr; align-items: center; gap: 2.5rem; padding: 2.5rem; }
+.samples .btn-primary { margin-top: 1.5rem; }
+.covers { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.25rem; }
+.covers a { color: var(--text); text-decoration: none; }
+.covers img { display: block; width: 100%; height: auto; border-radius: 8px; box-shadow: 0 10px 24px -8px rgba(0, 0, 0, 0.45); transition: transform 0.2s; }
+.covers a:hover img { transform: translateY(-4px); }
+.covers strong { display: block; margin-top: 0.9rem; font-size: 0.95rem; line-height: 1.35; }
+.covers small { display: block; margin-top: 0.3rem; font-size: 0.86rem; line-height: 1.45; color: var(--muted2); }
 
 /* HOW IT WORKS */
-.hiw{background:var(--bg2);}
-.hiw-inner{max-width:1100px;margin:0 auto;}
-.hiw-header{margin-bottom:3.5rem;}
-.steps-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1.5px;background:var(--border);border-radius:var(--radius-lg);overflow:hidden;}
-.step-card.step-wide{grid-column:span 2;}
-.step-card{background:var(--card);padding:2rem 1.4rem;position:relative;transition:background 0.3s;}
-.step-card:hover{background:#181b28;}
-.step-num{font-family:'Playfair Display',serif;font-size:2.4rem;font-weight:900;color:rgba(255,107,0,0.14);line-height:1;margin-bottom:1rem;}
-.step-icon-wrap{width:40px;height:40px;border-radius:10px;background:var(--amber-dim);border:1px solid rgba(255,107,0,0.2);display:flex;align-items:center;justify-content:center;margin-bottom:1rem;}
-.step-icon-wrap svg{width:20px;height:20px;stroke:var(--amber2);fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;}
-.step-icon-wrap.red-tint{background:var(--red-dim);border-color:rgba(255,59,59,0.2);}
-.step-icon-wrap.red-tint svg{stroke:#ff7b7b;}
-.step-card h3{font-size:0.92rem;font-weight:600;margin-bottom:0.4rem;}
-.step-card p{font-size:0.82rem;color:var(--muted2);line-height:1.6;}
-.step-badge{display:inline-block;font-size:0.62rem;font-weight:600;padding:0.18rem 0.55rem;border-radius:100px;margin-top:0.6rem;letter-spacing:0.04em;background:var(--amber-dim);color:var(--amber2);border:1px solid rgba(255,107,0,0.25);}
+.steps { list-style: none; display: grid; grid-template-columns: 1fr 1fr; gap: 3rem 2.5rem; margin-top: 2rem; }
+.steps li { display: grid; grid-template-rows: auto auto 1fr auto; border-top: 2px solid var(--amber); padding-top: 0.9rem; }
+.step-num { font-family: 'Playfair Display', serif; font-size: 1.5rem; font-weight: 700; color: var(--amber); }
+.steps p { margin-top: 0.3rem; color: var(--muted2); }
+.steps img { display: block; width: 100%; height: auto; margin-top: 1.1rem; border-radius: var(--radius); }
 
 /* FIDELITY */
-.fidelity-inner{max-width:1100px;margin:0 auto;}
-.fidelity-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.5px;background:var(--border);border-radius:var(--radius-lg);overflow:hidden;margin-top:3.5rem;}
-.fidelity-card{background:var(--card);padding:2.2rem 2rem;position:relative;overflow:hidden;transition:background 0.3s;}
-.fidelity-card:hover{background:#181b28;}
-.legal-badge{display:inline-flex;align-items:center;gap:7px;font-size:0.72rem;font-weight:700;padding:0.28rem 0.8rem;border-radius:100px;margin-bottom:1.4rem;letter-spacing:0.05em;text-transform:uppercase;}
-.legal-badge.red{background:rgba(255,59,59,0.13);color:#ff7b7b;border:1px solid rgba(255,59,59,0.25);}
-.legal-badge.yellow{background:rgba(245,200,66,0.12);color:var(--yellow);border:1px solid rgba(245,200,66,0.25);}
-.legal-badge.green{background:var(--green-dim);color:var(--green);border:1px solid rgba(46,204,113,0.25);}
-.legal-dot{width:8px;height:8px;border-radius:50%;flex-shrink:0;}
-.legal-dot.red{background:var(--red);}
-.legal-dot.yellow{background:var(--yellow);}
-.legal-dot.green{background:var(--green);}
-.fidelity-card h3{font-family:'Playfair Display',serif;font-size:1.2rem;font-weight:700;margin-bottom:0.5rem;}
-.fidelity-tagline{font-size:0.78rem;font-weight:600;color:var(--muted);text-transform:uppercase;letter-spacing:0.08em;margin-bottom:1rem;}
-.fidelity-card p{font-size:0.88rem;color:var(--muted2);line-height:1.7;margin-bottom:1rem;}
-.fidelity-uses{display:flex;flex-direction:column;gap:0.45rem;margin-top:1.2rem;}
-.fidelity-use{font-size:0.8rem;color:var(--muted2);display:flex;align-items:center;gap:8px;}
-.fidelity-use::before{content:'→';color:var(--amber);font-size:0.8rem;flex-shrink:0;}
-.fidelity-card.highlight-green{background:linear-gradient(160deg,#0d1a12 0%,var(--card) 100%);}
-.fidelity-card.highlight-green::before{content:'';position:absolute;top:0;inset-inline-start:0;inset-inline-end:0;height:2px;background:linear-gradient(90deg,transparent,var(--green),transparent);}
-.ownership-note{background:rgba(255,59,59,0.07);border:1px solid rgba(255,59,59,0.18);border-radius:10px;padding:0.7rem 1rem;margin-top:1.2rem;font-size:0.76rem;color:#ff9a9a;line-height:1.5;display:flex;gap:8px;align-items:flex-start;}
-.kdp-tip{background:var(--green-dim);border:1px solid rgba(46,204,113,0.2);border-radius:10px;padding:0.7rem 1rem;margin-top:1.2rem;font-size:0.76rem;color:#7be8a8;line-height:1.5;display:flex;gap:8px;align-items:flex-start;}
+.fidelity-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.25rem; margin-top: 2rem; }
+.fidelity-card { display: flex; flex-direction: column; align-items: flex-start; background: var(--card); border: var(--bw) solid var(--border); border-radius: var(--radius-lg); box-shadow: var(--shadow); padding: 1.75rem; }
+.legal-badge { display: inline-flex; align-items: center; gap: 7px; font-size: 0.85rem; font-weight: 600; padding: 0.2rem 0.75rem; border-radius: 100px; margin-bottom: 1.1rem; }
+.legal-badge.red { background: var(--red-dim); color: var(--red); }
+.legal-badge.yellow { background: var(--yellow-dim); color: var(--yellow); }
+.legal-badge.green { background: var(--green-dim); color: var(--green); }
+.legal-dot { width: 8px; height: 8px; border-radius: 50%; background: currentColor; }
+.fidelity-tagline { font-weight: 600; color: var(--amber); }
+.fidelity-tagline span { font-weight: 400; color: var(--muted); }
+.fidelity-card h3 { margin: 0.2rem 0 0.6rem; font-size: 1.25rem; }
+.fidelity-card p { color: var(--muted2); }
+.fidelity-uses { display: grid; gap: 0.45rem; margin: 1.1rem 0; }
+.fidelity-use { display: flex; gap: 0.6rem; }
+.ownership-note, .kdp-tip { margin-top: auto; border-radius: 12px; padding: 0.8rem 1rem; font-size: 0.92rem; line-height: 1.55; }
+.ownership-note { background: var(--red-dim); }
+.kdp-tip { background: var(--green-dim); }
 
-/* ANALYSIS */
-.analysis-section{background:var(--bg3);border-top:1px solid var(--border);border-bottom:1px solid var(--border);}
-.analysis-inner{max-width:1100px;margin:0 auto;}
-.analysis-layout{display:grid;grid-template-columns:1fr 1.2fr;gap:5rem;align-items:center;}
-.analysis-card{background:var(--card);border:1px solid var(--border2);border-radius:var(--radius-lg);padding:2rem;position:relative;overflow:hidden;}
-.analysis-card::before{content:'';position:absolute;top:0;inset-inline-start:0;inset-inline-end:0;height:1px;background:linear-gradient(90deg,transparent,var(--amber),transparent);}
-.analysis-title{font-size:0.7rem;color:var(--muted);text-transform:uppercase;letter-spacing:0.1em;margin-bottom:1.4rem;}
-.density-row{display:flex;align-items:center;justify-content:space-between;margin-bottom:0.6rem;}
-.density-label{font-size:0.82rem;color:var(--muted2);}
-.density-score{font-size:0.82rem;font-weight:700;color:var(--amber2);}
-.density-bar-wrap{background:var(--bg3);border-radius:100px;height:5px;margin-bottom:1.4rem;overflow:hidden;}
-.density-bar{height:100%;border-radius:100px;background:linear-gradient(90deg,var(--amber),var(--amber2));transition:width 1s ease;}
-.toc-preview{margin-top:1.4rem;border-top:1px solid var(--border);padding-top:1.2rem;}
-.toc-preview-label{font-size:0.7rem;color:var(--muted);text-transform:uppercase;letter-spacing:0.1em;margin-bottom:0.8rem;}
-.toc-items{display:flex;flex-direction:column;gap:0.5rem;}
-.toc-item{display:flex;align-items:center;gap:10px;font-size:0.82rem;color:var(--muted2);}
-.toc-num{width:20px;height:20px;border-radius:5px;background:var(--amber-dim);border:1px solid rgba(255,107,0,0.2);color:var(--amber2);font-size:0.65rem;font-weight:700;display:flex;align-items:center;justify-content:center;flex-shrink:0;}
-.toc-item span{color:var(--text);font-size:0.82rem;}
-.wc-selector{margin-top:1.4rem;border-top:1px solid var(--border);padding-top:1.2rem;}
-.wc-label{font-size:0.7rem;color:var(--muted);text-transform:uppercase;letter-spacing:0.1em;margin-bottom:0.8rem;}
-.wc-options{display:grid;grid-template-columns:1fr 1fr;gap:8px;}
-.wc-option{background:var(--bg3);border:1px solid var(--border);border-radius:10px;padding:0.7rem 0.9rem;cursor:pointer;transition:all 0.2s;}
-.wc-option.selected{border-color:rgba(255,107,0,0.4);background:var(--amber-dim);}
-.wc-name{font-size:0.8rem;font-weight:600;color:var(--text);}
-.wc-words{font-size:0.72rem;color:var(--muted);}
-.warn-banner{margin-top:0.8rem;background:rgba(245,200,66,0.08);border:1px solid rgba(245,200,66,0.2);border-radius:8px;padding:0.65rem 0.9rem;font-size:0.76rem;color:var(--yellow);line-height:1.5;display:none;gap:8px;align-items:flex-start;}
-.warn-banner.visible{display:flex;}
+/* The tick of the app, in front of each thing in a list. */
+.chk, .fidelity-use::before { content: ''; flex-shrink: 0; width: 1.05rem; height: 1.05rem; margin-top: 0.28rem; background: var(--green); -webkit-mask: var(--tick) center / contain no-repeat; mask: var(--tick) center / contain no-repeat; --tick: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M20 6 9 17l-5-5'/%3E%3C/svg%3E"); }
+
+/* Text beside a box */
+.two { display: grid; grid-template-columns: 1fr 1fr; align-items: center; gap: 3.5rem; }
 
 /* WRITING STYLES */
-.styles-section{background:var(--bg2);}
-.styles-inner{max-width:1100px;margin:0 auto;}
-.styles-layout{display:grid;grid-template-columns:1fr 1fr;gap:4rem;align-items:center;margin-top:3.5rem;}
-.style-tags{display:flex;flex-wrap:wrap;gap:10px;margin-top:2rem;}
-.style-tag{background:var(--card);border:1px solid var(--border2);border-radius:100px;padding:0.5rem 1.1rem;font-size:0.85rem;font-weight:500;color:var(--muted2);cursor:pointer;transition:all 0.2s;user-select:none;}
-.style-tag:hover,.style-tag.active{background:var(--amber-dim);border-color:rgba(255,107,0,0.4);color:var(--amber2);}
-.styles-preview{background:var(--card);border:1px solid var(--border);border-radius:var(--radius-lg);padding:1.8rem;position:relative;overflow:hidden;min-height:240px;}
-.styles-preview::before{content:'';position:absolute;top:0;inset-inline-start:0;inset-inline-end:0;height:1px;background:linear-gradient(90deg,transparent,var(--amber),transparent);}
-.preview-label{font-size:0.7rem;color:var(--muted);letter-spacing:0.1em;text-transform:uppercase;margin-bottom:1rem;}
-.preview-title{font-family:'Playfair Display',serif;font-size:1rem;font-weight:700;color:var(--text);margin-bottom:0.8rem;}
-.preview-text{font-size:0.88rem;color:var(--muted2);line-height:1.75;}
-.preview-text em{color:var(--amber2);font-style:normal;font-weight:600;}
-.preview-style-chip{display:inline-flex;align-items:center;gap:6px;background:var(--amber-dim);border:1px solid rgba(255,107,0,0.2);color:var(--amber2);font-size:0.7rem;font-weight:600;padding:0.2rem 0.65rem;border-radius:100px;margin-bottom:1.2rem;}
+.style-tags { display: flex; flex-wrap: wrap; gap: 0.6rem; margin-top: 1.5rem; }
+.style-tag { min-height: 42px; padding: 0 1.1rem; border: var(--bw) solid var(--border2); border-radius: 100px; background: var(--card); color: var(--text); font: inherit; font-weight: 500; cursor: pointer; }
+.style-tag:hover { background: var(--hover); }
+.style-tag[aria-pressed="true"] { background: var(--amber); border-color: var(--amber); color: var(--on-amber); }
+.styles-preview { min-height: 260px; padding: 2rem; }
+.styles-preview small { font-size: 0.92rem; color: var(--muted); }
+.styles-preview h3 { margin: 0.3rem 0 0.8rem; font-size: 1.3rem; }
+.styles-preview p { font-size: 1.05rem; line-height: 1.75; color: var(--muted2); }
+.styles-preview em { font-style: normal; font-weight: 600; color: var(--amber); }
 
-/* FEATURES */
-.features-inner{max-width:1100px;margin:0 auto;}
-.features-grid{margin-top:3.5rem;display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--border);border-radius:var(--radius-lg);overflow:hidden;}
-.feat-card{background:var(--bg);padding:2rem 1.8rem;transition:background 0.3s;}
-.feat-card:hover{background:var(--card);}
-.feat-icon{width:40px;height:40px;border-radius:10px;display:flex;align-items:center;justify-content:center;margin-bottom:1.2rem;}
-.feat-icon.amber{background:var(--amber-dim);}
-.feat-icon.red{background:var(--red-dim);}
-.feat-icon.blue{background:rgba(80,130,255,0.12);}
-.feat-icon.green{background:var(--green-dim);}
-.feat-icon svg{width:20px;height:20px;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;fill:none;}
-.feat-icon.amber svg{stroke:var(--amber2);}
-.feat-icon.red svg{stroke:#ff6b6b;}
-.feat-icon.blue svg{stroke:#7ab0ff;}
-.feat-icon.green svg{stroke:var(--green);}
-.feat-card h3{font-size:0.98rem;font-weight:600;margin-bottom:0.5rem;}
-.feat-card p{font-size:0.86rem;color:var(--muted2);line-height:1.65;}
-.feat-card a{color:var(--amber2);}
-.feat-new{display:inline-block;font-size:0.62rem;font-weight:700;background:var(--amber-dim);color:var(--amber2);border:1px solid rgba(255,107,0,0.25);padding:0.15rem 0.5rem;border-radius:100px;margin-inline-start:6px;vertical-align:middle;letter-spacing:0.04em;}
+/* FEATURES: columns, so that a short text leaves no hole beside a long one */
+.feats { columns: 3 17rem; column-gap: 2.5rem; margin-top: 2rem; }
+.feat { break-inside: avoid; margin-bottom: 2.2rem; border-top: 2px solid var(--amber); padding-top: 1rem; }
+.feat svg { display: block; width: 24px; height: 24px; margin-bottom: 0.6rem; fill: none; stroke: var(--amber); stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+.feat p { margin-top: 0.4rem; color: var(--muted2); }
+.feat h3 .pill { margin-inline: 4px 0; }
+
+/* READY FOR THE SHOPS */
+.points { list-style: none; display: grid; gap: 1.2rem; margin-top: 1.6rem; }
+.points li { border-inline-start: 3px solid var(--brand); padding-inline-start: 1.1rem; }
+.points p { margin-top: 0.2rem; color: var(--muted2); }
+.kdp { padding: 2rem; }
+.analysis-title { font-family: 'Playfair Display', serif; font-size: 1.16rem; font-weight: 700; margin-bottom: 1rem; }
+.density-row { display: flex; justify-content: space-between; gap: 1rem; padding: 0.45rem 0; border-top: 1px solid var(--line); }
+.density-label { color: var(--muted2); }
+.density-score { font-weight: 600; text-align: end; }
+.toc-preview { margin-top: 1.3rem; }
+.toc-preview-label { font-weight: 600; margin-bottom: 0.5rem; }
+.toc-items { display: grid; gap: 0.5rem; }
+.toc-item { display: flex; align-items: center; gap: 0.7rem; color: var(--muted2); }
+.toc-num { display: inline-flex; align-items: center; justify-content: center; width: 24px; height: 24px; flex-shrink: 0; border-radius: 7px; background: var(--amber-dim); color: var(--amber2); font-size: 0.82rem; font-weight: 700; }
 
 /* PRICING */
-.pricing{background:var(--bg2);}
-.pricing-inner{max-width:1000px;margin:0 auto;text-align:center;}
-.pricing-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1.25rem;margin-top:3.5rem;text-align:start;}
-.plan-card{background:var(--card);border:1px solid var(--border);border-radius:var(--radius-lg);padding:2rem 1.8rem;position:relative;transition:border-color 0.3s,transform 0.3s;}
-.plan-card:hover{transform:translateY(-4px);}
-.plan-card.popular{border-color:rgba(255,107,0,0.4);background:linear-gradient(160deg,#1a1c28 0%,#141620 100%);}
-.popular-badge{position:absolute;top:-13px;left:50%;transform:translateX(-50%);background:var(--amber);color:#1a1200;font-size:0.72rem;font-weight:700;padding:0.28rem 1rem;border-radius:100px;letter-spacing:0.05em;text-transform:uppercase;white-space:nowrap;}
-.plan-name{font-size:0.8rem;font-weight:600;color:var(--muted2);letter-spacing:0.08em;text-transform:uppercase;margin-bottom:0.8rem;}
-.plan-price{font-family:'Playfair Display',serif;font-size:2.6rem;font-weight:900;line-height:1;margin-bottom:0.3rem;}
-.plan-price sup{font-size:1.2rem;vertical-align:super;font-family:'Outfit',sans-serif;font-weight:600;}
-.plan-price .per{font-family:'Outfit',sans-serif;font-size:0.9rem;font-weight:400;color:var(--muted);}
-.billing-switch{display:inline-flex;gap:0.25rem;padding:0.3rem;margin-top:1.6rem;border:1px solid var(--border2);border-radius:999px;background:rgba(255,255,255,0.04);}
-.billing-switch button{font:inherit;font-size:0.9rem;font-weight:600;padding:0.5rem 1.15rem;border:0;border-radius:999px;background:transparent;color:var(--muted2, #aaa);cursor:pointer;display:inline-flex;align-items:center;gap:0.45rem;}
-.billing-switch button[aria-pressed="true"]{background:var(--amber);color:#fff;}
-.billing-switch .bs-save{font-size:0.72rem;font-weight:700;padding:0.12rem 0.5rem;border-radius:999px;background:rgba(46,204,113,0.16);color:var(--green);}
-.billing-switch button[aria-pressed="true"] .bs-save{background:rgba(255,255,255,0.22);color:#fff;}
-.plan-yearly-note{font-size:0.8rem;color:var(--muted2, #aaa);margin:-0.1rem 0 0.4rem;}
-#pricing[data-billing="monthly"] [data-period="yearly"],#pricing[data-billing="yearly"] [data-period="monthly"]{display:none;}
-.plan-target{font-size:0.78rem;font-weight:600;color:var(--amber);margin:0.5rem 0;}
-.plan-desc{font-size:0.84rem;color:var(--muted2);margin:0.6rem 0 1.2rem;line-height:1.5;}
-.plan-divider{height:1px;background:var(--border);margin:1.2rem 0;}
-.plan-wide{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.6fr);gap:1.5rem 3rem;align-items:center;margin-top:1.25rem;text-align:start;}
-.plan-wide[hidden]{display:none;}
-.plan-wide .plan-btn{margin-top:1.2rem;}
-@media(max-width:760px){.plan-wide{grid-template-columns:minmax(0,1fr);}}
-.reviews{background:var(--bg);}
-.reviews[hidden]{display:none;}
-.reviews-inner{max-width:1000px;margin:0 auto;}
-.reviews-grid{list-style:none;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,290px),1fr));gap:1.25rem;margin-top:3rem;}
-.review{display:flex;flex-direction:column;background:var(--card);border:1px solid var(--border);border-radius:var(--radius-lg);padding:1.8rem;}
-.review-stars{color:var(--amber);letter-spacing:0.12em;font-size:1rem;}
-.review blockquote{flex:1;margin:0.9rem 0 1.2rem;font-size:0.95rem;line-height:1.65;white-space:pre-line;overflow-wrap:anywhere;}
-.review strong{display:block;font-size:0.92rem;overflow-wrap:anywhere;}
-.review small{display:block;color:var(--muted2);font-size:0.84rem;overflow-wrap:anywhere;}
-.reviews-more{text-align:center;margin-top:2.5rem;}
-.reviews-more a{color:var(--amber);font-weight:600;}
-a[href$="#byok"]{color:var(--amber);}
-.plan-features{list-style:none;display:flex;flex-direction:column;gap:0.65rem;}
-.plan-features li{font-size:0.85rem;color:var(--muted2);display:flex;align-items:flex-start;gap:8px;}
-.chk{width:16px;height:16px;flex-shrink:0;border-radius:50%;background:var(--amber-dim);border:1px solid rgba(255,107,0,0.3);display:flex;align-items:center;justify-content:center;font-size:0.6rem;color:var(--amber);margin-top:2px;}
-.plan-features li.dimmed{color:var(--muted);}
-.plan-features li.dimmed .chk{background:rgba(255,255,255,0.04);border-color:var(--border);color:transparent;}
-.plan-btn{display:block;text-align:center;margin-top:1.8rem;padding:0.75rem;border-radius:9px;font-size:0.9rem;font-weight:600;text-decoration:none;transition:all 0.2s;}
-.plan-btn.outline{border:1px solid var(--border2);color:var(--muted2);}
-.plan-btn.outline:hover{border-color:var(--amber);color:var(--amber);}
-.plan-btn.filled{background:var(--amber);color:#1a1200;}
-.plan-btn.filled:hover{background:var(--amber2);transform:translateY(-1px);}
+.billing-switch { display: inline-flex; gap: 0.25rem; padding: 0.3rem; margin-top: 1.6rem; border: var(--bw) solid var(--border2); border-radius: 999px; background: var(--card); }
+.billing-switch button { display: inline-flex; align-items: center; gap: 0.5rem; min-height: 40px; padding: 0 1.15rem; border: 0; border-radius: 999px; background: transparent; color: var(--text); font: inherit; font-weight: 600; cursor: pointer; }
+.billing-switch button[aria-pressed="true"] { background: var(--amber); color: var(--on-amber); }
+.bs-save { padding: 0.1rem 0.55rem; border-radius: 999px; background: var(--green-dim); color: var(--green); font-size: 0.82rem; }
+#pricing[data-billing="monthly"] [data-period="yearly"], #pricing[data-billing="yearly"] [data-period="monthly"] { display: none; }
+.pricing-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1.25rem; margin-top: 2.2rem; }
+.plan-card { position: relative; display: flex; flex-direction: column; padding: 1.6rem 1.5rem; }
+.plan-card.popular { border: 2px solid var(--brand); }
+.popular-badge { position: absolute; top: -0.95rem; inset-inline-start: 1.4rem; padding: 0.2rem 0.85rem; border-radius: 100px; background: var(--amber); color: var(--on-amber); font-size: 0.82rem; font-weight: 600; }
+.plan-price { margin-top: 0.7rem; font-family: 'Playfair Display', serif; font-size: 2.35rem; font-weight: 900; line-height: 1.1; }
+.plan-price sup { font-size: 1em; vertical-align: baseline; }
+.plan-price .per { font-family: 'Outfit', sans-serif; font-size: 1rem; font-weight: 400; color: var(--muted); margin-inline-start: 0.25rem; }
+.plan-yearly-note { margin-top: 0.35rem; font-size: 0.92rem; color: var(--muted); }
+.plan-target { margin-top: 0.6rem; font-weight: 600; color: var(--amber); }
+.plan-desc { margin-top: 0.4rem; color: var(--muted2); }
+.plan-features { list-style: none; flex: 1; display: flex; flex-direction: column; gap: 0.6rem; margin-top: 1.2rem; }
+.plan-features li { display: flex; align-items: flex-start; gap: 0.55rem; font-size: 0.95rem; line-height: 1.5; }
+.plan-features .chk { margin-top: 0.18rem; }
+.plan-btn { margin-top: 1.5rem; }
+.plan-wide { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.6fr); align-items: center; gap: 1.5rem 3rem; margin-top: 1.25rem; padding: 1.8rem; }
+.plan-wide .plan-features { margin-top: 0; }
+.packs { display: grid; grid-template-columns: 1fr 1fr; gap: 2.5rem; margin-top: 3.5rem; }
+.packs > div { display: flex; flex-direction: column; align-items: flex-start; }
+.packs h3, #byok > h3 { font-size: 1.35rem; }
+.packs p, #byok > p:not(.fine) { margin-top: 0.4rem; color: var(--muted2); }
+.pack-list { list-style: none; width: 100%; margin: auto 0 1rem; }
+.packs p + .pack-list { margin-top: 1.2rem; }
+.pack-list li { display: flex; align-items: center; gap: 1rem; padding: 0.95rem 1.3rem; }
+.pack-list li + li { border-top: 1px solid var(--line); }
+.pack-price { width: 3.6rem; flex-shrink: 0; font-family: 'Playfair Display', serif; font-size: 1.5rem; font-weight: 700; }
+.pack-list strong { display: block; }
+.pack-list small { font-size: 0.92rem; color: var(--muted2); }
+#byok { margin-top: 3.5rem; }
+#byok > p { max-width: 46rem; }
+#byok > .fine { margin-top: 1.4rem; }
+.byok-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 1.25rem; margin-top: 1.5rem; }
+
+/* REVIEWS */
+.reviews-grid { list-style: none; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 290px), 1fr)); gap: 1.25rem; margin: 2rem 0 1.5rem; }
+.review { display: flex; flex-direction: column; padding: 1.6rem; }
+.review-stars { color: var(--amber); letter-spacing: 0.12em; }
+.review blockquote { flex: 1; margin: 0.7rem 0 1rem; white-space: pre-line; overflow-wrap: anywhere; }
+.review strong { display: block; overflow-wrap: anywhere; }
+.review small { color: var(--muted2); font-size: 0.92rem; overflow-wrap: anywhere; }
+
+/* FAQ */
+.faq-list { margin-top: 2rem; overflow: hidden; }
+.faq-item + .faq-item { border-top: 1px solid var(--line); }
+.faq-item summary { display: flex; justify-content: space-between; align-items: center; gap: 1rem; padding: 1.05rem 1.5rem; font-size: 1.04rem; font-weight: 600; list-style: none; cursor: pointer; transition: color 0.15s; }
+.faq-item summary::-webkit-details-marker { display: none; }
+.faq-item summary::after { content: '+'; flex-shrink: 0; font-size: 1.5rem; font-weight: 400; line-height: 1; color: var(--amber); transition: transform 0.2s; }
+.faq-item[open] summary::after { transform: rotate(45deg); }
+.faq-item summary:hover { color: var(--amber); }
+.faq-item summary:focus-visible { outline-offset: -3px; }
+.faq-a { max-width: 60rem; padding: 0 1.5rem 1.3rem; color: var(--muted2); }
 
 /* CTA */
-.cta-section{background:var(--bg);text-align:center;position:relative;overflow:hidden;}
-.cta-orb{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:600px;height:300px;border-radius:50%;background:radial-gradient(ellipse,rgba(255,107,0,0.07) 0%,transparent 70%);pointer-events:none;}
-.cta-inner{position:relative;z-index:1;max-width:680px;margin:0 auto;}
+.cta { padding: 3rem 1.5rem; text-align: center; }
+.cta h2, .cta .lead { margin-inline: auto; }
+.cta .btn-primary { margin-top: 1.6rem; }
 
-/* FOOTER */
-footer{background:var(--bg2);border-top:0.5mm solid var(--amber);padding:3.5rem 4rem;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:1.5rem;}
-.footer-brand{font-size:0.82rem;color:var(--muted);}
-.footer-brand a{color:var(--amber);text-decoration:none;}
-.footer-links{display:flex;gap:2rem;flex-wrap:wrap;}
-.footer-links a{font-size:1rem;font-weight:600;color:var(--text);text-decoration:none;transition:color 0.2s;}
-.footer-links a:hover{color:var(--amber);}
-
-/* ANIMATIONS */
-@keyframes fadeUp{from{opacity:0;transform:translateY(24px);}to{opacity:1;transform:translateY(0);}}
-@keyframes fadeDown{from{opacity:0;transform:translateY(-12px);}to{opacity:1;transform:translateY(0);}}
-@keyframes pulse{0%,100%{transform:translateX(0);opacity:1;}50%{transform:translateX(3px);opacity:0.7;}}
-@keyframes blink{0%,100%{opacity:1;}50%{opacity:0;}}
-.typing-cursor{display:inline-block;width:2px;height:1em;background:var(--amber);margin-inline-start:2px;vertical-align:text-bottom;animation:blink 0.9s infinite;}
-.fade-in-up{opacity:0;transform:translateY(30px);transition:opacity 0.7s ease,transform 0.7s ease;}
-.fade-in-up.visible{opacity:1;transform:translateY(0);}
-
-/* RESPONSIVE */
-.samples-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:2rem;max-width:1000px;margin:3rem auto 0;}.sample-card{display:flex;flex-direction:column;text-decoration:none;color:var(--text);}.sample-card img{width:100%;height:auto;border-radius:10px;box-shadow:0 18px 40px rgba(0,0,0,0.35);transition:transform 0.2s;}.sample-card:hover img,.sample-card:focus-visible img{transform:translateY(-4px);}.sample-card strong{display:block;margin-top:1.2rem;font-size:1.05rem;line-height:1.35;}.sample-card small{display:block;margin-top:0.4rem;color:var(--muted2);font-size:0.88rem;}.samples-more{text-align:center;margin-top:2.5rem;}
-@media(max-width:1400px){.steps-grid{grid-template-columns:repeat(3,1fr);}.step-card.step-wide{grid-column:auto;}.pricing-grid{grid-template-columns:repeat(2,1fr);}}
-@media(max-width:1000px){.steps-grid{grid-template-columns:1fr 1fr;}.fidelity-grid{grid-template-columns:1fr;}.styles-layout{grid-template-columns:1fr;gap:2.5rem;}.analysis-layout{grid-template-columns:1fr;gap:2.5rem;}.features-grid{grid-template-columns:1fr 1fr;}.pricing-grid{grid-template-columns:1fr;}}
-@media(max-width:760px){nav{padding:1rem 1.5rem;}.nav-links{display:none;}section{padding:4.5rem 1.5rem;}.logos-section{padding:2rem 1.5rem;}.steps-grid{grid-template-columns:1fr;}.features-grid{grid-template-columns:1fr;}.samples-grid{grid-template-columns:1fr;max-width:300px;}footer{padding:2.5rem 1.5rem;}}
-
-    .faq-section { padding: 6rem 4rem; background: var(--bg2); }
-    .faq-inner { max-width: 820px; margin: 0 auto; }
-    .faq-list { margin-top: 3rem; display: flex; flex-direction: column; gap: 0.75rem; }
-    .faq-item { background: var(--card); border: 1px solid var(--border); border-radius: var(--radius-lg); overflow: hidden; }
-    .faq-item summary { cursor: pointer; padding: 1.15rem 1.4rem; font-weight: 600; font-size: 1rem; list-style: none; display: flex; justify-content: space-between; align-items: center; gap: 1rem; transition: color .15s; }
-    .faq-item summary::-webkit-details-marker { display: none; }
-    .faq-item summary::after { content: "+"; font-size: 1.4rem; font-weight: 400; color: var(--amber); line-height: 1; flex-shrink: 0; transition: transform .2s; }
-    .faq-item[open] summary::after { transform: rotate(45deg); }
-    .faq-item summary:hover { color: var(--amber); }
-    .faq-item[open] { border-color: var(--border2); }
-    .faq-a { padding: 0 1.4rem 1.25rem; color: var(--muted2); font-size: 0.94rem; line-height: 1.7; }
-    .faq-a p { margin: 0; }
-    .faq-a strong { color: var(--fg, #fff); font-weight: 600; }
-    @media (max-width: 720px) {
-      .faq-section { padding: 4rem 1.25rem; }
-      .faq-item summary { padding: 1rem 1.1rem; font-size: 0.95rem; }
-      .faq-a { padding: 0 1.1rem 1.1rem; }
-    }
-
-    .footer-note { max-width: 780px; margin: 1.25rem auto 0; font-size: 0.78rem; line-height: 1.6; color: var(--muted); text-align: center; }
-    .footer-note strong { color: var(--muted2); font-weight: 600; }
-
-
-/* Credit packs (3 per row) and the demo steps stack on phones instead of spilling past the screen edge. */
-.packs-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem;max-width:780px;margin:0 auto;}
-@media(max-width:760px){.packs-grid{grid-template-columns:1fr;}.demo-steps{grid-template-columns:repeat(3,1fr);}}
+@media (max-width: 1080px) {
+  .pricing-grid { grid-template-columns: 1fr 1fr; }
+  .samples { grid-template-columns: 1fr; gap: 2rem; }
+  .fidelity-grid { grid-template-columns: 1fr; }
+  .two { grid-template-columns: 1fr; gap: 2rem; }
+}
+@media (max-width: 700px) {
+  section { padding: 0 1rem 3.75rem; }
+  .hero { padding: 2.5rem 1rem 3rem; }
+  .hero-try { flex-direction: column; }
+  .hero-try input { flex: none; }
+  .samples { padding: 1.5rem 1.1rem; }
+  .covers { gap: 0.75rem; }
+  .covers strong { font-size: 0.86rem; }
+  .covers small { display: none; }
+  .steps, .packs, .byok-grid, .pricing-grid, .plan-wide { grid-template-columns: minmax(0, 1fr); }
+  .kdp, .styles-preview, .fidelity-card { padding: 1.4rem 1.2rem; }
+  .faq-item summary { padding: 0.95rem 1.1rem; }
+  .faq-a { padding: 0 1.1rem 1.1rem; }
+}
 </style>
 <!-- i18n:begin -->
 <link rel="alternate" hreflang="en" href="https://tubebook.org/" />
@@ -323,183 +211,104 @@ footer{background:var(--bg2);border-top:0.5mm solid var(--amber);padding:3.5rem 
 <link rel="alternate" hreflang="ar" href="https://tubebook.org/ar/" />
 <link rel="alternate" hreflang="x-default" href="https://tubebook.org/" />
 <link rel="canonical" href="https://tubebook.org/zh/" />
-<script src="/lang-switcher.js" defer></script>
 <!-- i18n:end -->
 </head>
 <body>
-
-<!-- NAV -->
-<nav>
-  <a href="/zh/" class="nav-logo" style="padding:0;">
-    <img src="/logo-tubebook-1500x450.png" alt="TubeBook" style="height:48px;width:auto;display:block;" />
-  </a>
-  <div class="nav-links">
-    <a href="#how-it-works">工作原理</a>
-    <a href="#fidelity">保真模式</a>
-    <a href="#samples">示例图书</a>
-    <a href="#features">功能</a>
-    <a href="#pricing">定价</a>
-    <a href="#faq">常见问题</a>
+<!-- site:header -->
+<nav class="site-nav">
+  <div class="nav-in">
+    <a href="/zh/" class="nav-logo"><img class="logo-light" src="/assets/logo-light.png" width="152" height="40" alt="TubeBook" /><img class="logo-dark" src="/assets/logo-dark.png" width="152" height="40" alt="TubeBook" /></a>
+    <div class="nav-links">
+      <a href="/zh/#features">功能</a>
+      <a href="https://app.tubebook.org/outline">免费大纲</a>
+      <a href="https://app.tubebook.org/samples">样书</a>
+      <a href="https://app.tubebook.org/convert">转换</a>
+      <a href="/zh/#pricing">价格</a>
+      <a href="/zh/help">帮助</a>
+    </div>
+    <div class="nav-tools"><a href="https://app.tubebook.org/login" class="nav-login">登录</a></div>
+    <a href="https://app.tubebook.org/signup" class="nav-cta">免费开始</a>
   </div>
-  <a href="https://app.tubebook.org/signup" class="nav-cta">免费开始 →</a>
 </nav>
+<!-- /site:header -->
 
 <!-- HERO -->
 <section class="hero">
-  <div class="hero-orb-1"></div>
-  <div class="hero-orb-2"></div>
-  <div class="hero-badge">
-    <svg viewBox="0 0 24 24"><path d="M13 10V3L4 14h7v7l9-11h-7z"/></svg>
-    新功能：每条事实都能看到视频中的对应时间点
-  </div>
-  <h1>找到主题，收集来源。<br><em>出版书籍——以任何语言，印刷版或音频版。</em></h1>
-  <p class="hero-sub">TubeBook 不是转录工具——它会<strong>写出一本完整的书</strong>。添加视频、文章、文档或您自己的手稿，在动笔之前先确认提纲，默认情况下，书中的每个事实都<strong>只来自您的来源</strong>。</p>
+  <p class="hero-new"><span class="pill">新</span> 查看每个事实对应的视频片段</p>
+  <h1>粘贴一个视频，<em>得到一本完整的书。</em></h1>
+  <p class="hero-sub">TubeBook 会读取您的视频、文章和文档，写出整本书：章节、插图、封面和文件。动笔之前，先由您确认提纲。</p>
   <form class="hero-try" action="https://app.tubebook.org/outline" method="get">
-    <label for="try-url">粘贴一个 YouTube 视频链接</label>
-    <div class="hero-try-row">
-      <input id="try-url" name="url" type="text" inputmode="url" autocomplete="off" required maxlength="300" dir="ltr" placeholder="https://www.youtube.com/watch?v=…">
-      <button type="submit" class="btn-primary">看看它能变成什么书</button>
-    </div>
-    <p>免费，无需账户：TubeBook 会读取视频，并为您展示书名和每一章。</p>
+    <input name="url" type="text" inputmode="url" autocomplete="off" required maxlength="300" dir="ltr" aria-label="粘贴一个 YouTube 视频链接" placeholder="https://www.youtube.com/watch?v=…" />
+    <button type="submit" class="btn-primary">显示这本书</button>
   </form>
+  <p class="hero-free">免费，无需账户：您会看到书名和每一章。</p>
   <div class="hero-actions">
-    <a href="https://app.tubebook.org/signup" class="btn-secondary">免费生成您的第一本电子书</a>
-    <a href="#how-it-works" class="btn-secondary">查看工作原理</a>
-  </div>
-  <p class="hero-note">免费套餐 · 注册即送 50 积分 · 无需信用卡</p>
-
-  <div class="demo-wrap">
-    <div class="demo-card">
-      <div class="demo-row">
-        <div class="demo-yt">
-          <span style="color:var(--red);font-size:0.9rem;flex-shrink:0;">▶</span>
-          youtube.com/watch?v=<span id="typing-url"></span><span class="typing-cursor"></span>
-        </div>
-        <div class="demo-arrow">→</div>
-        <div class="demo-book-tag">📖 电子书</div>
-      </div>
-      <div class="demo-controls">
-        <div class="demo-control-chip">
-          <div class="chip-label">保真模式</div>
-          <div class="chip-value" id="demo-fidelity"><span class="chip-dot green"></span> 低 — 商业就绪</div>
-        </div>
-        <div class="demo-control-chip">
-          <div class="chip-label">写作风格</div>
-          <div class="chip-value" id="demo-style">✦ 专业</div>
-        </div>
-      </div>
-      <div class="demo-steps">
-        <div class="demo-step"><span class="step-icon">🎬</span>分析</div>
-        <div class="demo-step"><span class="step-icon">⚙️</span>配置</div>
-        <div class="demo-step"><span class="step-icon">📋</span>预览目录</div>
-        <div class="demo-step"><span class="step-icon">✍️</span>撰写</div>
-        <div class="demo-step"><span class="step-icon">🔍</span>质量检查</div>
-        <div class="demo-step"><span class="step-icon">📄</span>导出</div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- LOGOS -->
-<div class="logos-section">
-  <p class="logos-label">基于世界一流的基础设施构建</p>
-  <div class="logos-row">
-    <div class="logo-badge"><div class="dot"></div>多模型AI</div>
-    <div class="logo-badge"><div class="dot"></div>Supabase</div>
-    <div class="logo-badge"><div class="dot"></div>Cloudflare Workers</div>
-    <div class="logo-badge"><div class="dot"></div>Stripe Payments</div>
-    <div class="logo-badge"><div class="dot"></div>TanStack Start</div>
-  </div>
-</div>
-
-<!-- HOW IT WORKS -->
-<section class="hiw" id="how-it-works">
-  <div class="hiw-inner">
-    <div class="hiw-header fade-in-up">
-      <span class="section-label">流程</span>
-      <h2 class="section-title">七步，一本可出版的书</h2>
-      <p class="section-sub">从一个研究过的主题开始，或直接使用你自己的来源。无论哪种方式，你都要在写一个字之前批准结构。</p>
-    </div>
-    <div class="steps-grid fade-in-up">
-      <div class="step-card">
-        <div class="step-num">01</div>
-        <div class="step-icon-wrap red-tint"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg></div>
-        <h3>寻找主题 <span style="font-size:0.7rem;color:var(--muted);font-weight:400;">（可选）</span></h3>
-        <p>输入一个细分领域，查看人们在亚马逊和谷歌上实际输入的短语，哪些显示出购书意图，以及每个短语的竞争程度——然后从空白中构建一个图书概念。5个积分，14天内免费重新打开。</p>
-      </div>
-      <div class="step-card">
-        <div class="step-num">02</div>
-        <div class="step-icon-wrap red-tint"><svg viewBox="0 0 24 24"><path d="M15 10l-4 4-4-4"/><circle cx="12" cy="12" r="10"/></svg></div>
-        <h3>添加来源</h3>
-        <p>让 TubeBook 为您的主题筛选最多25个视频、文章和文档——仅限它能读取的——或添加您自己的：YouTube 视频、整个播放列表或频道、网页、<strong>Word、PowerPoint 和 PDF 文件</strong>，或粘贴整个500页手稿。每本书最多25个来源。</p>
-      </div>
-      <div class="step-card">
-        <div class="step-num">03</div>
-        <div class="step-icon-wrap"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 8v4l3 3"/></svg></div>
-        <h3>自动来源分析</h3>
-        <p>TubeBook读取每个来源，检测语言，并在写一个字之前映射所有来源的主题、议题和受众。</p>
-      </div>
-      <div class="step-card">
-        <div class="step-num">04</div>
-        <div class="step-icon-wrap"><svg viewBox="0 0 24 24"><path d="M12 20h9"/><path d="M16.5 3.5a2.121 2.121 0 013 3L7 19l-4 1 1-4L16.5 3.5z"/></svg></div>
-        <h3>配置你的书</h3>
-        <p>选择保真模式（高/智能/低）、写作风格、封面风格、插图以及你自己的自定义指令——在任何生成开始之前。</p>
-      </div>
-      <div class="step-card">
-        <div class="step-num">05</div>
-        <div class="step-icon-wrap"><svg viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z"/><polyline points="14,2 14,8 20,8"/><line x1="16" y1="13" x2="8" y2="13"/></svg></div>
-        <h3>预览并批准目录</h3>
-        <p>审查AI生成的章节结构。可自由编辑或重写章节，对于多来源书籍，可查看每个章节引用的来源——在您批准之前不会生成任何内容，失败的生成将自动退款。</p>
-      </div>
-      <div class="step-card">
-        <div class="step-num">06</div>
-        <div class="step-icon-wrap"><svg viewBox="0 0 24 24"><path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 01-2 2H5a2 2 0 01-2-2V5a2 2 0 012-2h11"/></svg></div>
-        <h3>质量检查</h3>
-        <p>每一章在您看到之前都会经过第二次处理：先进行结构和可读性的行编辑，然后进行完整性检查，<strong>补全被截断的章节</strong>，删除泄漏到正文中的任何指令，修复重复或编号的标题，并应用书籍自身语言的排版规则。大多数工具只给您初稿。这次处理使其成为手稿。</p>
-      </div>
-      <div class="step-card step-wide">
-        <div class="step-num">07</div>
-        <div class="step-icon-wrap"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18M9 21V9"/></svg></div>
-        <h3>下载您的电子书</h3>
-        <p>所有方案均支持 PDF、DOCX、EPUB &amp; PPTX，可自选封面、插图和字体；付费账户还可获得可直接印刷的平装书内页与包封封面、Kindle 封面和 KDP 元数据包。之后为您的书创建专属公开页面，开始收集读者。</p>
-      </div>
-    </div>
+    <a href="https://app.tubebook.org/signup" class="btn-secondary">创建账户：赠送 50 积分</a>
+    <a href="#how-it-works" class="btn-ghost">工作流程</a>
   </div>
 </section>
 
 <!-- SAMPLE BOOKS -->
 <section id="samples">
-  <div style="text-align:center;" class="fade-in-up">
-    <span class="section-label">示例图书</span>
-    <h2 class="section-title">看看成品</h2>
-    <p class="section-sub" style="margin-left:auto;margin-right:auto;">三本成品图书，旁边就是制作它们的视频。可以阅读一章，也可以下载整本书，无需账户。</p>
-  </div>
-  <div class="samples-grid fade-in-up">
-      <a class="sample-card" href="https://app.tubebook.org/samples/teach-yourself-anything">
-        <img src="/assets/samples/teach-yourself-anything.jpg" width="403" height="600" loading="lazy" alt="">
+  <div class="box frame samples">
+    <div>
+      <h2>看看成品</h2>
+      <p class="lead">三本成品图书，旁边就是制作它们的视频。可以阅读一章，也可以下载整本书，无需账户。</p>
+      <a href="https://app.tubebook.org/samples" class="btn-primary">阅读示例图书</a>
+    </div>
+    <div class="covers">
+      <a href="https://app.tubebook.org/samples/teach-yourself-anything">
+        <img src="/assets/samples/teach-yourself-anything.jpg" width="403" height="600" alt="">
         <strong>Teach Yourself Anything</strong> <small>英文。引流短书，37 页，来自一个视频</small>
       </a>
-      <a class="sample-card" href="https://app.tubebook.org/samples/food-gardeners-playbook">
-        <img src="/assets/samples/food-gardeners-playbook.jpg" width="403" height="600" loading="lazy" alt="">
+      <a href="https://app.tubebook.org/samples/food-gardeners-playbook">
+        <img src="/assets/samples/food-gardeners-playbook.jpg" width="403" height="600" alt="">
         <strong>The First-Time Food Gardener’s Playbook</strong> <small>英文。短篇书，72 页，来自两个视频</small>
       </a>
-      <a class="sample-card" href="https://app.tubebook.org/samples/parler-avec-eloquence">
-        <img src="/assets/samples/parler-avec-eloquence.jpg" width="403" height="600" loading="lazy" alt="">
+      <a href="https://app.tubebook.org/samples/parler-avec-eloquence">
+        <img src="/assets/samples/parler-avec-eloquence.jpg" width="403" height="600" alt="">
         <strong lang="fr">Parler avec éloquence, ça s'apprend</strong> <small>法文。短篇书，71 页，来自两个视频</small>
       </a>
+    </div>
   </div>
-  <p class="samples-more"><a href="https://app.tubebook.org/samples" class="btn-secondary">阅读示例图书</a></p>
+</section>
+
+<!-- HOW IT WORKS: the four steps and the screens of the app's own start page -->
+<section id="how-it-works">
+  <h2>工作流程</h2>
+  <ol class="steps">
+      <li>
+        <span class="step-num">1</span>
+        <h3>添加您的素材</h3>
+        <p>一个视频、整个播放列表、网页、文档或您自己的文字。一本书最多可用 25 个来源。</p>
+        <img class="frame" src="/assets/tour/zh-1.webp" width="1080" height="900" loading="lazy" alt="" />
+      </li>
+      <li>
+        <span class="step-num">2</span>
+        <h3>确认提纲</h3>
+        <p>重命名、移动、添加或删除章节。在您同意之前，不会开始写作。</p>
+        <img class="frame" src="/assets/tour/zh-2.webp" width="1080" height="900" loading="lazy" alt="" />
+      </li>
+      <li>
+        <span class="step-num">3</span>
+        <h3>阅读并修改</h3>
+        <p>修改任何一句话，选择封面和图片，并查看每条事实的出处，精确到视频的分钟。</p>
+        <img class="frame" src="/assets/tour/zh-3.webp" width="1080" height="900" loading="lazy" alt="" />
+      </li>
+      <li>
+        <span class="step-num">4</span>
+        <h3>出版发行</h3>
+        <p>PDF、EPUB、Word 和 PowerPoint，亚马逊印刷文件，需要的话还有有声书，以及一个帮您收集读者的公开页面。</p>
+        <img class="frame" src="/assets/tour/zh-4.webp" width="1080" height="900" loading="lazy" alt="" />
+      </li>
+  </ol>
 </section>
 
 <!-- FIDELITY MODES -->
 <section id="fidelity">
-  <div class="fidelity-inner">
-    <div class="fade-in-up" style="text-align:center;max-width:640px;margin:0 auto;">
-      <span class="section-label">保真模式</span>
-      <h2 class="section-title">您的电子书应与视频保持多大程度的相似？</h2>
-      <p class="section-sub" style="margin:0 auto;">三种模式，三种法律立场。您决定输出需要多大程度的原创性。</p>
-    </div>
-    <div class="fidelity-grid fade-in-up">
+  <h2>您的电子书应与视频保持多大程度的相似？</h2>
+  <p class="lead">三种模式，三种法律立场。您决定输出需要多大程度的原创性。</p>
+  <div class="fidelity-grid">
       <div class="fidelity-card">
         <div class="legal-badge red"><span class="legal-dot red"></span>仅限再利用</div>
         <div class="fidelity-tagline">高保真</div>
@@ -510,11 +319,11 @@ footer{background:var(--bg2);border-top:0.5mm solid var(--amber);padding:3.5rem 
           <div class="fidelity-use">课程材料 → 配套指南</div>
           <div class="fidelity-use">系列讲座 → 印刷教材</div>
         </div>
-        <div class="ownership-note">⚠ 您必须拥有源视频的版权。未经许可分发第三方内容的高保真输出属于侵犯版权。</div>
+        <div class="ownership-note">您必须拥有源视频的版权。未经许可分发第三方内容的高保真输出属于侵犯版权。</div>
       </div>
       <div class="fidelity-card">
         <div class="legal-badge yellow"><span class="legal-dot yellow"></span>检查您的权利</div>
-        <div class="fidelity-tagline">智能改编 <span style="font-size:0.68rem;color:var(--muted);font-weight:400;">（默认）</span></div>
+        <div class="fidelity-tagline">智能改编 <span>（默认）</span></div>
         <h3>相同的观点，重建的结构</h3>
         <p>AI会重写并重构源内容——名称可能改变，流程重新构建，但核心内容保持接近原文。</p>
         <div class="fidelity-uses">
@@ -523,7 +332,7 @@ footer{background:var(--bg2);border-top:0.5mm solid var(--amber);padding:3.5rem 
           <div class="fidelity-use">将访谈重新包装为案例研究</div>
         </div>
       </div>
-      <div class="fidelity-card highlight-green">
+      <div class="fidelity-card">
         <div class="legal-badge green"><span class="legal-dot green"></span>商业就绪</div>
         <div class="fidelity-tagline">低保真</div>
         <h3>受视频启发，真正原创</h3>
@@ -533,36 +342,171 @@ footer{background:var(--bg2);border-top:0.5mm solid var(--amber);padding:3.5rem 
           <div class="fidelity-use">在 Gumroad 或你自己的网站上发布</div>
           <div class="fidelity-use">从任何公开视频生成电子书</div>
         </div>
-        <div class="kdp-tip">💡 要完全拥有版权，请在发布前在 AI 草稿中加入你自己的见解。人工编辑才能创造作者身份。</div>
+        <div class="kdp-tip">要完全拥有版权，请在发布前在 AI 草稿中加入你自己的见解。人工编辑才能创造作者身份。</div>
+      </div>
+  </div>
+</section>
+
+<!-- WRITING STYLES -->
+<section id="styles">
+  <div class="two">
+    <div>
+      <h2>你的书，你的声音</h2>
+      <p class="lead">在生成之前，选择适合你读者的写作风格。AI会相应调整语气、词汇和结构——从学术严谨到随意叙事。</p>
+      <div class="style-tags" id="style-tags">
+          <button type="button" class="style-tag" aria-pressed="true">专业</button>
+          <button type="button" class="style-tag" aria-pressed="false">对话式</button>
+          <button type="button" class="style-tag" aria-pressed="false">克制</button>
+          <button type="button" class="style-tag" aria-pressed="false">叙事</button>
+          <button type="button" class="style-tag" aria-pressed="false">学术</button>
+          <button type="button" class="style-tag" aria-pressed="false">励志</button>
+      </div>
+    </div>
+    <div class="box styles-preview" aria-live="polite">
+      <small>示例段落 — 第 2 章</small>
+      <h3>核心框架详解</h3>
+      <div id="style-texts">
+          <p>以下框架提供了一种系统化的方法来优化您的工作流程。通过实施这些<em>基于证据的方法</em>，组织可以在运营效率上实现可衡量的改进。</p>
+          <p hidden>关于效率，有件事没人告诉您——重点不是做得更多，而是<em>做对的事</em>。让我带您看看，究竟是什么真正改变了我的一切。</p>
+          <p hidden>眼前的阻碍不是障碍，而是道路。<em>您抗拒的会持续，您面对的会转化。</em>从当下开始，用手边的资源，做力所能及的事。</p>
+          <p hidden>那是十月的一个星期二，马库斯第一次意识到这个体系出了问题。他按同一套流程过了<em>三年</em>——而这一次，他停下来问了一句为什么。</p>
+          <p hidden>本章探讨所提模型的理论基础。分析借助<em>布迪厄的文化资本概念</em>，将研究发现置于更广泛的社会经济背景之中。</p>
+          <p hidden>您已经拥有所需的一切。您所在之处与想去之处之间的差距，不在于天赋，而在于<em>决定</em>。今天，就是您缩小这个差距的日子。</p>
       </div>
     </div>
   </div>
 </section>
 
-<!-- ANALYSIS DEEP DIVE -->
-<section class="analysis-section" id="analysis">
-  <div class="analysis-inner">
-    <div class="analysis-layout fade-in-up">
-      <div>
-        <span class="section-label">为被发现而生</span>
-        <h2 class="section-title" style="font-size:clamp(1.8rem,3.5vw,2.5rem);">出版就绪，搜索就绪，<br>开箱即用</h2>
-        <p class="section-sub" style="max-width:100%;">每本书都针对读者实际找到它的地方进行了优化：亚马逊搜索、谷歌和商店摄取管道。无需 SEO 功课。</p>
-        <div style="margin-top:2rem;display:flex;flex-direction:column;gap:1rem;">
-          <div style="display:flex;gap:12px;align-items:flex-start;">
-            <div style="width:32px;height:32px;border-radius:8px;background:var(--amber-dim);border:1px solid rgba(255,107,0,0.2);display:flex;align-items:center;justify-content:center;flex-shrink:0;font-size:0.8rem;color:var(--amber2);font-weight:700;">1</div>
-            <div><div style="font-size:0.9rem;font-weight:600;margin-bottom:0.2rem;">搜索优化的标题和副标题</div><div style="font-size:0.84rem;color:var(--muted2);">副标题旨在包含读者实际在亚马逊和谷歌中输入的短语——作者控制的最强排名表面。</div></div>
-          </div>
-          <div style="display:flex;gap:12px;align-items:flex-start;">
-            <div style="width:32px;height:32px;border-radius:8px;background:var(--amber-dim);border:1px solid rgba(255,107,0,0.2);display:flex;align-items:center;justify-content:center;flex-shrink:0;font-size:0.8rem;color:var(--amber2);font-weight:700;">2</div>
-            <div><div style="font-size:0.9rem;font-weight:600;margin-bottom:0.2rem;">每个文件都嵌入了元数据</div><div style="font-size:0.84rem;color:var(--muted2);">PDF、EPUB、DOCX 和 PPTX 随文件内置标题、作者、描述、关键词和语言——商店摄取和搜索引擎实际读取的内容。</div></div>
-          </div>
-          <div style="display:flex;gap:12px;align-items:flex-start;">
-            <div style="width:32px;height:32px;border-radius:8px;background:var(--amber-dim);border:1px solid rgba(255,107,0,0.2);display:flex;align-items:center;justify-content:center;flex-shrink:0;font-size:0.8rem;color:var(--amber2);font-weight:700;">3</div>
-            <div><div style="font-size:0.9rem;font-weight:600;margin-bottom:0.2rem;">每本书完整的 KDP 工具包</div><div style="font-size:0.84rem;color:var(--muted2);">亚马逊就绪描述（纯文本 + 格式化 HTML）、7 个搜索关键词、3 个类别建议、封底文案和精确书脊宽度——一键复制每个。</div></div>
-          </div>
-        </div>
+<!-- FEATURES -->
+<section id="features">
+  <h2>TubeBook 的全部功能</h2>
+  <div class="feats">
+      <div class="feat">
+        <svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><polygon points="10 8 16 12 10 16 10 8"/></svg>
+        <h3>看清每条事实的出处 <span class="pill">新</span></h3>
+        <p>每条事实、数字和建议，TubeBook 都会显示来源中对应的原话，<strong>并标出视频中的时间点</strong>。来源中没有提到的内容会被标记，方便您在发布前核查。可以打印成报告，也可以在书末附上来源页。免费。</p>
       </div>
-      <div class="analysis-card">
+      <div class="feat">
+        <svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+        <h3>寻找主题</h3>
+        <p>不知道写什么？免费浏览美国、英国、德国、加拿大、澳大利亚和法国的热门趋势。然后查看读者在亚马逊上实际输入的短语、已有多少竞争书籍，并获得最佳视频和文章的候选列表。<strong>搜索需求，而非猜测。</strong></p>
+      </div>
+      <div class="feat">
+        <svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="7.5" cy="15.5" r="5.5"/><path d="m21 2-9.6 9.6"/><path d="m15.5 7.5 3 3L22 7l-3-3"/></svg>
+        <h3>使用自己的密钥</h3>
+        <p>已经在为 Claude、OpenAI、DeepSeek 或 Gemini 付费？用你自己的密钥运行 TubeBook，只需固定月费——全部功能、无需积分，每月最多 30 本书。你的密钥经过加密，<strong>每本书只会使用你添加的密钥。</strong></p>
+      </div>
+      <div class="feat">
+        <svg aria-hidden="true" viewBox="0 0 24 24"><rect x="4" y="8" width="16" height="12" rx="2"/><path d="M12 8V4"/><circle cx="12" cy="3" r="1"/><circle cx="9" cy="14" r="1"/><circle cx="15" cy="14" r="1"/></svg>
+        <h3>支持 Claude、ChatGPT &amp; AI 代理</h3>
+        <p><strong>一键将 TubeBook 连接到 Claude 或 ChatGPT</strong>，或用密钥连接到 Cursor 和 Claude Code。然后只需说：“把这五个视频做成一个 lead magnet”。你的助手会研究主题、创建书籍、展示大纲并获取文件。书籍完成时，<strong>Webhook</strong> 会通知 Zapier、Make 或 n8n。适用于付费账户。 <a href="/zh/help#ai-agents">如何连接</a></p>
+      </div>
+      <div class="feat">
+        <svg aria-hidden="true" viewBox="0 0 24 24"><polygon points="12 2 2 7 12 12 22 7 12 2"/><polyline points="2 17 12 22 22 17"/><polyline points="2 12 12 17 22 12"/></svg>
+        <h3>多源书籍</h3>
+        <p>将最多25个 YouTube 视频、网页文章、<strong>Word、PowerPoint 和 PDF 文档</strong>以及粘贴的文本合并为一本书——从您的计算机上传或通过链接添加。粘贴整个未出版的手稿，最多500印刷页，并让其重构。TubeBook 读取所有内容，构建一个统一的提纲，然后根据实际涵盖该主题的来源撰写每一章。</p>
+      </div>
+      <div class="feat">
+        <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><polyline points="9 12 11 14 15 10"/></svg>
+        <h3>仅限你的来源</h3>
+        <p>TubeBook 在写作时绝不搜索网络。默认情况下，它也不会利用 AI 自身的知识——<strong>每个事实、数字和名称都追溯到您提供的材料，任何虚构的示例都会以“想象一下……”开头加以说明</strong>，因此您可以对自己的书负责。想要模型的基础知识？请有意开启，这些书会被标记，以便您知道区别。两种设置都不会编造统计数据、研究或引文。</p>
+      </div>
+      <div class="feat">
+        <svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+        <h3>3种保真模式与6种写作风格</h3>
+        <p>前沿模型管道，自动故障转移，写出连贯、可出版的散文——而不是转录堆砌。高保真用于重新利用你的内容，智能改编用于品牌焕新，低保真用于完全原创的商业电子书——然后选择专业、对话、叙事、学术、励志或克制。所有选择都在写作之前完成。</p>
+      </div>
+      <div class="feat">
+        <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><line x1="12" y1="8" x2="12" y2="12"/><line x1="12" y1="16" x2="12.01" y2="16"/></svg>
+        <h3>出版风险检查</h3>
+        <p>发布前，TubeBook 会检查您的标题、副标题和 KDP 关键词，看是否涉及品牌名、系列作品、在世作者或官方背书的说法——这些正是 Amazon 会因此下架书籍的元数据。它会解释每处发现，并建议更稳妥的措辞。1 个点数可一次性核查美国商标注册库中所有被标记的商标。它绝不会告诉您一本书是安全的：<strong>权利始终需要您自行核实。</strong></p>
+      </div>
+      <div class="feat">
+        <svg aria-hidden="true" viewBox="0 0 24 24"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg>
+        <h3>SEO与KDP就绪</h3>
+        <p>关键词优化的副标题、嵌入每个文件的元数据，以及一个可复制粘贴的 KDP 包：描述、7个关键词、类别、封底文案。先研究主题，这些关键词来自<strong>真实观察到的搜索短语</strong>，而非猜测。</p>
+      </div>
+      <div class="feat">
+        <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z"/><polyline points="14,2 14,8 20,8"/><line x1="16" y1="13" x2="8" y2="13"/></svg>
+        <h3>批准与书籍部件</h3>
+        <p>在开始写作前，审阅并编辑章节结构，并勾选书中要包含的部分：真正的版权页、前言、引言、结语、作者简介、印刷版二维码。您可以选择章节是否以<strong>要点总结</strong>和<strong>思考</strong>提示结尾。之后若改变主意，文件可免费重新生成。</p>
+      </div>
+      <div class="feat">
+        <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M4 15s1-1 4-1 5 2 8 2 4-1 4-1V3s-1 1-4 1-5-2-8-2-4 1-4 1z"/><line x1="4" y1="22" x2="4" y2="15"/></svg>
+        <h3>三种篇幅</h3>
+        <p>14-36 页的 lead magnet 用来积累名单，36-72 页的短书可在 KDP 上作为平装书出售，或者写一本 25,000+ 字的完整商业书——生成前由您选择。字号可选 <strong>12、14 或真正的 16 pt 大字版</strong>，适合年长读者；提供八种 KDP 裁切尺寸和十二种字体，页数估算会实时更新，并与 Amazon 平装书 24 页的最低要求对照。</p>
+      </div>
+      <div class="feat">
+        <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M4 15s1-1 4-1 5 2 8 2 4-1 4-1V3s-1 1-4 1-5-2-8-2-4 1-4 1z"/><line x1="4" y1="22" x2="4" y2="15"/></svg>
+        <h3>您选择的封面与插图</h3>
+        <p>封面和每一章，都可以在<strong>三款 AI 绘图</strong>中挑选、搜索 Unsplash、Pexels 和 Pixabay 的<strong>图库照片</strong>，或<strong>上传自己的图片</strong>，所有套餐均可使用。一份美术说明让所有图片风格统一，每张图放在哪里由您决定。14 种设计预设，每生成一张插图消耗 1 个点数，封面图免费。</p>
+      </div>
+      <div class="feat">
+        <svg aria-hidden="true" viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/></svg>
+        <h3>十二种书籍模板</h3>
+        <p>动笔前先选<strong>书的类型</strong>：操作指南、7 天计划、练习手册、每日读本、实战手册、参考手册。每种类型决定篇幅和语气，也改变章节的构建方式：练习手册给读者的练习留出更多空间，而非解释。模板设定的每一项，您都仍可调整。</p>
+      </div>
+      <div class="feat">
+        <svg aria-hidden="true" viewBox="0 0 24 24"><path d="m12 19 7-7 3 3-7 7-3-3z"/><path d="m18 13-1.5-7.5L2 2l3.5 14.5L13 18l5-5z"/><path d="m2 2 7.586 7.586"/><circle cx="11" cy="11" r="2"/></svg>
+        <h3>用你自己的风格写作</h3>
+        <p>上传您已经写好的内容——一篇帖子、一章、一篇文章——您的书就会<strong>按您的写法</strong>写成：您的节奏、您的句式、您如何引出观点、如何收尾。文件只读取一次即删除；不会用于训练模型，您的文字也绝不会混入他人的书中。</p>
+      </div>
+      <div class="feat">
+        <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+        <h3>编辑时的第二意见</h3>
+        <p>询问方向、节奏，或章节是否值得其长度——并从已阅读您的提纲和当前章节的某处获得答案。要求更改措辞，它会以<strong>您完整阅读并接受或拒绝的提案</strong>形式返回。它绝不会自行编辑您的书籍。</p>
+      </div>
+      <div class="feat">
+        <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 20h9"/><path d="M16.5 3.5a2.12 2.12 0 0 1 3 3L7 19l-4 1 1-4Z"/></svg>
+        <h3>写完后仍可编辑 <span class="pill">新</span></h3>
+        <p>成书不是定稿。输入即自动保存，结果就显示在文字旁边，<strong>每章最近 30 个版本都会保留</strong>。您自己的修改免费。校对修正每处 <strong>0.1 积分</strong>，<strong>重写一节 1 积分</strong>，风格和语言与全书保持一致。</p>
+      </div>
+      <div class="feat">
+        <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg>
+        <h3>每章在你看之前都经过检查</h3>
+        <p>每一章在生成文件前都会再经过一遍处理：先做结构层面的行文编辑，再做一次检查，<strong>补写被截断章节缺失的结尾</strong>、删除混入正文的指令、替换逐字重复的标题，并按书籍本身语言的排版规范处理。您无需运行它，它也从不消耗点数。</p>
+      </div>
+      <div class="feat">
+        <svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/><path d="m8 11 2 2 4-4"/></svg>
+        <h3>出版前校对</h3>
+        <p>逐章检查语法、重复和清晰度——以及单章无法显示的问题：一个术语以两种方式命名、一个想法在使用后才被引入、一个承诺从未兑现。每个发现<strong>引用确切词语</strong>，点击即可直接跳转。免费，无论运行多少次。</p>
+      </div>
+      <div class="feat">
+        <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>
+        <h3>真实可信的参考文献</h3>
+        <p>一份从<strong>撰写书籍所用来源</strong>构建的参考书目，按使用每个来源的章节分组——而非模型为了看起来学术而编造的列表。为上个月完成的书籍开启并重建。</p>
+      </div>
+      <div class="feat">
+        <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 3v18l15-9z"/></svg>
+        <h3>有声书</h3>
+        <p>把任何完成的书变成有声书，提供十种语言的男声和女声旁白。您会得到<strong>每个部分一个文件</strong>，或把所选部分合并为一个文件，以及一份<strong>分发包</strong>，内含聚合平台要求的文件：192 kbps 的编号 MP3、方形封面、五分钟试听样本，以及披露 AI 旁白的元数据。可在自己的网站销售，或通过接受 AI 旁白的聚合平台上架 Audible（<a href="/zh/help#audiobooks">先了解什么</a>).</p>
+      </div>
+      <div class="feat">
+        <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M2 12h20"/><path d="M12 2a15 15 0 010 20 15 15 0 010-20z"/><circle cx="12" cy="12" r="10"/></svg>
+        <h3>十二种语言</h3>
+        <p>英语、法语、西班牙语、葡萄牙语、德语、意大利语、荷兰语、俄语、韩语、阿拉伯语，以及简体和繁体中文。每种都成为<strong>独立的书</strong>——这正是亚马逊需要的，因为每种语言都是单独的列表。您的封面和插图被重用，关键词针对该市场重新研究，因此第二版成本约为第一版的40%。<strong>其中十种语言还可以配音</strong>，男声或女声均可，因此翻译版可以像原版一样作为有声书发布。俄语和阿拉伯语暂时不能配音。</p>
+      </div>
+      <div class="feat">
+        <svg aria-hidden="true" viewBox="0 0 24 24"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0110 0v4"/></svg>
+        <h3>安全与隐私</h3>
+        <p>所有文件存储在私有、所有者限定的存储桶中。每个数据库表都有行级安全。您的内容仅属于您——始终如此。</p>
+      </div>
+  </div>
+</section>
+
+<!-- READY FOR THE SHOPS -->
+<section id="analysis">
+  <div class="two">
+    <div>
+      <h2>开箱即用，发布与搜索都就绪</h2>
+      <p class="lead">每本书都针对读者实际找到它的地方进行了优化：亚马逊搜索、谷歌和商店摄取管道。无需 SEO 功课。</p>
+      <ul class="points">
+        <li><h3>搜索优化的标题和副标题</h3><p>副标题旨在包含读者实际在亚马逊和谷歌中输入的短语——作者控制的最强排名表面。</p></li>
+        <li><h3>每个文件都嵌入了元数据</h3><p>PDF、EPUB、DOCX 和 PPTX 随文件内置标题、作者、描述、关键词和语言——商店摄取和搜索引擎实际读取的内容。</p></li>
+        <li><h3>每本书完整的 KDP 工具包</h3><p>亚马逊就绪描述（纯文本 + 格式化 HTML）、7 个搜索关键词、3 个类别建议、封底文案和精确书脊宽度——一键复制每个。</p></li>
+      </ul>
+    </div>
+    <div class="box kdp">
         <div class="analysis-title">KDP 元数据包——随每本书生成</div>
         <div class="density-row"><span class="density-label">亚马逊描述</span><span class="density-score">✓ 纯文本 + HTML</span></div>
         <div class="density-row"><span class="density-label">封底文案</span><span class="density-score">✓ 打印就绪</span></div>
@@ -584,303 +528,133 @@ footer{background:var(--bg2);border-top:0.5mm solid var(--amber);padding:3.5rem 
             <div class="toc-item"><div class="toc-num">›</div><span>自助 &gt; 个人转变</span></div>
           </div>
         </div>
-      </div>
     </div>
   </div>
 </section>
 
 <!-- AFTER THE BOOK IS WRITTEN -->
 <section id="readers">
-  <div class="features-inner">
-    <div class="fade-in-up">
-      <span class="section-label">书稿写完之后</span>
-      <h2 class="section-title">卖出去，找到它的读者</h2>
-      <p class="section-sub">成书之后能做的事，全部不消耗积分。</p>
-    </div>
-    <div class="features-grid fade-in-up">
-      <div class="feat-card">
-        <div class="feat-icon amber"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18"/><path d="M7 14h6"/></svg></div>
+  <h2>卖出去，找到它的读者</h2>
+  <p class="lead">成书之后能做的事，全部不消耗积分。</p>
+  <div class="feats">
+      <div class="feat">
+        <svg aria-hidden="true" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18"/><path d="M7 14h6"/></svg>
         <h3>为您的书建一个页面</h3>
         <p>每本书都可以拥有自己的公开页面：封面、内容简介和购买渠道。读者留下邮箱即可获得第一章，如果是免费指南则获得整本书。您可以下载名单，也可以把确认订阅的读者直接同步到 <strong>Mailchimp、Kit 或 Brevo</strong>。所有方案均可用。</p>
       </div>
-      <div class="feat-card">
-        <div class="feat-icon green"><svg viewBox="0 0 24 24"><line x1="12" y1="1" x2="12" y2="23"/><path d="M17 5H9.5a3.5 3.5 0 000 7h5a3.5 3.5 0 010 7H6"/></svg></div>
+      <div class="feat">
+        <svg aria-hidden="true" viewBox="0 0 24 24"><line x1="12" y1="1" x2="12" y2="23"/><path d="M17 5H9.5a3.5 3.5 0 000 7h5a3.5 3.5 0 010 7H6"/></svg>
         <h3>每卖出一本能赚多少</h3>
         <p>输入定价，即可看到在七个 Amazon 站点上，<strong>Amazon 每本 ebook 和每本平装书付给您多少</strong>，已扣除配送和印刷费用。价格低到 Amazon 无法接受时，它也会提醒您。</p>
       </div>
-      <div class="feat-card">
-        <div class="feat-icon blue"><svg viewBox="0 0 24 24"><path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 01-2 2H5a2 2 0 01-2-2V5a2 2 0 012-2h11"/></svg></div>
+      <div class="feat">
+        <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 01-2 2H5a2 2 0 01-2-2V5a2 2 0 012-2h11"/></svg>
         <h3>发布前的检查清单</h3>
         <p>简短，且已按您的书填好：书名是否合适、哪些印刷设置与您的文件匹配，以及<strong>如何回答 Amazon 关于 AI 的问题</strong>。</p>
       </div>
-      <div class="feat-card">
-        <div class="feat-icon red"><svg viewBox="0 0 24 24"><path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 01-8 0"/></svg></div>
+      <div class="feat">
+        <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 01-8 0"/></svg>
         <h3>Etsy、Gumroad 和 Shopify</h3>
         <p>为每个店铺写好商品信息，包括它要求的标题、描述和标签，以及需要上传的文件。</p>
       </div>
-      <div class="feat-card">
-        <div class="feat-icon blue"><svg viewBox="0 0 24 24"><path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 00-3-3.87"/><path d="M16 3.13a4 4 0 010 7.75"/></svg></div>
+      <div class="feat">
+        <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 00-3-3.87"/><path d="M16 3.13a4 4 0 010 7.75"/></svg>
         <h3>客户和笔名</h3>
         <p>替别人出书，或用另一个名字出书。每个身份都有自己的作者名、简介、标志、联系页面和报价，您的信息不会出现在他们的书里。<strong>Pro 含 3 个，Agency 含 25 个。</strong></p>
       </div>
-      <div class="feat-card">
-        <div class="feat-icon amber"><svg viewBox="0 0 24 24"><polyline points="20 12 20 22 4 22 4 12"/><rect x="2" y="7" width="20" height="5"/><line x1="12" y1="22" x2="12" y2="7"/><path d="M12 7H7.5a2.5 2.5 0 010-5C11 2 12 7 12 7z"/><path d="M12 7h4.5a2.5 2.5 0 000-5C13 2 12 7 12 7z"/></svg></div>
+      <div class="feat">
+        <svg aria-hidden="true" viewBox="0 0 24 24"><polyline points="20 12 20 22 4 22 4 12"/><rect x="2" y="7" width="20" height="5"/><line x1="12" y1="22" x2="12" y2="7"/><path d="M12 7H7.5a2.5 2.5 0 010-5C11 2 12 7 12 7z"/><path d="M12 7h4.5a2.5 2.5 0 000-5C13 2 12 7 12 7z"/></svg>
         <h3>邀请好友</h3>
         <p>把您的链接发给做视频的人。对方首次付费后，<strong>您获得 50 积分，对方额外获得 20 积分</strong>。</p>
       </div>
-    </div>
-  </div>
-</section>
-
-<!-- WRITING STYLES -->
-<section class="styles-section" id="styles">
-  <div class="styles-inner">
-    <div class="fade-in-up" style="max-width:1100px;margin:0 auto;">
-      <span class="section-label">写作风格</span>
-      <h2 class="section-title">你的书，你的声音</h2>
-    </div>
-    <div class="styles-layout fade-in-up" style="max-width:1100px;margin:0 auto;">
-      <div>
-        <p class="section-sub" style="max-width:100%;">在生成之前，选择适合你读者的写作风格。AI会相应调整语气、词汇和结构——从学术严谨到随意叙事。</p>
-        <div class="style-tags" id="style-tags">
-          <div class="style-tag active" data-style="Professional" data-preview="The following framework provides a systematic approach to optimising your workflow. By implementing these <em>evidence-based methodologies</em>, organisations can achieve measurable improvements in operational efficiency.">专业</div>
-          <div class="style-tag" data-style="Conversational" data-preview="Here's the thing nobody tells you about productivity — it's not about doing more. It's about <em>doing the right things</em>. Let me walk you through what actually changed everything for me.">对话式</div>
-          <div class="style-tag" data-style="Stoic" data-preview="The obstacle before you is not a barrier. It is the path. <em>What you resist persists; what you engage with transforms.</em> Begin where you are. Use what you have. Do what you can.">克制</div>
-          <div class="style-tag" data-style="Storytelling" data-preview="It was a Tuesday in October when Marcus first realised the system was broken. He'd spent <em>three years</em> following the same routine — and for the first time, he stopped to ask why.">叙事</div>
-          <div class="style-tag" data-style="Academic" data-preview="This chapter examines the theoretical underpinnings of the proposed model. Drawing upon <em>Bourdieu's concept of cultural capital</em>, the analysis situates the findings within a broader socio-economic context.">学术</div>
-          <div class="style-tag" data-style="Inspirational" data-preview="You already have everything you need. The gap between where you are and where you want to be isn't talent — it's <em>decision</em>. Today is the day you close that gap.">励志</div>
-        </div>
-      </div>
-      <div>
-        <div class="styles-preview">
-          <div class="preview-style-chip" id="style-chip">✦ 专业</div>
-          <div class="preview-label">示例段落——第2章</div>
-          <div class="preview-title">核心框架详解</div>
-          <div class="preview-text" id="style-preview-text">以下框架提供了一种系统化的方法来优化您的工作流程。通过实施这些<em>基于证据的方法</em>，组织可以在运营效率上实现可衡量的改进。</div>
-        </div>
-        <p style="font-size:0.78rem;color:var(--muted);margin-top:1rem;text-align:center;">点击任意风格预览AI的语气</p>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- FEATURES -->
-<section id="features">
-  <div class="features-inner">
-    <div class="fade-in-up">
-      <span class="section-label">功能</span>
-      <h2 class="section-title">你需要的一切，<br>专业出版</h2>
-    </div>
-    <div class="features-grid fade-in-up">
-      <div class="feat-card">
-        <div class="feat-icon green"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><polygon points="10 8 16 12 10 16 10 8"/></svg></div>
-        <h3>看清每条事实的出处 <span class="feat-new">新</span></h3>
-        <p>每条事实、数字和建议，TubeBook 都会显示来源中对应的原话，<strong>并标出视频中的时间点</strong>。来源中没有提到的内容会被标记，方便您在发布前核查。可以打印成报告，也可以在书末附上来源页。免费。</p>
-      </div>
-      <div class="feat-card">
-        <div class="feat-icon amber"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg></div>
-        <h3>寻找主题</h3>
-        <p>不知道写什么？免费浏览美国、英国、德国、加拿大、澳大利亚和法国的热门趋势。然后查看读者在亚马逊上实际输入的短语、已有多少竞争书籍，并获得最佳视频和文章的候选列表。<strong>搜索需求，而非猜测。</strong></p>
-      </div>
-      <div class="feat-card">
-        <div class="feat-icon green"><svg viewBox="0 0 24 24"><circle cx="7.5" cy="15.5" r="5.5"/><path d="m21 2-9.6 9.6"/><path d="m15.5 7.5 3 3L22 7l-3-3"/></svg></div>
-        <h3>使用自己的密钥</h3>
-        <p>已经在为 Claude、OpenAI、DeepSeek 或 Gemini 付费？用你自己的密钥运行 TubeBook，只需固定月费——全部功能、无需积分，每月最多 30 本书。你的密钥经过加密，<strong>每本书只会使用你添加的密钥。</strong></p>
-      </div>
-      <div class="feat-card">
-        <div class="feat-icon blue"><svg viewBox="0 0 24 24"><rect x="4" y="8" width="16" height="12" rx="2"/><path d="M12 8V4"/><circle cx="12" cy="3" r="1"/><circle cx="9" cy="14" r="1"/><circle cx="15" cy="14" r="1"/></svg></div>
-        <h3>支持 Claude、ChatGPT &amp; AI 代理</h3>
-        <p><strong>一键将 TubeBook 连接到 Claude 或 ChatGPT</strong>，或用密钥连接到 Cursor 和 Claude Code。然后只需说：“把这五个视频做成一个 lead magnet”。你的助手会研究主题、创建书籍、展示大纲并获取文件。书籍完成时，<strong>Webhook</strong> 会通知 Zapier、Make 或 n8n。适用于付费账户。 <a href="/zh/help#ai-agents">如何连接</a></p>
-      </div>
-      <div class="feat-card">
-        <div class="feat-icon green"><svg viewBox="0 0 24 24"><polygon points="12 2 2 7 12 12 22 7 12 2"/><polyline points="2 17 12 22 22 17"/><polyline points="2 12 12 17 22 12"/></svg></div>
-        <h3>多源书籍</h3>
-        <p>将最多25个 YouTube 视频、网页文章、<strong>Word、PowerPoint 和 PDF 文档</strong>以及粘贴的文本合并为一本书——从您的计算机上传或通过链接添加。粘贴整个未出版的手稿，最多500印刷页，并让其重构。TubeBook 读取所有内容，构建一个统一的提纲，然后根据实际涵盖该主题的来源撰写每一章。</p>
-      </div>
-      <div class="feat-card">
-        <div class="feat-icon blue"><svg viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><polyline points="9 12 11 14 15 10"/></svg></div>
-        <h3>仅限你的来源</h3>
-        <p>TubeBook 在写作时绝不搜索网络。默认情况下，它也不会利用 AI 自身的知识——<strong>每个事实、数字和名称都追溯到您提供的材料，任何虚构的示例都会以“想象一下……”开头加以说明</strong>，因此您可以对自己的书负责。想要模型的基础知识？请有意开启，这些书会被标记，以便您知道区别。两种设置都不会编造统计数据、研究或引文。</p>
-      </div>
-      <div class="feat-card">
-        <div class="feat-icon green"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg></div>
-        <h3>3种保真模式与6种写作风格</h3>
-        <p>前沿模型管道，自动故障转移，写出连贯、可出版的散文——而不是转录堆砌。高保真用于重新利用你的内容，智能改编用于品牌焕新，低保真用于完全原创的商业电子书——然后选择专业、对话、叙事、学术、励志或克制。所有选择都在写作之前完成。</p>
-      </div>
-      <div class="feat-card">
-        <div class="feat-icon amber"><svg viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><line x1="12" y1="8" x2="12" y2="12"/><line x1="12" y1="16" x2="12.01" y2="16"/></svg></div>
-        <h3>出版风险检查</h3>
-        <p>在出版前，TubeBook 会检查您的标题、副标题和 KDP 关键词，查找品牌名称、特许经营权、在世作者和官方认可声明——这些元数据是亚马逊会压制书籍的。它会标记每个问题，解释其重要性，建议更安全的措辞，并直接链接到美国商标注册处，查看名称所有者。在每个计划中，一个积分即可同时检查所有标记，并显示所有者及其是否有效。它从不阻止您，也从不告诉您书籍是安全的：<strong>权利始终由您自行检查。</strong></p>
-      </div>
-      <div class="feat-card">
-        <div class="feat-icon amber"><svg viewBox="0 0 24 24"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg></div>
-        <h3>SEO与KDP就绪</h3>
-        <p>关键词优化的副标题、嵌入每个文件的元数据，以及一个可复制粘贴的 KDP 包：描述、7个关键词、类别、封底文案。先研究主题，这些关键词来自<strong>真实观察到的搜索短语</strong>，而非猜测。</p>
-      </div>
-      <div class="feat-card">
-        <div class="feat-icon red"><svg viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z"/><polyline points="14,2 14,8 20,8"/><line x1="16" y1="13" x2="8" y2="13"/></svg></div>
-        <h3>批准与书籍部件</h3>
-        <p>在写作开始前审查和编辑章节结构，并勾选书籍包含的确切部分——引言、结论、关于作者等。前置部分达到出版级别：真正的版权页，包含出版信息、城市、版本、设计署名和可选的专业服务免责声明，带贡献者署名的前言，以及印刷版的二维码。留空的内容将被省略。选择章节是否以<strong>关键要点</strong>和<strong>反思</strong>提示结尾——或两者都不要。在您批准之前不会起草任何内容，失败的生成会退款，之后更改想法将免费重建文件。</p>
-      </div>
-      <div class="feat-card">
-        <div class="feat-icon red"><svg viewBox="0 0 24 24"><path d="M4 15s1-1 4-1 5 2 8 2 4-1 4-1V3s-1 1-4 1-5-2-8-2-4 1-4 1z"/><line x1="4" y1="22" x2="4" y2="15"/></svg></div>
-        <h3>三种篇幅</h3>
-        <p>14-36 页的 lead magnet 用来积累名单，36-72 页的短书可在 KDP 上作为平装书出售，或者写一本 25,000+ 字的完整商业书——生成前由您选择。字号可选 <strong>12、14 或真正的 16 pt 大字版</strong>，适合年长读者；提供八种 KDP 裁切尺寸和十二种字体，页数估算会实时更新，并与 Amazon 平装书 24 页的最低要求对照。</p>
-      </div>
-      <div class="feat-card">
-        <div class="feat-icon red"><svg viewBox="0 0 24 24"><path d="M4 15s1-1 4-1 5 2 8 2 4-1 4-1V3s-1 1-4 1-5-2-8-2-4 1-4 1z"/><line x1="4" y1="22" x2="4" y2="15"/></svg></div>
-        <h3>您选择的封面与插图</h3>
-        <p>封面和每一章，都可以选择<strong>三个 AI 绘制的方案</strong>、搜索 Unsplash、Pexels 和 Pixabay 的<strong>图库照片</strong>，或<strong>上传自己的图片</strong>——所有方案均支持。图库照片的署名和链接会保留在导出的书中。章节插图可以自动放置，也可以指定插在哪一节、哪一段之后。写一份美术说明，让整本书的视觉风格统一；并排比较各个方案，选定后再重新生成。14 种设计预设，每张生成的插图 1 积分，封面图免费。图注根据图片内容自动撰写，也可以自行修改。</p>
-      </div>
-      <div class="feat-card">
-        <div class="feat-icon amber"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/></svg></div>
-        <h3>十二种书籍模板</h3>
-        <p>在写作之前选择<strong>书籍类型</strong>——操作指南、7天计划、工作簿、每日阅读、实地指南、参考手册。每种类型设置长度、语气和章节块，并改变章节的实际构建方式：实地指南每次使用相同的三个节拍，每日阅读在每一条目独立，工作簿给读者更多空间而非解释。模板设置的每个控件您都可以更改。</p>
-      </div>
-      <div class="feat-card">
-        <div class="feat-icon amber"><svg viewBox="0 0 24 24"><path d="m12 19 7-7 3 3-7 7-3-3z"/><path d="m18 13-1.5-7.5L2 2l3.5 14.5L13 18l5-5z"/><path d="m2 2 7.586 7.586"/><circle cx="11" cy="11" r="2"/></svg></div>
-        <h3>用你自己的风格写作</h3>
-        <p>上传您已经写好的内容——帖子、章节、文章——您的书籍将<strong>以您的方式撰写</strong>：您的节奏、您的句子结构、您如何展开一个想法以及如何收尾。而不是 AI 写作默认的平淡、谨慎的语域。您的文件被读取一次后即删除；不会用于训练模型，您的写作也不会触及他人的书籍。</p>
-      </div>
-      <div class="feat-card">
-        <div class="feat-icon amber"><svg viewBox="0 0 24 24"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg></div>
-        <h3>编辑时的第二意见</h3>
-        <p>询问方向、节奏，或章节是否值得其长度——并从已阅读您的提纲和当前章节的某处获得答案。要求更改措辞，它会以<strong>您完整阅读并接受或拒绝的提案</strong>形式返回。它绝不会自行编辑您的书籍。</p>
-      </div>
-      <div class="feat-card">
-        <div class="feat-icon amber"><svg viewBox="0 0 24 24"><path d="M12 20h9"/><path d="M16.5 3.5a2.12 2.12 0 0 1 3 3L7 19l-4 1 1-4Z"/></svg></div>
-        <h3>写完后仍可编辑 <span class="feat-new">新</span></h3>
-        <p>成书不是定稿。输入即自动保存，结果就显示在文字旁边，<strong>每章最近 30 个版本都会保留</strong>。您自己的修改免费。校对修正每处 <strong>0.1 积分</strong>，<strong>重写一节 1 积分</strong>，风格和语言与全书保持一致。</p>
-      </div>
-      <div class="feat-card">
-        <div class="feat-icon amber"><svg viewBox="0 0 24 24"><path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg></div>
-        <h3>每章在你看之前都经过检查</h3>
-        <p>语言模型在空间不足时会中途停止，而草稿看起来已完成，因为前面的段落读起来正常。因此每一章都会经过第二次处理：先进行结构行编辑，然后检查<strong>补全被截断的章节缺失的结尾</strong>，删除泄漏到正文中的任何指令，替换逐字重复的标题，并应用书籍自身语言的排版——法语标点前的窄空格、正确的引号、正确的破折号。您无需运行它，也不消耗积分。它在生成文件的过程中发生，您可以在进度条上看到。</p>
-      </div>
-      <div class="feat-card">
-        <div class="feat-icon amber"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/><path d="m8 11 2 2 4-4"/></svg></div>
-        <h3>出版前校对</h3>
-        <p>逐章检查语法、重复和清晰度——以及单章无法显示的问题：一个术语以两种方式命名、一个想法在使用后才被引入、一个承诺从未兑现。每个发现<strong>引用确切词语</strong>，点击即可直接跳转。免费，无论运行多少次。</p>
-      </div>
-      <div class="feat-card">
-        <div class="feat-icon amber"><svg viewBox="0 0 24 24"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg></div>
-        <h3>真实可信的参考文献</h3>
-        <p>一份从<strong>撰写书籍所用来源</strong>构建的参考书目，按使用每个来源的章节分组——而非模型为了看起来学术而编造的列表。为上个月完成的书籍开启并重建。</p>
-      </div>
-      <div class="feat-card">
-        <div class="feat-icon amber"><svg viewBox="0 0 24 24"><path d="M5 3v18l15-9z"/></svg></div>
-        <h3>有声书</h3>
-        <p>将任何完成的书籍转变为有声书。每个部分都被叙述——章节以及前置和后置内容——因此您获得<strong>每个部分一个文件</strong>，然后可以<strong>将您选择的部分合并为单个文件</strong>。一键构建<strong>分发包</strong>：每个部分作为编号的 MP3，<strong>192 kbps CBR，44.1 kHz</strong>，电平调整到聚合器上传时检查的响度，加上<strong>3000×3000封面</strong>、<strong>五分钟零售样本</strong>以及披露 AI 叙述的元数据——聚合器要求的文件，以它们要求的格式。标准语音有十种语言的男性和女性叙述者，或英语和西班牙语的自然高级语音，您可以在发布前试听。您的列表、标题和缩写会被改写为适合听觉，因此读起来像叙述者而非屏幕阅读器。直接在 Gumroad、Payhip、Shopify 或您自己的网站销售——或通过接受 AI 叙述的聚合器触达 Audible（<a href="help.html#audiobooks">先了解什么</a>).</p>
-      </div>
-      <div class="feat-card">
-        <div class="feat-icon green"><svg viewBox="0 0 24 24"><path d="M2 12h20"/><path d="M12 2a15 15 0 010 20 15 15 0 010-20z"/><circle cx="12" cy="12" r="10"/></svg></div>
-        <h3>十二种语言</h3>
-        <p>英语、法语、西班牙语、葡萄牙语、德语、意大利语、荷兰语、俄语、韩语、阿拉伯语，以及简体和繁体中文。每种都成为<strong>独立的书</strong>——这正是亚马逊需要的，因为每种语言都是单独的列表。您的封面和插图被重用，关键词针对该市场重新研究，因此第二版成本约为第一版的40%。<strong>其中十种语言还可以配音</strong>，男声或女声均可，因此翻译版可以像原版一样作为有声书发布。俄语和阿拉伯语暂时不能配音。</p>
-      </div>
-      <div class="feat-card">
-        <div class="feat-icon blue"><svg viewBox="0 0 24 24"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0110 0v4"/></svg></div>
-        <h3>安全与隐私</h3>
-        <p>所有文件存储在私有、所有者限定的存储桶中。每个数据库表都有行级安全。您的内容仅属于您——始终如此。</p>
-      </div>
-    </div>
   </div>
 </section>
 
 <!-- PRICING -->
-<section class="pricing" id="pricing" data-billing="monthly">
-  <div class="pricing-inner">
-    <div class="fade-in-up">
-      <span class="section-label">定价</span>
-      <h2 class="section-title">简单的积分定价</h2>
-      <p class="section-sub" style="margin:0 auto;">每个计划都基于积分运行——lead magnet 使用30，短书60，完整商业书100，每个额外来源加8。主题研究每个细分市场<strong>5积分</strong>，14天内重新打开同一细分市场免费。一个5来源的 lead magnet 花费30 + 4 × 8 = <strong>62积分</strong>。所有计划包括主题研究、多来源书籍、保真模式、写作风格、提纲审查与批准，以及 KDP 元数据工具包。月度计划自动补充积分。</p>
-      <div style="text-align:center;">
-        <div class="billing-switch" role="group" aria-label="计费周期">
-          <button type="button" data-set-billing="monthly" aria-pressed="true">按月</button>
-          <button type="button" data-set-billing="yearly" aria-pressed="false">按年 <span class="bs-save">免2个月</span></button>
-        </div>
-      </div>
-    </div>
-    <div class="pricing-grid fade-in-up">
+<section id="pricing" data-billing="monthly">
+  <h2>简单的积分定价</h2>
+  <p class="lead">引流小书需 30 积分，短篇书 60 积分，完整书籍 100 积分。每张插图加 1 积分，从第二个来源起每个加 8 积分。</p>
+  <div class="billing-switch" role="group" aria-label="计费周期">
+    <button type="button" data-set-billing="monthly" aria-pressed="true">按月</button>
+    <button type="button" data-set-billing="yearly" aria-pressed="false">按年 <span class="bs-save">免2个月</span></button>
+  </div>
+    <div class="pricing-grid">
       <div class="plan-card">
-        <div class="plan-name">免费</div>
+        <h3 class="plan-name">免费</h3>
         <div class="plan-price"><sup>$</sup>0</div>
         <div class="plan-target">注册即送 50 个免费积分</div>
         <p class="plan-desc">用你的第一个带插图的 lead magnet 体验 TubeBook——无需绑卡。</p>
-        <div class="plan-divider"></div>
         <ul class="plan-features">
-          <li><span class="chk">✓</span>注册即送 50 积分（一次性）</li>
-          <li><span class="chk">✓</span>Lead magnet，任意购买即可解锁所有篇幅</li>
-          <li><span class="chk">✓</span>免费预览一本较长的图书：大纲、开头和封面</li>
-          <li><span class="chk">✓</span>热门主题看板——免费浏览</li>
-          <li><span class="chk">✓</span>每本电子书最多25个来源</li>
-          <li><span class="chk">✓</span>主题研究（每个细分市场5积分）</li>
-          <li><span class="chk">✓</span>所有3种保真模式与6种写作风格</li>
-          <li><span class="chk">✓</span>大纲审核 + 批准</li>
-          <li><span class="chk">✓</span>PDF、EPUB、DOCX &amp; PPTX 导出，配图、编辑和质量工具</li>
-          <li><span class="chk">✓</span>每本书都有公开页面，读者名单归您所有</li>
+          <li><span class="chk"></span>注册即送 50 积分（一次性）</li>
+          <li><span class="chk"></span>Lead magnet，任意购买即可解锁所有篇幅</li>
+          <li><span class="chk"></span>免费预览一本较长的图书：大纲、开头和封面</li>
+          <li><span class="chk"></span>热门主题看板——免费浏览</li>
+          <li><span class="chk"></span>每本电子书最多25个来源</li>
+          <li><span class="chk"></span>主题研究（每个细分市场5积分）</li>
+          <li><span class="chk"></span>所有3种保真模式与6种写作风格</li>
+          <li><span class="chk"></span>大纲审核 + 批准</li>
+          <li><span class="chk"></span>PDF、EPUB、DOCX &amp; PPTX 导出，配图、编辑和质量工具</li>
+          <li><span class="chk"></span>每本书都有公开页面，读者名单归您所有</li>
         </ul>
         <a href="https://app.tubebook.org/signup" class="plan-btn outline">免费开始</a>
       </div>
       <div class="plan-card">
-        <div class="plan-name">入门版</div>
+        <h3 class="plan-name">入门版</h3>
         <div class="plan-price" data-period="monthly"><sup>$</sup>9<span class="per">/月</span></div>
         <div class="plan-price" data-period="yearly"><sup>$</sup>90<span class="per">/年</span></div>
         <div class="plan-yearly-note" data-period="yearly">$7.50/月，按年计费 · 免2个月</div>
         <div class="plan-target">每月250积分</div>
         <p class="plan-desc">适合定期将内容转化为引流磁铁、快速指南和白皮书的创作者。</p>
-        <div class="plan-divider"></div>
         <ul class="plan-features">
-          <li><span class="chk">✓</span>每月250积分（约8个lead magnet或2本商业电子书，或混合使用）</li>
-          <li><span class="chk">✓</span>积分每月补充——未用积分不结转</li>
-          <li><span class="chk">✓</span>所有书籍篇幅、KDP 文件、翻译和有声书</li>
-          <li><span class="chk">✓</span>每本电子书最多25个来源</li>
-          <li><span class="chk">✓</span>选题调研 + 推荐来源</li>
-          <li><span class="chk">✓</span>所有3种保真模式与6种写作风格</li>
-          <li><span class="chk">✓</span>大纲审核 + 批准</li>
-          <li><span class="chk">✓</span>所有导出、封面、编辑和质量工具</li>
+          <li><span class="chk"></span>每月250积分（约8个lead magnet或2本商业电子书，或混合使用）</li>
+          <li><span class="chk"></span>积分每月补充——未用积分不结转</li>
+          <li><span class="chk"></span>所有书籍篇幅、KDP 文件、翻译和有声书</li>
+          <li><span class="chk"></span>每本电子书最多25个来源</li>
+          <li><span class="chk"></span>选题调研 + 推荐来源</li>
+          <li><span class="chk"></span>所有3种保真模式与6种写作风格</li>
+          <li><span class="chk"></span>大纲审核 + 批准</li>
+          <li><span class="chk"></span>所有导出、封面、编辑和质量工具</li>
         </ul>
         <a href="https://app.tubebook.org/signup?plan=starter" class="plan-btn outline">开始使用 Starter</a>
       </div>
       <div class="plan-card popular">
         <div class="popular-badge">最受欢迎</div>
-        <div class="plan-name">Pro</div>
+        <h3 class="plan-name">Pro</h3>
         <div class="plan-price" data-period="monthly"><sup>$</sup>29<span class="per">/月</span></div>
         <div class="plan-price" data-period="yearly"><sup>$</sup>290<span class="per">/年</span></div>
         <div class="plan-yearly-note" data-period="yearly">$24.17/月，按年计费 · 免2个月</div>
         <div class="plan-target">每月 1,000 积分</div>
         <p class="plan-desc">适合严肃创作者，在KDP、Gumroad或自有网站上销售完整电子书。</p>
-        <div class="plan-divider"></div>
         <ul class="plan-features">
-          <li><span class="chk">✓</span>每月1000积分（约33个lead magnet或10本商业电子书，或混合使用）</li>
-          <li><span class="chk">✓</span>积分每月补充——未用积分不结转</li>
-          <li><span class="chk">✓</span>所有书籍篇幅、KDP 文件、翻译和有声书</li>
-          <li><span class="chk">✓</span>每本电子书最多25个来源</li>
-          <li><span class="chk">✓</span>选题调研 + 推荐来源</li>
-          <li><span class="chk">✓</span>商标注册查询（每次 1 积分）</li>
-          <li><span class="chk">✓</span>为 3 个客户或笔名分别保存信息和标志</li>
-          <li><span class="chk">✓</span>书籍页面不带“使用 TubeBook 制作”</li>
-          <li><span class="chk">✓</span>所有3种保真模式与6种写作风格</li>
-          <li><span class="chk">✓</span>大纲审核 + 批准</li>
-          <li><span class="chk">✓</span>所有导出、封面、编辑和质量工具</li>
+          <li><span class="chk"></span>每月1000积分（约33个lead magnet或10本商业电子书，或混合使用）</li>
+          <li><span class="chk"></span>积分每月补充——未用积分不结转</li>
+          <li><span class="chk"></span>所有书籍篇幅、KDP 文件、翻译和有声书</li>
+          <li><span class="chk"></span>每本电子书最多25个来源</li>
+          <li><span class="chk"></span>选题调研 + 推荐来源</li>
+          <li><span class="chk"></span>商标注册查询（每次 1 积分）</li>
+          <li><span class="chk"></span>为 3 个客户或笔名分别保存信息和标志</li>
+          <li><span class="chk"></span>书籍页面不带“使用 TubeBook 制作”</li>
+          <li><span class="chk"></span>所有3种保真模式与6种写作风格</li>
+          <li><span class="chk"></span>大纲审核 + 批准</li>
+          <li><span class="chk"></span>所有导出、封面、编辑和质量工具</li>
         </ul>
-        <a href="https://app.tubebook.org/signup?plan=pro" class="plan-btn filled">开始使用 Pro →</a>
+        <a href="https://app.tubebook.org/signup?plan=pro" class="plan-btn filled">开始使用 Pro</a>
       </div>
       <div class="plan-card">
-        <div class="plan-name">Pro Audio</div>
+        <h3 class="plan-name">Pro Audio</h3>
         <div class="plan-price" data-period="monthly"><sup>$</sup>49<span class="per">/月</span></div>
         <div class="plan-price" data-period="yearly"><sup>$</sup>490<span class="per">/年</span></div>
         <div class="plan-yearly-note" data-period="yearly">$40.83/月，按年计费 · 免2个月</div>
         <div class="plan-target">每月 1,000 积分 + 900 音频积分</div>
         <p class="plan-desc">适合同时推出有声书的出版者。真人旁白每成品小时收费 $200&ndash;500；每月三部商业有声书约需八小时旁白。只是偶尔做有声书？直接购买音频积分包即可 &mdash; 无需订阅。</p>
-        <div class="plan-divider"></div>
         <ul class="plan-features">
-          <li><span class="chk">✓</span>Everything in Pro, plus:</li>
-          <li><span class="chk">✓</span>每月900音频积分——按月补充，未用积分不结转</li>
-          <li><span class="chk">✓</span>≈ 3 部商业有声书（高级音色），或 7 部（标准音色）</li>
-          <li><span class="chk">✓</span>10 种语言的男声与女声旁白</li>
-          <li><span class="chk">✓</span>每个部分单独一个文件，或将所选部分合并为单个文件</li>
-          <li><span class="chk">✓</span>分发套件 &mdash; 192 kbps 母带、方形封面、试听片段</li>
-          <li><span class="chk">✓</span>无损 WAV 母带，可按章节下载</li>
+          <li><span class="chk"></span>Everything in Pro, plus:</li>
+          <li><span class="chk"></span>每月900音频积分——按月补充，未用积分不结转</li>
+          <li><span class="chk"></span>≈ 3 部商业有声书（高级音色），或 7 部（标准音色）</li>
+          <li><span class="chk"></span>10 种语言的男声与女声旁白</li>
+          <li><span class="chk"></span>每个部分单独一个文件，或将所选部分合并为单个文件</li>
+          <li><span class="chk"></span>分发套件 &mdash; 192 kbps 母带、方形封面、试听片段</li>
+          <li><span class="chk"></span>无损 WAV 母带，可按章节下载</li>
         </ul>
         <a href="https://app.tubebook.org/signup?plan=pro_audio" class="plan-btn outline">开始使用 Pro Audio</a>
       </div>
@@ -888,7 +662,7 @@ footer{background:var(--bg2);border-top:0.5mm solid var(--amber);padding:3.5rem 
     <!-- Shown by promo-banner.js once the app sells it -->
     <div class="plan-card plan-wide" id="agency" hidden>
       <div>
-        <div class="plan-name">Agency</div>
+        <h3 class="plan-name">Agency</h3>
         <div class="plan-price" data-period="monthly"><sup>$</sup>99<span class="per">/月</span></div>
         <div class="plan-price" data-period="yearly"><sup>$</sup>990<span class="per">/年</span></div>
         <div class="plan-yearly-note" data-period="yearly">$82.50/月，按年计费 · 免2个月</div>
@@ -897,131 +671,86 @@ footer{background:var(--bg2);border-top:0.5mm solid var(--amber);padding:3.5rem 
         <a href="https://app.tubebook.org/signup?plan=agency" class="plan-btn outline">开始使用 Agency</a>
       </div>
       <ul class="plan-features">
-        <li><span class="chk">✓</span>包含 Pro Audio 的全部功能，另加：</li>
-        <li><span class="chk">✓</span>25 个客户或笔名，每个都有自己的作者名、简介、标志、联系页面和报价</li>
-        <li><span class="chk">✓</span>每月 4,000 积分（约 133 个 lead magnet 或 40 本商业电子书，或混合使用）</li>
-        <li><span class="chk">✓</span>每月 900 音频积分（约 3 本高级音色的商业有声书，或 7 本标准音色）</li>
-        <li><span class="chk">✓</span>积分每月补充——未用积分不结转</li>
+        <li><span class="chk"></span>包含 Pro Audio 的全部功能，另加：</li>
+        <li><span class="chk"></span>25 个客户或笔名，每个都有自己的作者名、简介、标志、联系页面和报价</li>
+        <li><span class="chk"></span>每月 4,000 积分（约 133 个 lead magnet 或 40 本商业电子书，或混合使用）</li>
+        <li><span class="chk"></span>每月 900 音频积分（约 3 本高级音色的商业有声书，或 7 本标准音色）</li>
+        <li><span class="chk"></span>积分每月补充——未用积分不结转</li>
       </ul>
     </div>
-    <p style="text-align:center;margin-top:2rem;font-size:0.84rem;color:var(--muted);">
-      随时取消 · 年付方案支付10个月费用，获得12个月积分 · 每个计费周期（包括年付）积分按月补充，未用积分不结转 · 积分包永不过期 · 先用50个免费积分体验
-    </p>
+  <p class="fine">随时取消 · 年付方案支付10个月费用，获得12个月积分 · 每个计费周期（包括年付）积分按月补充，未用积分不结转 · 积分包永不过期 · 先用50个免费积分体验</p>
 
-    <!-- BYOK -->
-    <div class="fade-in-up" id="byok" style="margin-top: 4rem;">
-      <span class="section-label">使用自己的密钥</span>
-      <h3 style="font-size: 1.5rem; font-weight: 700; margin: 0.5rem 0 0.5rem;">已经在为 AI 模型付费？在这里直接使用。</h3>
-      <p style="font-size: 0.88rem; color: var(--muted2); margin-bottom: 2rem;">BYOK 套餐用你自己的 Anthropic (Claude)、OpenAI、DeepSeek 或 Google Gemini 密钥运行 TubeBook 的全部功能。服务商按 token 向你收费——用 DeepSeek 每本书只需几美分——TubeBook 只收固定费用，从不扣积分。</p>
-      <div class="packs-grid" style="grid-template-columns:repeat(auto-fit,minmax(260px,1fr));max-width:760px;margin-left:auto;margin-right:auto;">
+  <div class="packs">
+    <div>
+      <h3>需要更多积分？</h3>
+      <p>一次性积分包适用于所有方案，永不过期。购买后还会移除免费方案书籍上自带的“Made with TubeBook.org”字样。</p>
+      <ul class="box pack-list">
+            <li><span class="pack-price">$5</span><span><strong>100 个点数</strong><small>约 3 个 lead magnet 或 1 本商业 ebook</small></span></li>
+            <li><span class="pack-price">$15</span><span><strong>400 个点数</strong><small>约 13 个 lead magnet 或 4 本商业 ebook</small></span></li>
+            <li><span class="pack-price">$49</span><span><strong>1,500 个点数</strong><small>约 50 个 lead magnet 或 15 本商业 ebook</small></span></li>
+      </ul>
+      <a href="https://app.tubebook.org/billing" class="btn-secondary">购买包</a>
+    </div>
+    <div>
+      <h3>只要一本有声书？</h3>
+      <p>音频积分可单独购买，适用于包括免费版在内的任何套餐——无需订阅。它们永不过期，且仅用于旁白，因此您的电子书积分不受影响。如果您每月旁白超过一次，Pro Audio更划算。</p>
+      <ul class="box pack-list">
+            <li><span class="pack-price">$12</span><span><strong>120 个音频点数</strong><small>1 本商业有声书，标准音色</small></span></li>
+            <li><span class="pack-price">$27</span><span><strong>300 个音频点数</strong><small>1 本商业有声书，高级音色</small></span></li>
+            <li><span class="pack-price">$69</span><span><strong>900 个音频点数</strong><small>3 本高级音色商业有声书，或 7 本标准音色</small></span></li>
+      </ul>
+      <a href="https://app.tubebook.org/billing" class="btn-secondary">购买包</a>
+    </div>
+  </div>
+
+  <div id="byok">
+    <h3>已经在为 AI 模型付费？在这里直接使用。</h3>
+    <p>BYOK 套餐用你自己的 Anthropic (Claude)、OpenAI、DeepSeek 或 Google Gemini 密钥运行 TubeBook 的全部功能。服务商按 token 向你收费——用 DeepSeek 每本书只需几美分——TubeBook 只收固定费用，从不扣积分。</p>
+    <div class="byok-grid">
         <div class="plan-card">
-          <div class="plan-name">BYOK Ebook</div>
+          <h3 class="plan-name">BYOK Ebook</h3>
           <div class="plan-price" data-period="monthly"><sup>$</sup>9<span class="per">/月</span></div>
           <div class="plan-price" data-period="yearly"><sup>$</sup>79<span class="per">/年</span></div>
           <div class="plan-target" data-period="monthly">或 $79/年 · 前 100 名创始价 $49/年</div>
           <div class="plan-target" data-period="yearly">前100名创始价 $49/年</div>
-          <div class="plan-divider"></div>
           <ul class="plan-features">
-            <li><span class="chk">✓</span>全部电子书功能和导出格式</li>
-            <li><span class="chk">✓</span>通过你的 Gemini 或 OpenAI 密钥生成 AI 图片，另含图库照片</li>
-            <li><span class="chk">✓</span>每月最多 30 本书</li>
+            <li><span class="chk"></span>全部电子书功能和导出格式</li>
+            <li><span class="chk"></span>通过你的 Gemini 或 OpenAI 密钥生成 AI 图片，另含图库照片</li>
+            <li><span class="chk"></span>每月最多 30 本书</li>
           </ul>
           <a href="https://app.tubebook.org/billing" class="plan-btn outline">选择 BYOK Ebook</a>
         </div>
         <div class="plan-card">
-          <div class="plan-name">BYOK Studio</div>
+          <h3 class="plan-name">BYOK Studio</h3>
           <div class="plan-price" data-period="monthly"><sup>$</sup>15<span class="per">/月</span></div>
           <div class="plan-price" data-period="yearly"><sup>$</sup>129<span class="per">/年</span></div>
           <div class="plan-target" data-period="monthly">或 $129/年 · 前 100 名创始价 $99/年</div>
           <div class="plan-target" data-period="yearly">前100名创始价 $99/年</div>
-          <div class="plan-divider"></div>
           <ul class="plan-features">
-            <li><span class="chk">✓</span>包含 BYOK Ebook 的全部内容</li>
-            <li><span class="chk">✓</span>通过你的 OpenAI 密钥进行有声书配音，支持 10 种语言</li>
-            <li><span class="chk">✓</span>每月最多 30 本书</li>
+            <li><span class="chk"></span>包含 BYOK Ebook 的全部内容</li>
+            <li><span class="chk"></span>通过你的 OpenAI 密钥进行有声书配音，支持 10 种语言</li>
+            <li><span class="chk"></span>每月最多 30 本书</li>
           </ul>
           <a href="https://app.tubebook.org/billing" class="plan-btn outline">选择 BYOK Studio</a>
         </div>
-      </div>
-      <p style="text-align:center;margin-top:1.5rem;font-size:0.84rem;color:var(--muted);">只要保持订阅，创始价就一直锁定。密钥经过加密，保存后不再显示。 <a href="terms.html#byok">BYOK 条款</a></p>
     </div>
-
-    <!-- CREDIT PACKS -->
-    <div class="fade-in-up" style="margin-top: 4rem;">
-      <span class="section-label">Add-ons</span>
-      <h3 style="font-size: 1.5rem; font-weight: 700; margin: 0.5rem 0 0.5rem;">需要更多积分？</h3>
-      <p style="font-size: 0.88rem; color: var(--muted2); margin-bottom: 2rem;">一次性积分包可与任意方案叠加，永不过期，并去除免费方案的页脚署名。选题调研 = 每个细分领域 5 积分（14 天内可免费重新打开）· Lead magnet = 30 积分 · 短书 = 60 · 完整商业书 = 100 · AI 生成章节插图每张 +1 积分 · 每个额外来源 +8 积分 · 商标注册查询 = 每本书 1 积分。有声书从单独的音频积分余额中扣费：标准音色按书长 = 40 / 80 / 120 音频积分，高级音色 = 100 / 200 / 300。</p>
-      <div class="packs-grid">
-        <div class="plan-card" style="padding: 1.5rem 1.4rem;">
-          <div class="plan-name">Starter 积分包</div>
-          <div class="plan-price" style="font-size: 2rem;"><sup>$</sup>5</div>
-          <p class="plan-desc" style="margin: 0.6rem 0 0.8rem;">100 credits<br><span style="font-size: 0.8rem;">约3个引流赠品或1本商业电子书</span></p>
-          <a href="https://app.tubebook.org/billing" class="plan-btn outline" style="margin-top: 1rem;">购买套餐</a>
-        </div>
-        <div class="plan-card popular" style="padding: 1.5rem 1.4rem;">
-          <div class="popular-badge">最超值</div>
-          <div class="plan-name">进阶套餐</div>
-          <div class="plan-price" style="font-size: 2rem;"><sup>$</sup>15</div>
-          <p class="plan-desc" style="margin: 0.6rem 0 0.8rem;">400积分<br><span style="font-size: 0.8rem;">约13个引流赠品或4本商业电子书</span></p>
-          <a href="https://app.tubebook.org/billing" class="plan-btn filled" style="margin-top: 1rem;">购买套餐 →</a>
-        </div>
-        <div class="plan-card" style="padding: 1.5rem 1.4rem;">
-          <div class="plan-name">高级套餐</div>
-          <div class="plan-price" style="font-size: 2rem;"><sup>$</sup>49</div>
-          <p class="plan-desc" style="margin: 0.6rem 0 0.8rem;">1,500积分<br><span style="font-size: 0.8rem;">约50个引流赠品或15本商业电子书</span></p>
-          <a href="https://app.tubebook.org/billing" class="plan-btn outline" style="margin-top: 1rem;">购买套餐</a>
-        </div>
-      </div>
-    </div>
-
-    <!-- AUDIO CREDIT PACKS -->
-    <div class="fade-in-up" style="margin-top: 3.5rem;">
-      <h3 style="font-size: 1.5rem; font-weight: 700; margin: 0.5rem 0 0.5rem;">只要一本有声书？</h3>
-      <p style="font-size: 0.88rem; color: var(--muted2); margin-bottom: 2rem;">音频积分可单独购买，适用于包括免费版在内的任何套餐——无需订阅。它们永不过期，且仅用于旁白，因此您的电子书积分不受影响。如果您每月旁白超过一次，Pro Audio更划算。</p>
-      <div class="packs-grid">
-        <div class="plan-card" style="padding: 1.5rem 1.4rem;">
-          <div class="plan-name">单本有声书</div>
-          <div class="plan-price" style="font-size: 2rem;"><sup>$</sup>12</div>
-          <p class="plan-desc" style="margin: 0.6rem 0 0.8rem;">120音频积分<br><span style="font-size: 0.8rem;">1本商业有声书，标准语音</span></p>
-          <a href="https://app.tubebook.org/billing" class="plan-btn outline" style="margin-top: 1rem;">购买套餐</a>
-        </div>
-        <div class="plan-card popular" style="padding: 1.5rem 1.4rem;">
-          <div class="plan-name">作者套餐</div>
-          <div class="plan-price" style="font-size: 2rem;"><sup>$</sup>27</div>
-          <p class="plan-desc" style="margin: 0.6rem 0 0.8rem;">300音频积分<br><span style="font-size: 0.8rem;">1本商业有声书，高级语音</span></p>
-          <a href="https://app.tubebook.org/billing" class="plan-btn filled" style="margin-top: 1rem;">购买套餐</a>
-        </div>
-        <div class="plan-card" style="padding: 1.5rem 1.4rem;">
-          <div class="plan-name">工作室套餐</div>
-          <div class="plan-price" style="font-size: 2rem;"><sup>$</sup>69</div>
-          <p class="plan-desc" style="margin: 0.6rem 0 0.8rem;">900音频积分<br><span style="font-size: 0.8rem;">3本高级语音商业有声书，或7本标准语音</span></p>
-          <a href="https://app.tubebook.org/billing" class="plan-btn outline" style="margin-top: 1rem;">购买套餐</a>
-        </div>
-      </div>
-    </div>
+    <p class="fine">只要保持订阅，创始价就一直锁定。密钥经过加密，保存后不再显示。 <a href="/zh/terms#byok">BYOK 条款</a></p>
   </div>
+</section>
+
+<!-- Filled and shown by reviews.js once the app has published reviews -->
+<section id="reviews" hidden>
+  <h2>作者怎么说</h2>
+  <p class="lead">只有用 TubeBook 完成过一本书的人才能在这里留言，我们不会改动他们的话。</p>
+  <ul class="reviews-grid"></ul>
+  <a href="https://app.tubebook.org/feedback" class="btn-secondary">查看全部，或写下您的评价</a>
 </section>
 
 <!-- FAQ -->
-<!-- Filled and shown by reviews.js once the app has published reviews -->
-<section class="reviews" id="reviews" hidden>
-  <div class="reviews-inner">
-    <span class="section-label">评价</span>
-    <h2 class="section-title">作者怎么说</h2>
-    <p class="section-sub">只有用 TubeBook 完成过一本书的人才能在这里留言，我们不会改动他们的话。</p>
-    <ul class="reviews-grid"></ul>
-    <p class="reviews-more"><a href="https://app.tubebook.org/feedback">查看全部，或写下您的评价</a></p>
-  </div>
-</section>
-
-<section class="faq-section" id="faq">
-  <div class="faq-inner">
-    <div class="hiw-header fade-in-up">
-      <span class="section-label">常见问题</span>
-      <h2 class="section-title">在您花费积分前，先得到答案</h2>
-      <p class="section-sub">我们最常被问到的问题，简明回答。更多内容请见 <a href="help.html">帮助中心</a>.</p>
-    </div>
-    <div class="faq-list fade-in-up">
+<section id="faq">
+  <h2>常见问题</h2>
+  <p class="lead">我们最常被问到的问题，简明回答。更多内容请见 <a href="/zh/help">帮助中心</a>.</p>
+  <div class="box faq-list">
       <details class="faq-item">
         <summary>我需要拥有我用来制作的视频吗？</summary>
         <div class="faq-a"><p>不，任何公开的YouTube视频都可以——但发布的内容由你负责。这正是三种保真模式的意义所在。<strong>高保真</strong>紧密遵循视频结构，适合你自己的内容；<strong>智能</strong>和<strong>低</strong>模式会将观点重组为实质性的原创文字，这是处理他人视频时更安全的选择。网页仅在页面所有者条款允许的情况下才会被获取。</p></div>
@@ -1037,6 +766,10 @@ footer{background:var(--bg2);border-top:0.5mm solid var(--amber);padding:3.5rem 
       <details class="faq-item">
         <summary>未使用的积分会结转吗？</summary>
         <div class="faq-a"><p>计划积分每月补充——年度计费也一样——未使用的积分不会结转到下个月。你购买的积分包则相反：只要账户活跃就永不过期，如果余额中两者都有，会先使用即将过期的计划积分，以免浪费。</p></div>
+      </details>
+      <details class="faq-item">
+        <summary>我已经有套餐了，优惠适用于我吗？</summary>
+        <div class="faq-a"><p>适用，前提是您在优惠期间升级到价格更高的套餐。月付套餐的折扣持续月数与新订阅者相同，年付套餐则持续到下次续订。优惠不适用于您当前的套餐、更低档的套餐、创始价或点数包。</p></div>
       </details>
       <details class="faq-item">
         <summary>如果失败会收费吗？</summary>
@@ -1118,81 +851,58 @@ footer{background:var(--bg2);border-top:0.5mm solid var(--amber);padding:3.5rem 
         <summary>我的 API 密钥安全吗？</summary>
         <div class="faq-a"><p>密钥在保存的那一刻就会加密，只用于你请求的书，之后不再显示——不会给你看，我们也看不到。设置中只显示最后四位字符。你可以随时删除密钥；停止使用时，我们建议你在服务商处将其撤销。</p></div>
       </details>
-    </div>
   </div>
 </section>
 
 <!-- CTA -->
-<section class="cta-section">
-  <div class="cta-orb"></div>
-  <div class="cta-inner fade-in-up">
-    <span class="section-label">开始使用</span>
-    <h2 class="section-title">你的下一本电子书<br>仅一个链接之遥</h2>
-    <p class="section-sub" style="margin:0 auto 2.5rem;">添加一个或二十个来源。选择你的保真模式，选择写作风格，批准大纲——然后让 TubeBook 写书。</p>
-    <a href="https://app.tubebook.org/signup" class="btn-primary" style="display:inline-flex;font-size:1.05rem;">创建免费电子书 →</a>
-    <p style="margin-top:1.2rem;font-size:0.82rem;color:var(--muted);">免费套餐 · 注册即送 50 积分 · 无需信用卡</p>
+<section>
+  <div class="box frame cta">
+    <h2>下一本 ebook，只差一个网址</h2>
+    <p class="lead">添加一个或二十个来源。选择你的保真模式，选择写作风格，批准大纲——然后让 TubeBook 写书。</p>
+    <a href="https://app.tubebook.org/signup" class="btn-primary">免费开始</a>
+    <p class="fine">免费套餐 · 注册即送 50 积分 · 无需信用卡</p>
   </div>
 </section>
 
-<!-- FOOTER -->
-<footer>
-  <div class="footer-brand">© 2026 TubeBook · <a href="https://tubebook.org">tubebook.org</a></div>
-  <div class="footer-links">
-    <a href="https://app.tubebook.org/samples">示例图书</a>
-    <a href="https://app.tubebook.org/outline">免费大纲</a>
-    <a href="https://app.tubebook.org/convert">免费文件转换器</a>
-    <a href="https://app.tubebook.org/ideas">书籍创意</a>
-    <a href="/zh/help">帮助与教程</a>
-    <a href="https://tubebook.org/kdp-spine-calculator">KDP 计算器</a>
-    <a href="/zh/privacy">隐私政策</a>
-    <a href="/zh/terms">条款</a>
-    <a href="https://app.tubebook.org/feedback">评价与反馈</a>
-    <a href="/zh/contact">联系我们</a>
+<!-- site:footer -->
+<footer class="site-foot">
+  <p class="footer-note">TubeBook（tubebook.org）是独立产品，<strong>与任何其他同名实体或AI应用均无关联</strong>。TubeBook仅通过tubebook.org销售——我们没有授权经销商、终身优惠或无限套餐。</p>
+  <div class="footer-in">
+    <div class="footer-brand">© <span class="year">2026</span> TubeBook。保留所有权利。</div>
+    <div class="footer-links">
+      <a href="https://app.tubebook.org/outline">免费大纲</a>
+      <a href="https://app.tubebook.org/samples">样书</a>
+      <a href="https://app.tubebook.org/feedback">反馈</a>
+      <a href="https://app.tubebook.org/ideas">书籍创意</a>
+      <a href="https://app.tubebook.org/convert">免费文件转换器</a>
+      <a href="https://tubebook.org/kdp-spine-calculator">KDP 计算器</a>
+      <a href="/zh/help">帮助与教程</a>
+      <a href="/zh/privacy">隐私</a>
+      <a href="/zh/terms">条款</a>
+      <a href="/zh/contact">联系</a>
+    </div>
   </div>
-  <div class="footer-note">TubeBook（tubebook.org）是独立产品，<strong>与任何其他同名实体或AI应用均无关联</strong>。TubeBook仅通过tubebook.org销售——我们没有授权经销商、终身优惠或无限套餐。</div>
 </footer>
-
+<script src="/promo-banner.js?v=3e5fb409" defer></script>
+<!-- /site:footer -->
 <script>
-// Typing URL
-const urls=['dQw4w9WgXcQ','jNQXAC9IVRw','hY7m5jF7iO4','kXYiU8k6t5E'];
-let uI=0,cI=0,del=false;
-const tEl=document.getElementById('typing-url');
-function typeUrl(){const c=urls[uI];if(!del){tEl.textContent=c.slice(0,++cI);if(cI===c.length){del=true;setTimeout(typeUrl,1800);return;}}else{tEl.textContent=c.slice(0,--cI);if(cI===0){del=false;uI=(uI+1)%urls.length;}}setTimeout(typeUrl,del?60:110);}
-typeUrl();
-
-// Demo steps
-const dSteps=document.querySelectorAll('.demo-step');
-let aC=1;
-setInterval(()=>{dSteps.forEach((s,i)=>s.classList.toggle('active',i<aC));aC=aC>=dSteps.length?1:aC+1;},900);
-
-// Demo controls cycle
-const fidels=[{dot:'green',label:'Low — Commercial Ready'},{dot:'yellow',label:'Smart — Check Rights'},{dot:'red',label:'High — Repurposing Only'}];
-const styls=['Professional','Conversational','Storytelling','Academic','Inspirational','Stoic'];
-let fI=0,sI=0;
-setInterval(()=>{fI=(fI+1)%fidels.length;const f=fidels[fI];document.getElementById('demo-fidelity').innerHTML=`<span class="chip-dot ${f.dot}"></span> ${f.label}`;},2200);
-setInterval(()=>{sI=(sI+1)%styls.length;document.getElementById('demo-style').textContent='✦ '+styls[sI];},1800);
-
-// Style tag preview
-document.querySelectorAll('.style-tag').forEach(tag=>{
-  tag.addEventListener('click',()=>{
-    document.querySelectorAll('.style-tag').forEach(t=>t.classList.remove('active'));
-    tag.classList.add('active');
-    document.getElementById('style-preview-text').innerHTML=tag.dataset.preview;
-    document.getElementById('style-chip').textContent='✦ '+tag.dataset.style;
+// A paragraph for each writing style. All six are in the page, so that all six
+// are translated; the buttons only choose which one shows.
+(function () {
+  var tags = document.querySelectorAll("#style-tags button");
+  var texts = document.querySelectorAll("#style-texts p");
+  tags.forEach(function (tag, i) {
+    tag.addEventListener("click", function () {
+      tags.forEach(function (t, j) { t.setAttribute("aria-pressed", String(i === j)); });
+      texts.forEach(function (t, j) { t.hidden = i !== j; });
+    });
   });
-});
-
-// Scroll fade-in
-const obs=new IntersectionObserver(e=>e.forEach(x=>{if(x.isIntersecting)x.target.classList.add('visible');}),{threshold:0.1});
-document.querySelectorAll('.fade-in-up').forEach(el=>obs.observe(el));
-</script>
-<script>
+})();
 // Monthly / Yearly switch on the pricing cards. Both prices are in the page
 // (so both are translated); this only chooses which one shows, and sends the
 // yearly choice to sign-up so the app opens the yearly checkout.
 (function () {
   var section = document.getElementById("pricing");
-  if (!section) return;
   var links = section.querySelectorAll('a[href*="/signup?plan="]');
   function set(period) {
     section.setAttribute("data-billing", period);
@@ -1211,7 +921,6 @@ document.querySelectorAll('.fade-in-up').forEach(el=>obs.observe(el));
   });
 })();
 </script>
-<script src="/promo-banner.js" defer></script>
 <script src="/reviews.js" defer></script>
 </body>
 </html>

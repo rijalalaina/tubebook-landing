@@ -7,8 +7,11 @@ import { readFileSync, writeFileSync, existsSync } from "node:fs";
 import { join, dirname } from "node:path";
 import { fileURLToPath } from "node:url";
 import { LOCALES, DEFAULT_LOCALE, PAGES, keyOf, walk } from "./i18n.mjs";
+import { frame } from "./frame.mjs";
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..");
+
+frame();
 
 let total = 0;
 for (const page of PAGES) {

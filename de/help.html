@@ -3,122 +3,23 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<link rel="icon" type="image/png" sizes="32x32" href="/favicon-tubebook_32x32.png" />
 <title>Hilfe &amp; Tutorials — TubeBook</title>
 <meta name="description" content="Erfahren Sie, wie Sie mit TubeBook YouTube-Videos, Webartikel und Transkripte in hochwertige E-Books verwandeln – aus einer oder mehreren Quellen. Schritt-für-Schritt-Anleitungen, Guthabenverbrauch, Exporte und Problemlösungen." />
+<!-- site:head -->
+<meta name="theme-color" content="#ffffff" />
+<script>(function(){var t,d=document.documentElement;try{t=(document.cookie.match(/(?:^|; )tubebook_theme=(light|dark)/)||[])[1]||localStorage.getItem("tubebook-theme")}catch(e){}var k=t?t==="dark":!matchMedia("(prefers-color-scheme: light)").matches;d.classList.toggle("dark",k);document.querySelector('meta[name="theme-color"]').content=k?"#08090d":"#ffffff"})()</script>
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-tubebook_32x32.png" />
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400;1,700&family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;0,900;1,700&family=Outfit:wght@400;500;600;700&display=swap" />
+<link rel="stylesheet" href="/brand.css?v=7cfbea99" />
+<script src="/header.js?v=e7c6e585" defer></script>
+<!-- /site:head -->
 <style>
-/* ─── TUBEBOOK INNER PAGE — SHARED CSS ─── */
-*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
-:root {
-  --bg: #08090d; --bg2: #0f1118; --bg3: #14171f; --card: #131620;
-  --border: rgba(255,255,255,0.07); --border2: rgba(255,255,255,0.12);
-  --amber:#ff6b00; --amber2:#ff9542; --amber-dim: rgba(255,107,0,0.12);
-  --red: #ff3b3b; --red-dim: rgba(255,59,59,0.12);
-  --green: #2ecc71; --green-dim: rgba(46,204,113,0.11);
-  --text: #f0eee8; --muted: #7b7d8a; --muted2: #a0a3b1;
-  --radius: 14px; --radius-lg: 20px;
-}
-html { scroll-behavior: smooth; }
-body { font-family: 'Outfit', sans-serif; background: var(--bg); color: var(--text); line-height: 1.65; overflow-x: hidden; }
-a { color: var(--amber); text-decoration: none; transition: color 0.2s; }
-a:hover { color: var(--amber2); text-decoration: underline; }
-strong { color: var(--text); font-weight: 600; }
-code, kbd { background: var(--bg3); border: 1px solid var(--border); padding: 2px 7px; border-radius: 5px; font-size: .85em; font-family: 'DM Mono', 'Fira Code', monospace; color: var(--amber2); }
-
-/* NAV */
-nav { position: sticky; top: 0; z-index: 100; display: flex; align-items: center; justify-content: space-between; padding: 1rem 4rem; background: rgba(8,9,13,0.88); backdrop-filter: blur(18px); border-bottom: 1px solid var(--border); }
-.nav-logo { display: flex; align-items: center; gap: 10px; font-size: 1.2rem; font-weight: 700; color: var(--text); text-decoration: none; }
-.nav-logo:hover { text-decoration: none; }
-.logo-icon { width: 30px; height: 30px; border-radius: 8px; background: linear-gradient(135deg, #ff6b00 0%, #cc5700 100%); display: flex; align-items: center; justify-content: center; font-size: 12px; font-weight: 700; color: #fff; flex-shrink: 0; }
-.logo-text span { color: var(--amber); }
-.nav-links { display: flex; align-items: center; gap: 2rem; }
-.nav-links a { color: var(--muted2); font-size: 0.875rem; text-decoration: none; transition: color 0.2s; }
-.nav-links a:hover, .nav-links a.active { color: var(--amber); text-decoration: none; }
-.nav-cta { background: var(--amber); color: #1a1200 !important; font-size: 0.85rem; font-weight: 600; padding: 0.5rem 1.2rem; border-radius: 8px; text-decoration: none !important; transition: background 0.2s; }
-.nav-cta:hover { background: var(--amber2); }
-
-/* LAYOUT */
-.page-wrap { max-width: 860px; margin: 0 auto; padding: 0 2rem 6rem; }
-.page-header { padding: 4rem 0 2.5rem; border-bottom: 1px solid var(--border); margin-bottom: 3rem; position: relative; overflow: hidden; }
-.page-header::after { content: ''; position: absolute; top: 0; inset-inline-end: -40px; width: 340px; height: 220px; background: radial-gradient(ellipse, rgba(255,107,0,0.06) 0%, transparent 70%); pointer-events: none; }
-.breadcrumb { font-size: 0.78rem; color: var(--muted); margin-bottom: 1rem; display: flex; align-items: center; gap: 6px; }
-.breadcrumb a { color: var(--muted); text-decoration: none; }
-.breadcrumb a:hover { color: var(--amber); }
-.breadcrumb span { opacity: 0.4; }
-h1 { font-family: 'Playfair Display', serif; font-size: clamp(2rem, 5vw, 2.8rem); font-weight: 900; line-height: 1.15; letter-spacing: -0.02em; color: var(--text); }
-.page-lead { font-size: 1.05rem; color: var(--muted2); margin-top: 0.8rem; max-width: 580px; line-height: 1.7; }
-.page-meta { font-size: 0.8rem; color: var(--muted); margin-top: 0.6rem; }
-
-/* TYPOGRAPHY */
-h2 { font-family: 'Playfair Display', serif; font-size: 1.45rem; font-weight: 700; color: var(--text); margin: 3rem 0 1rem; letter-spacing: -0.01em; padding-bottom: 0.6rem; border-bottom: 1px solid var(--border); display: flex; align-items: center; gap: 10px; }
-.sec-num { font-family: 'Outfit', sans-serif; font-size: 0.7rem; font-weight: 600; color: var(--amber); background: var(--amber-dim); border: 1px solid rgba(255,107,0,0.22); padding: 0.15rem 0.55rem; border-radius: 100px; letter-spacing: 0.05em; flex-shrink: 0; }
-h3 { font-size: 0.97rem; font-weight: 600; color: var(--text); margin: 1.5rem 0 0.5rem; }
-p { color: var(--muted2); line-height: 1.75; margin-bottom: 0.8rem; }
-ul, ol { color: var(--muted2); padding-inline-start: 1.4rem; line-height: 1.75; }
-li { margin-bottom: 0.45rem; }
-
-/* CARDS */
-.card { background: var(--card); border: 1px solid var(--border); border-radius: var(--radius); padding: 1.6rem 1.8rem; margin: 1rem 0; position: relative; overflow: hidden; }
-.card::before { content: ''; position: absolute; top: 0; inset-inline-start: 0; inset-inline-end: 0; height: 1px; background: linear-gradient(90deg, transparent, rgba(255,107,0,0.18), transparent); }
-
-/* TOC */
-.toc-box { background: var(--bg2); border: 1px solid var(--border); border-radius: var(--radius); padding: 1.4rem 1.8rem; margin-bottom: 2.5rem; }
-.toc-box-title { font-size: 0.72rem; font-weight: 600; color: var(--muted); letter-spacing: 0.1em; text-transform: uppercase; margin-bottom: 0.8rem; }
-.toc-box ol { padding-inline-start: 1.2rem; }
-.toc-box li { margin-bottom: 0.3rem; }
-.toc-box a { font-size: 0.88rem; color: var(--muted2); text-decoration: none; }
-.toc-box a:hover { color: var(--amber); }
-
-/* TABLES */
-table { width: 100%; border-collapse: collapse; margin: 1rem 0; font-size: 0.9rem; }
-th { text-align:start; padding: 0.7rem 0.9rem; font-size: 0.75rem; font-weight: 600; color: var(--muted); letter-spacing: 0.06em; text-transform: uppercase; border-bottom: 1px solid var(--border2); }
-td { padding: 0.7rem 0.9rem; color: var(--muted2); border-bottom: 1px solid var(--border); }
-tr:last-child td { border-bottom: none; }
-td strong { color: var(--text); }
-
-/* PILLS */
-.pill { display: inline-block; background: var(--amber-dim); border: 1px solid rgba(255,107,0,0.25); color: var(--amber2); font-size: 0.72rem; font-weight: 600; padding: 0.2rem 0.65rem; border-radius: 100px; letter-spacing: 0.04em; margin-inline-end: 6px; vertical-align: middle; }
-
-/* ALERT BOXES */
-.alert-warn { background: rgba(255,59,59,0.07); border: 1px solid rgba(255,59,59,0.2); border-radius: var(--radius); padding: 1rem 1.2rem; margin: 1rem 0; font-size: 0.88rem; color: #ff9a9a; }
-.alert-tip { background: var(--green-dim); border: 1px solid rgba(46,204,113,0.2); border-radius: var(--radius); padding: 1rem 1.2rem; margin: 1rem 0; font-size: 0.88rem; color: #7be8a8; }
-.alert-info { background: var(--amber-dim); border: 1px solid rgba(255,107,0,0.2); border-radius: var(--radius); padding: 1rem 1.2rem; margin: 1rem 0; font-size: 0.88rem; color: var(--amber2); }
-
-/* FOOTER */
-footer { background: var(--bg2); border-top: 0.5mm solid var(--amber); padding: 2.5rem 4rem; }
-.footer-inner { max-width: 860px; margin: 0 auto; display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 1rem; }
-.footer-brand { font-size: 0.82rem; color: var(--muted); }
-.footer-brand a { color: var(--amber); text-decoration: none; }
-.footer-links { display: flex; gap: 1.8rem; flex-wrap: wrap; }
-.footer-links a { font-size: 1rem; font-weight: 600; color: var(--text); text-decoration: none; transition: color 0.2s; }
-.footer-links a:hover { color: var(--amber); }
-
-@media (max-width: 760px) {
-  nav { padding: 0.9rem 1.2rem; }
-  .nav-links { display: none; }
-  .page-wrap { padding: 0 1.2rem 4rem; }
-  footer { padding: 2rem 1.2rem; }
-}
-
-
-/* PAGE-SPECIFIC */
-.toc-nav { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 10px; margin: 1.5rem 0 2.5rem; }
-.toc-nav a { display: block; padding: 0.9rem 1.1rem; background: var(--card); border: 1px solid var(--border); border-radius: var(--radius); color: var(--muted2); font-size: 0.875rem; font-weight: 600; text-decoration: none; transition: border-color 0.2s, color 0.2s; }
-.toc-nav a:hover { border-color: rgba(255,107,0,0.4); color: var(--amber); text-decoration: none; }
-.step-list { display: flex; flex-direction: column; gap: 1rem; }
+.step-list { display: grid; gap: 1rem; margin: 1rem 0; }
 .step-row { display: flex; gap: 1rem; align-items: flex-start; }
-.step-n { flex-shrink: 0; width: 30px; height: 30px; border-radius: 50%; background: var(--amber-dim); border: 1px solid rgba(255,107,0,0.3); color: var(--amber); font-size: 0.8rem; font-weight: 700; display: flex; align-items: center; justify-content: center; margin-top: 2px; }
-.step-body { color: var(--muted2); font-size: 0.92rem; line-height: 1.65; }
-.step-body strong { color: var(--text); }
-
-
-    .footer-note { max-width: 780px; margin: 1.25rem auto 0; font-size: 0.78rem; line-height: 1.6; color: var(--muted); text-align: center; }
-    .footer-note strong { color: var(--muted2); font-weight: 600; }
-
-html{scroll-padding-top:6.5rem;}
+.step-n { flex-shrink: 0; width: 32px; height: 32px; border-radius: 50%; background: var(--amber); color: var(--on-amber); font-weight: 700; display: flex; align-items: center; justify-content: center; }
+.step-body { color: var(--muted2); }
 </style>
 <!-- i18n:begin -->
 <link rel="alternate" hreflang="en" href="https://tubebook.org/help" />
@@ -131,23 +32,27 @@ html{scroll-padding-top:6.5rem;}
 <link rel="alternate" hreflang="ar" href="https://tubebook.org/ar/help" />
 <link rel="alternate" hreflang="x-default" href="https://tubebook.org/help" />
 <link rel="canonical" href="https://tubebook.org/de/help" />
-<script src="/lang-switcher.js" defer></script>
 <!-- i18n:end -->
 </head>
 <body>
 
-<nav>
-  <a href="/de/" class="nav-logo" style="padding:0;">
-    <img src="/logo-tubebook-1500x450.png" alt="TubeBook" style="height:48px;width:auto;display:block;" />
-  </a>
-  <div class="nav-links">
-    <a href="/de/help" class="active">Hilfe</a>
-    <a href="/de/privacy">Datenschutz</a>
-    <a href="/de/terms">AGB</a>
-    <a href="/de/contact">Kontakt</a>
+<!-- site:header -->
+<nav class="site-nav">
+  <div class="nav-in">
+    <a href="/de/" class="nav-logo"><img class="logo-light" src="/assets/logo-light.png" width="152" height="40" alt="TubeBook" /><img class="logo-dark" src="/assets/logo-dark.png" width="152" height="40" alt="TubeBook" /></a>
+    <div class="nav-links">
+      <a href="/de/#features">Funktionen</a>
+      <a href="https://app.tubebook.org/outline">Kostenlose Gliederung</a>
+      <a href="https://app.tubebook.org/samples">Beispielbücher</a>
+      <a href="https://app.tubebook.org/convert">Konvertieren</a>
+      <a href="/de/#pricing">Preise</a>
+      <a href="/de/help" class="active" aria-current="page">Hilfe</a>
+    </div>
+    <div class="nav-tools"><a href="https://app.tubebook.org/login" class="nav-login">Anmelden</a></div>
+    <a href="https://app.tubebook.org/signup" class="nav-cta">Kostenlos starten</a>
   </div>
-  <a href="https://app.tubebook.org" class="nav-cta">App öffnen →</a>
 </nav>
+<!-- /site:header -->
 
 <div class="page-wrap">
   <div class="page-header">
@@ -215,7 +120,7 @@ html{scroll-padding-top:6.5rem;}
       <li><strong>Vollwertiges kommerzielles Buch</strong> – Langform, 10–14 Kapitel, 25.000+ Wörter. Tiefste Struktur und Gestaltung. <strong>100 Credits.</strong></li>
     </ul>
     <p>Der kostenlose Plan erstellt Lead Magnets. Jeder Kauf — ein Credit-Paket für 5 $ genügt — schaltet das kurze Buch und das vollständige kommerzielle Buch frei; danach begrenzt nur Ihr Credit-Guthaben die Länge.</p>
-    <div class="alert-tip">💡 Seitenzahlen sind Schätzungen basierend auf Wortzahl und Beschnitt, daher zeigt dasselbe Buch bei größerem Beschnitt weniger Seiten. Wenn du ein Taschenbuch verkaufen möchtest, behalte die Seitenschätzung auf der Generierungsseite im Auge: Amazon druckt nicht unter 24 Seiten. Ein kurzes Buch im Format 6″ × 9″ überschreitet es problemlos; bei 8,5″ × 11″ möglicherweise nicht.</div>
+    <div class="alert-tip">Seitenzahlen sind Schätzungen basierend auf Wortzahl und Beschnitt, daher zeigt dasselbe Buch bei größerem Beschnitt weniger Seiten. Wenn du ein Taschenbuch verkaufen möchtest, behalte die Seitenschätzung auf der Generierungsseite im Auge: Amazon druckt nicht unter 24 Seiten. Ein kurzes Buch im Format 6″ × 9″ überschreitet es problemlos; bei 8,5″ × 11″ möglicherweise nicht.</div>
     <h3>Wiedergabetreue-Modi</h3>
     <ul>
       <li><strong>High Fidelity</strong> – folgt exakt der Struktur, den Namen und Ideen Ihrer Quelle. Nur zur Wiederverwendung eigener Inhalte.</li>
@@ -235,7 +140,7 @@ html{scroll-padding-top:6.5rem;}
       <li><strong>Dokument</strong> – eine <strong>.docx</strong>, <strong>.pptx</strong> oder <strong>.pdf</strong>, entweder von Ihrem Computer hochgeladen (bis 25 MB) oder per URL verlinkt. Word-Manuskripte, Präsentationen, Forschungspapiere, Berichte und Kursnotizen funktionieren alle.</li>
     </ul>
     <p>Sie wählen <em>Dokument</em> und sonst nichts – TubeBook erkennt das Format aus der Datei selbst, nicht aus ihrem Namen, sodass eine <code>.docx</code>, die eigentlich eine PDF ist, als die PDF gelesen wird, die sie ist, statt später zu scheitern.</p>
-    <div class="alert-tip">💡 Eine <strong>gescannte</strong> PDF – Seiten, die Fotografien von Text sind, ohne auswählbaren Inhalt – wird mit einer klaren Begründung abgelehnt, statt als leere Quelle erfasst zu werden. Exportieren Sie eine frische PDF aus der Originaldatei oder fügen Sie den Text ein.</div>
+    <div class="alert-tip">Eine <strong>gescannte</strong> PDF – Seiten, die Fotografien von Text sind, ohne auswählbaren Inhalt – wird mit einer klaren Begründung abgelehnt, statt als leere Quelle erfasst zu werden. Exportieren Sie eine frische PDF aus der Originaldatei oder fügen Sie den Text ein.</div>
     <p>Ein Dokument kostet genau so viel wie eine Webseite: kein YouTube-Transkript-Credit, kein Suchaufruf. Das Parsing erfolgt innerhalb von TubeBook.</p>
     <p>Geben Sie jeder Quelle ein optionales Label, damit Sie sie später wiedererkennen. Quellen werden in der Reihenfolge, in der Sie sie hinzufügen, als <strong>S1, S2, S3…</strong> nummeriert.</p>
     <p>Bücher entstehen in 12 Sprachen. Ein Video in einer anderen Sprache, etwa Hindi, ergibt ein Buch auf Englisch, sofern Sie keine andere wählen. Das Formular sagt es Ihnen, sobald der Link im Feld steht.</p>
@@ -252,7 +157,7 @@ html{scroll-padding-top:6.5rem;}
       <li>Jedes Kapitel ist mit den Quellen gekennzeichnet, auf die es sich stützt – Sie sehen Chips wie <strong>S1</strong>, <strong>S4</strong> daneben in der Gliederungsvorschau.</li>
       <li>Beim Schreiben erhält jedes Kapitel den vollständigen Text nur seiner eigenen Quellen, sodass es mit echten Details arbeitet statt mit einer gemeinsamen Zusammenfassung.</li>
     </ol>
-    <div class="alert-tip">💡 Quellen werden nach bestem Bemühen verarbeitet. Wenn eine URL tot oder hinter einer Paywall ist, wird sie übersprungen, und das Buch wird trotzdem aus den übrigen erstellt – Sie sehen „1 von 6 Quellen konnte nicht gelesen werden“ auf dem Dashboard. Ihr Ebook schlägt nur fehl, wenn <em>keine</em> gelesen werden konnte, und dann werden Credits automatisch erstattet.</div>
+    <div class="alert-tip">Quellen werden nach bestem Bemühen verarbeitet. Wenn eine URL tot oder hinter einer Paywall ist, wird sie übersprungen, und das Buch wird trotzdem aus den übrigen erstellt – Sie sehen „1 von 6 Quellen konnte nicht gelesen werden“ auf dem Dashboard. Ihr Ebook schlägt nur fehl, wenn <em>keine</em> gelesen werden konnte, und dann werden Credits automatisch erstattet.</div>
     <p><strong>Wie viele Quellen kann ich verwenden?</strong> Jeder Plan kann bis zu 25 Quellen pro Ebook kombinieren. Die erste Quelle ist im Buchpreis enthalten, und jede weitere Quelle kostet 8 Credits.</p>
 
     <h3>Ein ganzes Manuskript einfügen</h3>
@@ -266,7 +171,7 @@ html{scroll-padding-top:6.5rem;}
     <h3>Bilder</h3>
     <p>Cover und Kapitelbilder sind in jedem Plan enthalten. Für jede Stelle können Sie Optionen mit KI zeichnen, Stockfotos durchsuchen oder eigene Bilder hochladen. KI-generierte Kapitelillustrationen kosten 1 Guthaben pro Bild; Stockfotosuche und Uploads verbrauchen kein Bildgenerierungs-Guthaben.</p>
     <p>Sie bleiben nicht bei dem hängen, was herauskommt – siehe <a href="#artwork">Cover &amp; Illustrationen</a> zur Auswahl zwischen Optionen, zum Hochladen eines eigenen Covers, zur Anweisung des Künstlers und zum Platzieren jedes Kapitelbildes automatisch oder nach einem bestimmten Abschnitt und Absatz.</p>
-    <div class="alert-tip">💡 Für beste Qualität überprüfen und bearbeiten Sie den KI-entworfenen Entwurf, bevor Sie ihn genehmigen – der Kapitelumfang bestimmt das gesamte Buch, und nichts wird geschrieben, bis Sie genehmigen.</div>
+    <div class="alert-tip">Für beste Qualität überprüfen und bearbeiten Sie den KI-entworfenen Entwurf, bevor Sie ihn genehmigen – der Kapitelumfang bestimmt das gesamte Buch, und nichts wird geschrieben, bis Sie genehmigen.</div>
   </div>
 
   <!-- DESIGN -->
@@ -281,7 +186,7 @@ html{scroll-padding-top:6.5rem;}
       <li><strong>Benutzerdefiniert — alles von 11 bis 20 pt.</strong></li>
     </ul>
     <p>In einem Großdruckbuch behält das Frontmaterial seine eigene Skalierung: Urheberrechtshinweis und detailliertes Inhaltsverzeichnis bleiben bei 12 pt, denn eine Urheberrechtsseite in 16 pt wirkt wie ein Fehler und nicht wie eine Freundlichkeit.</p>
-    <div class="alert-warn">⚠️ <strong>Die Textgröße ändert Ihre Seitenzahl</strong>, und die Seitenzahl bestimmt die Rückenbreite bei einem Taschenbuch-Umschlag. Wenn Sie sie bei einem bereits bei KDP gelisteten Buch ändern, müssen Sie <strong>sowohl</strong> das Innenteil als auch den Umschlag neu hochladen — der alte Umschlag passt nicht mehr.</div>
+    <div class="alert-warn"><strong>Die Textgröße ändert Ihre Seitenzahl</strong>, und die Seitenzahl bestimmt die Rückenbreite bei einem Taschenbuch-Umschlag. Wenn Sie sie bei einem bereits bei KDP gelisteten Buch ändern, müssen Sie <strong>sowohl</strong> das Innenteil als auch den Umschlag neu hochladen — der alte Umschlag passt nicht mehr.</div>
 
     <h3>Schriften und Beschnitt</h3>
     <p>Wählen Sie separate Schriften für Überschriften, Untertitel und Fließtext aus zwölf Familien, acht KDP-Beschnittgrößen von 5″ × 8″ bis 8,5″ × 11″, Hoch- oder Querformat und weißes oder cremefarbenes Papier. Cream ist etwas dicker, was den Rücken beeinflusst.</p>
@@ -296,7 +201,7 @@ html{scroll-padding-top:6.5rem;}
     <h3>Cover auswählen</h3>
     <p><strong>3 Optionen zeichnen</strong> zeigt Ihnen drei Cover nebeneinander. Sie bleiben auf einer Shortlist, sodass das Cover, das Ihnen vor vier Versuchen gefiel, immer noch da ist. Wenn Sie <strong>Dieses Cover verwenden</strong> drücken, zeichnet TubeBook die Titelseite, das Kindle-Cover und den Taschenbuch-Umschlag neu und erstellt Ihre Dateien neu — Ihre Kapitel und Illustrationen bleiben unberührt.</p>
     <p>Drei Optionen pro Druck, eine pro <em>Idee</em> statt drei Renderings einer Idee. Wenn Sie erneut drücken, erhalten Sie drei frische Ideen, nicht dieselben drei neu gezeichnet.</p>
-    <div class="alert-tip">💡 <strong>Neues Cover zeichnen</strong> ist der schnelle Weg: Es zeichnet ein Bild und baut Ihre Dateien sofort neu. Zeichnen Sie stattdessen Optionen, wenn Sie erst vergleichen möchten.</div>
+    <div class="alert-tip"><strong>Neues Cover zeichnen</strong> ist der schnelle Weg: Es zeichnet ein Bild und baut Ihre Dateien sofort neu. Zeichnen Sie stattdessen Optionen, wenn Sie erst vergleichen möchten.</div>
 
     <h3>Eigenes Cover hochladen</h3>
     <p>Haben Sie ein Kunstwerk eines Designers oder ein Foto, das Ihnen gehört? <strong>Eigenes hochladen</strong> fügt es direkt in die Shortlist neben den gezeichneten Optionen ein.</p>
@@ -306,7 +211,7 @@ html{scroll-padding-top:6.5rem;}
     <p>TubeBook schreibt seine eigene Art Direction aus Ihrem Titel, Thema und Kapitelliste. Das ist eine vernünftige Vermutung und nur eine Vermutung — Sie möchten vielleicht Tintenlinienzeichnungen, eine Epoche, eine Palette oder gar keine Personen. Das <strong>Art-Briefing</strong> ist der Ort, an dem Sie dies in Ihren eigenen Worten sagen:</p>
     <p><em>„Feine Tintenlinienzeichnungen, warmes Sepia, keine Fotografien. Zeigen Sie echte Menschen in alltäglichen Umgebungen.“</em></p>
     <p>Ein Briefing deckt <strong>sowohl</strong> das Cover als auch die Kapitelillustrationen ab, absichtlich — ein Buch, dessen Cover ein Holzschnitt ist und dessen Kapitel Aquarelle sind, sieht schlechter aus als jede konsistente Wahl. Es gilt für das nächste Cover oder die nächste Illustration, die Sie zeichnen. Speichern Sie es also zuerst, dann zeichnen Sie.</p>
-    <div class="alert-tip">💡 Der Brief kann keine Schrift anfordern. Kunstwerke sind bewusst wortlos – Ihr echter Titel wird später darauf gesetzt –, daher wird eine Anfrage für Titel oder Bildunterschrift durch Bilder ausgedrückt. Das erspart Ihnen ein Cover mit doppeltem Titel, einmal in verstümmeltem KI-Text.</div>
+    <div class="alert-tip">Der Brief kann keine Schrift anfordern. Kunstwerke sind bewusst wortlos – Ihr echter Titel wird später darauf gesetzt –, daher wird eine Anfrage für Titel oder Bildunterschrift durch Bilder ausgedrückt. Das erspart Ihnen ein Cover mit doppeltem Titel, einmal in verstümmeltem KI-Text.</div>
 
     <h3>Kapitelillustrationen überprüfen</h3>
     <p><strong>Kapitelbilder</strong> zeigt im selben Schritt jedes Kapitel mit seinen Bildern. Für jedes können Sie:</p>
@@ -339,7 +244,7 @@ html{scroll-padding-top:6.5rem;}
       <li><strong>Meine Quellen und KI-Wissen</strong> — Ihre Quellen bleiben das Fundament, und die KI darf gut belegtes Hintergrundwissen ergänzen, wo es wirklich hilft. So erstellte Bücher werden in Ihrem Dashboard markiert, damit Sie sie später wiederfinden.</li>
     </ul>
     <p><strong>Keine der beiden Einstellungen darf Belege erfinden.</strong> In beiden ist dem Modell verboten, Statistiken, Studien, Zitate oder Quellenangaben zu erfinden und einer genannten Person oder Organisation etwas zuzuschreiben, was Ihre Quellen nicht hergeben. „Meine Quellen und KI-Wissen“ heißt <em>Hintergrund ergänzen</em>, nie <em>Belege ergänzen</em>.</p>
-    <div class="alert-tip">💡 Warum <em>Nur meine Quellen</em> der Standard ist: Es ist die einzige Einstellung, für die Sie wirklich bürgen können. Jede Tatsache im Buch lässt sich auf etwas zurückführen, das Sie gewählt haben. Wenn Sie zur anderen wechseln, überprüfen Sie alles, was Sie nicht auf eine Quelle zurückführen können, bevor Sie veröffentlichen.</div>
+    <div class="alert-tip">Warum <em>Nur meine Quellen</em> der Standard ist: Es ist die einzige Einstellung, für die Sie wirklich bürgen können. Jede Tatsache im Buch lässt sich auf etwas zurückführen, das Sie gewählt haben. Wenn Sie zur anderen wechseln, überprüfen Sie alles, was Sie nicht auf eine Quelle zurückführen können, bevor Sie veröffentlichen.</div>
     <p>Kombinieren Sie <strong>Nur meine Quellen</strong> mit <strong>Hoher Wiedergabetreue</strong> und Sie haben einen echten Modus „Eigenes Manuskript umstrukturieren“ — Ihr Material ist das Einzige, was erlaubt ist.</p>
     <p>Eine Nuance, die erwähnenswert ist, weil die beiden Einstellungen wie ein Widerspruch aussehen: Bei <strong>Niedriger Wiedergabetreue</strong> mit <em>Nur meine Quellen</em> schreibt die KI originäre Prosa und originäre Illustrationen Ihrer Punkte, aber sie darf keine Fakten erfinden, um sie zu füllen. Eine erfundene Zahl ist erfunden, ob sie nun eine echte ersetzt hat oder nicht.</p>
 
@@ -357,11 +262,11 @@ html{scroll-padding-top:6.5rem;}
       <li><strong>Einleitung</strong> und <strong>Fazit</strong></li>
       <li><strong>Aufruf zum Handeln</strong>, <strong>Über den Autor</strong>, <strong>Kontakt / Rückseite</strong></li>
     </ul>
-    <div class="alert-tip">💡 Deaktivieren Sie die Einleitung oder das Fazit <em>in der Gliederungsphase</em> und sie werden nie geschrieben, sodass Sie nicht für ihre Erstellung bezahlen. Deaktivieren Sie sie später, werden sie nur aus den Dateien weggelassen.</div>
+    <div class="alert-tip">Deaktivieren Sie die Einleitung oder das Fazit <em>in der Gliederungsphase</em> und sie werden nie geschrieben, sodass Sie nicht für ihre Erstellung bezahlen. Deaktivieren Sie sie später, werden sie nur aus den Dateien weggelassen.</div>
     <h3>Wie jedes Kapitel endet</h3>
     <p>Standardmäßig endet jedes Kapitel mit einer Liste <strong>Wichtige Erkenntnisse</strong> und einer kurzen <strong>Reflexions</strong>-Aufforderung. Beides können Sie jetzt separat abschalten – für ein Buch, das einfach als Prosa gelesen wird.</p>
     <p>Im Gegensatz zu den obigen Teilen können diese aus einem <em>bereits geschriebenen</em> Buch entfernt werden: Sie werden beim Erstellen der Dateien herausgenommen, sodass das Abwählen und Neuerstellen <strong>kostenlos ist und nichts neu schreibt</strong>. Aktivieren Sie sie erneut, kommen sie zurück.</p>
-    <div class="alert-tip">💡 Falls Sie je ein Kapitel mit der Überschrift "Wichtige Erkenntnisse" und nichts darunter gesehen haben: Das ist behoben – jede Überschrift ohne Inhalt darunter wird jetzt aus den Dateien entfernt, egal was sie sagt.</div>
+    <div class="alert-tip">Falls Sie je ein Kapitel mit der Überschrift "Wichtige Erkenntnisse" und nichts darunter gesehen haben: Das ist behoben – jede Überschrift ohne Inhalt darunter wird jetzt aus den Dateien entfernt, egal was sie sagt.</div>
 
     <h3>Später die Meinung ändern</h3>
     <p>Öffnen Sie bei einem fertigen Buch im Schritt <strong>Cover</strong> die <strong>Enthaltenen Seiten</strong>, um die Auswahl anzupassen und die Dateien neu zu bauen. Das ist <strong>kostenlos und verbraucht keine Credits</strong> — diese Teile werden beim Erstellen der Dateien zusammengesetzt, es wird also nichts neu geschrieben.</p>
@@ -373,7 +278,7 @@ html{scroll-padding-top:6.5rem;}
 
     <h3>Das Vorwort</h3>
     <p>Ein Vorwort wird von jemand anderem geschrieben – einem Kollegen, Mentor oder einer anerkannten Stimme in Ihrem Fachgebiet. Geben Sie Name, Qualifikationen, Ort und Datum an und schreiben Sie den Text entweder selbst oder lassen Sie TubeBook ihn aus dem tatsächlichen Thema und den Kapiteln Ihres Buches entwerfen.</p>
-    <div class="alert-tip">💡 Wenn Sie die entworfene Version verwenden, lassen Sie die genannte Person sie lesen und genehmigen, bevor Sie veröffentlichen. Sie trägt ihren Namen, nicht Ihren.</div>
+    <div class="alert-tip">Wenn Sie die entworfene Version verwenden, lassen Sie die genannte Person sie lesen und genehmigen, bevor Sie veröffentlichen. Sie trägt ihren Namen, nicht Ihren.</div>
 
     <h3>QR-Codes</h3>
     <p>Sie können der Seite „Über den Autor“ einen QR-Code hinzufügen, der auf Ihre Website, Ihre Amazon-Buchseite oder anderswo verweist. Er wird <strong>nur im Taschenbuch</strong> gedruckt – in einer Kindle- oder EPUB-Ausgabe tippt der Leser stattdessen auf einen Link, also würde er nur Platz wegnehmen.</p>
@@ -408,7 +313,7 @@ html{scroll-padding-top:6.5rem;}
     <h3>Was eine Vorlage wirklich ändert</h3>
     <p>Er legt die Länge, den Schreibstil, die Anzahl der Abbildungen und fest, mit welchen Blöcken jedes Kapitel endet – und er ändert <strong>wie ein Kapitel aufgebaut wird</strong>. Ein Feldführer verwendet dieselben drei Schläge in derselben Reihenfolge jedes Mal, sodass Sie die Form des nächsten Kapitels vorhersagen und zu dem Teil springen können, den Sie brauchen. Ein täglicher Leser verweist nie auf einen anderen Eintrag, sodass das Öffnen an einer beliebigen Stelle immer funktioniert. Ein Arbeitsbuch gibt dem Werk des Lesers mehr Raum als Ihrer Erklärung.</p>
 
-    <div class="alert-tip">💡 <strong>Vorlagen füllen die Einstellungen aus – sie sperren sie nicht.</strong> Wählen Sie eine aus, und Länge, Ton und Kapitelblöcke darunter ändern sich entsprechend; ändern Sie sie danach, gewinnt Ihre Wahl. Wenn Sie eine Neun-Kapitel-Version einer Zwölf-Kapitel-Vorlage möchten, hält Sie nichts auf.</div>
+    <div class="alert-tip"><strong>Vorlagen füllen die Einstellungen aus – sie sperren sie nicht.</strong> Wählen Sie eine aus, und Länge, Ton und Kapitelblöcke darunter ändern sich entsprechend; ändern Sie sie danach, gewinnt Ihre Wahl. Wenn Sie eine Neun-Kapitel-Version einer Zwölf-Kapitel-Vorlage möchten, hält Sie nichts auf.</div>
 
     <p>Die Wahl einer Vorlage ist optional. Überspringen Sie sie, und Bücher werden genau wie bisher generiert – und Bücher, die Sie vor der Einführung von Vorlagen erstellt haben, bleiben unberührt, auch wenn Sie ihre Dateien neu erstellen.</p>
   </div>
@@ -421,12 +326,12 @@ html{scroll-padding-top:6.5rem;}
     <p>Ihre Stichprobe wird einmal gelesen und daraus eine <strong>Beschreibung Ihres Schreibstils</strong> erstellt: Satzlänge und ihre Variation, ob Sie den Leser direkt ansprechen, wie Sie einen Abschnitt eröffnen und beenden, Ihre Interpunktionsgewohnheiten, was Sie nie tun. Diese Beschreibung wird Ihnen zusammen mit ein paar kurzen Beobachtungen angezeigt, damit Sie beurteilen können, ob sie Sie richtig erfasst hat.</p>
     <p>Jedes Kapitel jedes danach generierten Buches wird mit dieser Beschreibung vor dem Schreiber geschrieben. Sie ersetzt die generische Toneinstellung, die zuvor ein einzelner Satz war – das ist der ganze Grund, warum es einen sichtbaren Unterschied macht.</p>
 
-    <div class="alert-info">🔒 <strong>Dies ist kein Modelltraining, und Ihr Text gehört Ihnen.</strong> Es wird kein Modell feinabgestimmt, nichts, was Sie hochladen, wird für Bücher anderer verwendet, und Ihre Dateien werden <strong>gelöscht, sobald sie gelesen wurden</strong>. Nur die Beschreibung und kurze Auszüge werden aufbewahrt – die Auszüge, damit die Beschreibung erneut erstellt werden kann, wenn Sie eine weitere Stichprobe hinzufügen. Uns beizubringen, wie Sie schreiben, bedeutet nicht, dass wir eine dauerhafte Kopie Ihres Manuskripts erhalten.</div>
+    <div class="alert-info"><strong>Dies ist kein Modelltraining, und Ihr Text gehört Ihnen.</strong> Es wird kein Modell feinabgestimmt, nichts, was Sie hochladen, wird für Bücher anderer verwendet, und Ihre Dateien werden <strong>gelöscht, sobald sie gelesen wurden</strong>. Nur die Beschreibung und kurze Auszüge werden aufbewahrt – die Auszüge, damit die Beschreibung erneut erstellt werden kann, wenn Sie eine weitere Stichprobe hinzufügen. Uns beizubringen, wie Sie schreiben, bedeutet nicht, dass wir eine dauerhafte Kopie Ihres Manuskripts erhalten.</div>
 
     <h3>Was es tun wird und was nicht</h3>
     <p>Es verschiebt Register, Rhythmus und Wortschatz, und es ist der größte Hebel dafür, wie ein generiertes Buch liest. Es wird das Schreiben nicht ununterscheidbar von Ihrem machen, und wir sagen das lieber, als dass Sie es selbst herausfinden. Ein paar Seiten funktionieren viel besser als ein paar Absätze: Ein Absatz ist ein Zufall, ein paar Seiten sind ein Stil.</p>
 
-    <div class="alert-tip">💡 Ihr Stil wird <strong>bei der Erstellung auf jedes Buch übertragen</strong>. Wenn Sie Ihr Profil später verfeinern, wirkt sich das auf zukünftige Bücher aus und schreibt nie ein bereits veröffentlichtes Buch um. Bei <strong>High Fidelity</strong> wird er ignoriert, genau wie die pro Buch eingestellte Tonlage – dieser Modus reproduziert die Stimme des Sprechers aus der Quelle, und ein persönlicher Schreibstil obendrauf würde den Zweck verfehlen.</div>
+    <div class="alert-tip">Ihr Stil wird <strong>bei der Erstellung auf jedes Buch übertragen</strong>. Wenn Sie Ihr Profil später verfeinern, wirkt sich das auf zukünftige Bücher aus und schreibt nie ein bereits veröffentlichtes Buch um. Bei <strong>High Fidelity</strong> wird er ignoriert, genau wie die pro Buch eingestellte Tonlage – dieser Modus reproduziert die Stimme des Sprechers aus der Quelle, und ein persönlicher Schreibstil obendrauf würde den Zweck verfehlen.</div>
   </div>
 
   <div class="card" id="editing">
@@ -436,7 +341,7 @@ html{scroll-padding-top:6.5rem;}
     <h3>Ändern Sie selbst alles</h3>
     <p>Klicken Sie in ein Kapitel und tippen Sie. Es speichert sich von selbst, und <strong>Vorschau</strong> zeigt das Ergebnis neben dem Text. Das ist kostenlos und unbegrenzt — Tippen ist keine Leistung, die wir berechnen.</p>
     <p><strong>Versionen</strong> bewahrt den Text vor jeder Änderung auf, die letzten 30 pro Kapitel. Um zurückzugehen, öffnen Sie eine und klicken auf <strong>Diesen Text zurückholen</strong>. Was dadurch ersetzt wird, bleibt ebenfalls erhalten.</p>
-    <div class="alert-info">📄 <strong>Ihre Dateien bleiben während der Bearbeitung funktionsfähig.</strong> Die bereits vorhandenen PDF-, EPUB-, DOCX- und PPTX-Dateien bleiben herunterladbar und behalten den <em>vorherigen</em> Wortlaut, bis Sie <strong>Dateien neu erstellen</strong> drücken. Wir hätten sie in dem Moment löschen können, in dem Sie ein Wort geändert haben, aber Ihnen Ihre Downloads wegzunehmen, weil Sie einen Tippfehler korrigiert haben, ist schlimmer, als Ihnen klar zu sagen, dass sie eine Version hinterherhinken.</div>
+    <div class="alert-info"><strong>Ihre Dateien bleiben während der Bearbeitung funktionsfähig.</strong> Die bereits vorhandenen PDF-, EPUB-, DOCX- und PPTX-Dateien bleiben herunterladbar und behalten den <em>vorherigen</em> Wortlaut, bis Sie <strong>Dateien neu erstellen</strong> drücken. Wir hätten sie in dem Moment löschen können, in dem Sie ein Wort geändert haben, aber Ihnen Ihre Downloads wegzunehmen, weil Sie einen Tippfehler korrigiert haben, ist schlimmer, als Ihnen klar zu sagen, dass sie eine Version hinterherhinken.</div>
 
     <h3>Abschnitt umschreiben lassen</h3>
     <p>Öffnen Sie <strong>Neu schreiben</strong>, wählen Sie einen Abschnitt des Kapitels, sagen Sie optional, was sich ändern soll („straffen“, „ein konkretes Beispiel ergänzen“), und er kommt neu geschrieben zurück — in <strong>demselben Stil, mit derselben Genauigkeit, derselben Quellenbindung und derselben Sprache wie der Rest Ihres Buchs</strong>, nachdem die Abschnitte davor und danach gelesen wurden, damit es sich anschließt. Genau deshalb liest es sich nicht wie ein fremder Absatz, der in Ihr Kapitel gefallen ist.</p>
@@ -445,7 +350,7 @@ html{scroll-padding-top:6.5rem;}
     <h3>Manuskript Korrektur lesen</h3>
     <p><strong>Dieses Kapitel prüfen</strong> liest das Kapitel, in dem Sie gerade sind. <strong>Ganzes Buch prüfen</strong> liest jedes Kapitel und sucht dann nach Problemen, die kein einzelnes Kapitel zeigen kann: derselbe Gedanke unter zwei verschiedenen Namen, ein Begriff, der vor seiner Einführung verwendet wird, ein Versprechen, das nie eingelöst wird, zwei Kapitel mit demselben Inhalt.</p>
     <p>Die Befunde stehen mit dem schwersten zuerst. Jeder zitiert die genauen Worte, die er beanstandet, und enthält einen konkreten Änderungsvorschlag. <strong>Übernehmen</strong> führt die gezielte KI-Korrektur für <strong>0.1 Credit</strong> aus, oder Sie ändern die Worte selbst kostenlos.</p>
-    <div class="alert-tip">💡 <strong>Warum einige echte Probleme nicht gemeldet werden.</strong> Jeder Befund muss Ihren Text exakt zitieren, und wir suchen vor der Anzeige nach diesem Zitat im Kapitel. Alles, was wir nicht finden können, wird verworfen – einschließlich gelegentlich eines echten Problems, das das Modell leicht falsch zitiert hat. Das ist beabsichtigt. Eine Liste, bei der jedem Punkt vertraut werden kann, ist nützlicher als eine längere Liste, die Sie selbst überprüfen müssen – das war die Aufgabe, die die Prüfung übernehmen sollte.</div>
+    <div class="alert-tip"><strong>Warum einige echte Probleme nicht gemeldet werden.</strong> Jeder Befund muss Ihren Text exakt zitieren, und wir suchen vor der Anzeige nach diesem Zitat im Kapitel. Alles, was wir nicht finden können, wird verworfen – einschließlich gelegentlich eines echten Problems, das das Modell leicht falsch zitiert hat. Das ist beabsichtigt. Eine Liste, bei der jedem Punkt vertraut werden kann, ist nützlicher als eine längere Liste, die Sie selbst überprüfen müssen – das war die Aufgabe, die die Prüfung übernehmen sollte.</div>
     <p>Die Prüfung ist <strong>kostenlos</strong>, egal wie oft Sie sie ausführen. Befunde werden nicht gespeichert: Eine Prüfung beschreibt Ihren Text in diesem Moment, und Ihre nächste Bearbeitung würde dazu führen, dass sie auf Sätze verweist, die nicht mehr existieren.</p>
 
     <h3>Zweite Meinung einholen</h3>
@@ -465,7 +370,7 @@ html{scroll-padding-top:6.5rem;}
     <h2>Referenzen</h2>
     <p>Aktivieren Sie <strong>Referenzen</strong> unter Buchteile, und Ihr Buch erhält eine Quellenliste am Ende, gruppiert nach dem Kapitel, das die jeweilige Quelle verwendet hat. Neu erstellen, und sie erscheint – auch bei einem Buch, das Sie vor Wochen fertiggestellt haben.</p>
     <p>Sie wird aus <strong>dem Material erstellt, das tatsächlich an den Writer gefüttert wurde</strong>: die Videos, Artikel und Dokumente, die Sie bereitgestellt haben, und die Aufzeichnung, welche Kapitel aus welchen geschrieben wurden. Sie wird nicht generiert, indem man ein Modell fragt, was es glaubt gelesen zu haben, was plausibel aussehende Zitate erzeugen würde, die möglicherweise nichts entsprechen. Für ein forschungsgestütztes Buch ist das schlimmer als gar keine Bibliografie.</p>
-    <div class="alert-info">📚 Standardmäßig deaktiviert, bewusst. Jedes Buch, das vor dieser Funktion erstellt wurde, würde sonst beim nächsten Neuaufbau seiner Dateien eine Bibliografie erhalten — auch bereits veröffentlichte. Wenn Sie es aktivieren und nichts aufgelistet wird, wurde Ihr Buch aus einem einzigen eingefügten Transkript geschrieben, ohne etwas zu zitieren, und wir lassen den Abschnitt weg, anstatt eine leere Überschrift zu drucken.</div>
+    <div class="alert-info">Standardmäßig deaktiviert, bewusst. Jedes Buch, das vor dieser Funktion erstellt wurde, würde sonst beim nächsten Neuaufbau seiner Dateien eine Bibliografie erhalten — auch bereits veröffentlichte. Wenn Sie es aktivieren und nichts aufgelistet wird, wurde Ihr Buch aus einem einzigen eingefügten Transkript geschrieben, ohne etwas zu zitieren, und wir lassen den Abschnitt weg, anstatt eine leere Überschrift zu drucken.</div>
   </div>
 
   <div class="card" id="languages">
@@ -484,7 +389,7 @@ html{scroll-padding-top:6.5rem;}
       <li><strong>Neu geschrieben, nicht übersetzt</strong> – die Amazon-Beschreibung und die 7 KDP-Keywords, frisch für diesen Markt generiert. Deutsche Leser suchen nicht nach übersetzten englischen Phrasen, und Keywords sind der Sinn dieses Pakets.</li>
       <li><strong>Neu gezeichnet</strong> – die Coverbeschriftung in der neuen Sprache über demselben Artwork.</li>
     </ul>
-    <div class="alert-tip">💡 Nur diese zwölf Sprachen werden angeboten, und der Grund ist wissenswert: Die Copyright-Seite, das Inhaltsverzeichnis und die Abschnittsüberschriften sind für genau diese ordentlich lokalisiert. Ein Buch, dessen Kapitel in einer Sprache sind und dessen Front Matter auf Englisch ist, wirkt sichtbar halb übersetzt, was schlimmer ist, als es nicht anzubieten. Weitere werden hinzugefügt, sobald diese lokalisiert sind.</div>
+    <div class="alert-tip">Nur diese zwölf Sprachen werden angeboten, und der Grund ist wissenswert: Die Copyright-Seite, das Inhaltsverzeichnis und die Abschnittsüberschriften sind für genau diese ordentlich lokalisiert. Ein Buch, dessen Kapitel in einer Sprache sind und dessen Front Matter auf Englisch ist, wirkt sichtbar halb übersetzt, was schlimmer ist, als es nicht anzubieten. Weitere werden hinzugefügt, sobald diese lokalisiert sind.</div>
   </div>
 
   <!-- AUDIOBOOKS -->
@@ -498,9 +403,9 @@ html{scroll-padding-top:6.5rem;}
       <li><strong>Premium</strong> – natürliche, ausdrucksstarke Vertonung mit Thalia, Apollo (Englisch) und Celeste (Spanisch). <strong>Nur Englisch und Spanisch</strong> – die Premium-Engine veröffentlicht kein Modell für die anderen acht, daher verwendet ein deutsches oder japanisches Buch eine Standardstimme. 100 / 200 / 300 Audiocredits.</li>
     </ul>
     <p>Beide Standardstimmen decken alle zehn Erzählsprachen ab – Englisch, Französisch, Spanisch, Portugiesisch, Deutsch, Italienisch, Niederländisch, Chinesisch, Japanisch und Koreanisch – und behalten in jeder Sprache dasselbe Geschlecht des Sprechers, sodass ein mehrsprachig veröffentlichtes Buch nicht zwischen Ausgaben die Stimme wechselt. <strong>Jede Sprache, in der Sie veröffentlichen können, lässt sich auch vertonen – außer Russisch und Arabisch.</strong> Japanisch ist nur zum Vertonen da, für Bücher, die bereits auf Japanisch geschrieben sind.</p>
-    <div class="alert-info">🎧 Hörbücher werden von einem separaten <strong>Audiocredit</strong>-Kontingent abgerechnet, nicht von Ihren Ebook-Credits. Ein Buch zu schreiben und es zu vertonen kostet uns extrem unterschiedliche Beträge, daher hält die Trennung die Ebook-Credits günstig. Audiocredits sind im <strong>Pro Audio</strong>-Plan enthalten oder können <strong>in jedem Plan direkt gekauft werden</strong> – siehe unten.</div>
+    <div class="alert-info">Hörbücher werden von einem separaten <strong>Audiocredit</strong>-Kontingent abgerechnet, nicht von Ihren Ebook-Credits. Ein Buch zu schreiben und es zu vertonen kostet uns extrem unterschiedliche Beträge, daher hält die Trennung die Ebook-Credits günstig. Audiocredits sind im <strong>Pro Audio</strong>-Plan enthalten oder können <strong>in jedem Plan direkt gekauft werden</strong> – siehe unten.</div>
     <p>Es werden nur Stimmen angeboten, die die Sprache Ihres Buches tatsächlich sprechen können, und das Panel sagt dies deutlich, anstatt still eine kürzere Liste zu zeigen.</p>
-    <div class="alert-tip">💡 Premium kostet mehr als das E-Book, das es vertont, und das ist kein Aufschlag — die Vertonung eines kommerziellen Buches mit der Premium-Engine kostet uns tatsächlich mehr, als das Buch einbringt. Standard kostet uns nur ein paar Cent, daher ist es günstig. Probieren Sie zuerst Standard; wenn Sie das Hörbuch verkaufen, lohnt sich Premium.</div>
+    <div class="alert-tip">Premium kostet mehr als das E-Book, das es vertont, und das ist kein Aufschlag — die Vertonung eines kommerziellen Buches mit der Premium-Engine kostet uns tatsächlich mehr, als das Buch einbringt. Standard kostet uns nur ein paar Cent, daher ist es günstig. Probieren Sie zuerst Standard; wenn Sie das Hörbuch verkaufen, lohnt sich Premium.</div>
 
     <h3>Eine Datei pro Teil — und eine kombinierte Datei</h3>
     <p>Sie erhalten eine Datei pro Teil mit einem Player, sodass Sie zu dem springen können, den Sie prüfen möchten. Teile werden als <strong>verlustfreie WAV-Master</strong> in der tatsächlichen Rate der Vertonungs-Engine gespeichert, und jeder kann über den Link unter seinem Player heruntergeladen werden. Aktivieren Sie dann die gewünschten Teile und <strong>Als ein Hörbuch herunterladen</strong> fügt sie in Buchreihenfolge zu einer einzigen MP3 mit 192 kbps zusammen. Es wird nichts neu vertont und keine Credits werden ausgegeben – Sie haben diese Teile bereits bezahlt.</p>
@@ -512,7 +417,7 @@ html{scroll-padding-top:6.5rem;}
     <h3>Die verlustfreien Master</h3>
     <p>Was der Player streamt, <strong>ist</strong> der Master – die Erzählung wird als verlustfreies PCM (WAV) gespeichert und für die Wiedergabe wird nichts transkodiert. Unter jedem Player befindet sich ein Link, der seine Größe zeigt, z. B. <em>Verlustfreier Master &middot; WAV 24 kHz, 34 MB</em>, der diesen Teil herunterlädt, benannt nach Ihrem Buch und Kapitel, nicht <code>ch03.wav</code>.</p>
     <p>Sie werden <strong>so lange wie das Buch</strong> aufbewahrt und sind kein Pro-Audio-Extra – jedes gesprochene Buch hat sie, einschließlich eines, das mit einem einzigen Audio-Credit-Paket im kostenlosen Plan gesprochen wurde.</p>
-    <div class="alert-info">🎚️ <strong>Die Master sind 24 kHz, nicht 44,1 kHz</strong>, weil das ist, was die Erzähl-Engines tatsächlich produzieren – jede einzelne ist nativ 24 kHz. Die 44,1 kHz in den verpackten MP3s sind ein Resample, das zur Kodierzeit durchgeführt wird, um die Container-Spezifikation zu erfüllen. Das Archiv bei 44,1 zu speichern würde seine Größe verdoppeln und nichts hinzufügen: Es wäre eine hochgesampelte 24-kHz-Datei mit einer größeren Zahl.</div>
+    <div class="alert-info"><strong>Die Master sind 24 kHz, nicht 44,1 kHz</strong>, weil das ist, was die Erzähl-Engines tatsächlich produzieren – jede einzelne ist nativ 24 kHz. Die 44,1 kHz in den verpackten MP3s sind ein Resample, das zur Kodierzeit durchgeführt wird, um die Container-Spezifikation zu erfüllen. Das Archiv bei 44,1 zu speichern würde seine Größe verdoppeln und nichts hinzufügen: Es wäre eine hochgesampelte 24-kHz-Datei mit einer größeren Zahl.</div>
 
     <h3>Das Distributionspaket</h3>
     <p><strong>Download-Paket (ZIP)</strong> erstellt alles, was ein Aggregator verlangt, mit einem Klick:</p>
@@ -524,7 +429,7 @@ html{scroll-padding-top:6.5rem;}
       <li><strong>metadata.json</strong> – Titel, Autor, Sprecher, Sprache, Dauern pro Datei und gemessene Pegel sowie ein explizites <code>"narration": "digital"</code>.</li>
       <li>ID3-Tags und eingebettetes Cover auf jedem Track, sodass ein Käufer, der in VLC entpackt, ein Buch sieht statt ein Dutzend anonymer Dateien.</li>
     </ul>
-    <div class="alert-info">🔊 <strong>Warum die Offenlegung in der Datei ist.</strong> Die meisten Aggregatoren verlangen, dass KI-Erzählung deklariert wird. Ein Paket, das sie stillschweigend weglässt, wird nicht beim Upload abgelehnt – es wird nach der Verteilung entfernt, sobald es verkauft wurde. Es zu deklarieren kostet nichts und ist der Unterschied zwischen einem Katalogeintrag und einer Entfernung.</div>
+    <div class="alert-info"><strong>Warum die Offenlegung in der Datei ist.</strong> Die meisten Aggregatoren verlangen, dass KI-Erzählung deklariert wird. Ein Paket, das sie stillschweigend weglässt, wird nicht beim Upload abgelehnt – es wird nach der Verteilung entfernt, sobald es verkauft wurde. Es zu deklarieren kostet nichts und ist der Unterschied zwischen einem Katalogeintrag und einer Entfernung.</div>
 
     <h3>Verkauf — lesen Sie dies vor dem Upload</h3>
     <p><strong>Direktverkauf ist der einfache Weg</strong> – Gumroad, Payhip, Shopify oder ein Download auf Ihrer eigenen Website. Keine Genehmigung, keine Audio-Spezifikationsprüfung, und Sie behalten die Marge. Die kombinierte einzelne Datei ist das Format, das diese Stores erwarten.</p>
@@ -538,7 +443,7 @@ html{scroll-padding-top:6.5rem;}
     <p><strong>Aggregatoren sind der einfachere Weg zu Audible.</strong> Author's Republic, Kobo Writing Life und das Hörbuchprogramm von Spotify (ehemals Findaway Voices) akzeptieren KI-erzählte Hörbücher und verteilen sie in den Audible-Katalog, mit erforderlicher KI-Offenlegung. Keine Autorisierung pro Titel zu verhandeln.</p>
     <p><strong>Wir messen und setzen jetzt Audio-Pegel.</strong> Jede Datei im Paket und jeder kombinierte Download wird analysiert und auf etwa &minus;20 dB RMS mit Spitze unter &minus;3 dB eingepegelt – dasselbe Fenster wie oben aufgeführt – und die gemessenen Werte für jeden Track werden in <code>metadata.json</code> geschrieben, damit Sie sie ohne Editor überprüfen können. Die Lautstärke wird an der Sprache selbst gemessen und nicht mit den Pausen zwischen Sätzen gemittelt, was verhindert, dass ein Teil mit langen Lücken lauter wird als der Rest des Buches.</p>
     <p><strong>Wir werden Ihnen weiterhin nicht sagen, dass eine Datei ACX-konform ist</strong>, denn Pegel sind der Teil, den wir beweisen können, und Autorisierung nicht. Eine Datei, die jeden Wert in der Spezifikation trifft, ist immer noch nicht für den Standardprozess von ACX geeignet, bis ACX den Titel autorisiert hat. Die technische Seite ist unsere; die Erlaubnis ist Ihre.</p>
-    <div class="alert-info">📦 <strong>Zwei verschiedene ZIPs.</strong> Audio ist nicht in Ihrem <em>E-Book</em>-Archiv – ein Hörbuch ist viel zu groß, um neben PDF und EPUB zu liegen. Das Hörbuch hat sein eigenes <strong>Download-Paket (ZIP)</strong> im Hörbuch-Panel, wie oben beschrieben.</div>
+    <div class="alert-info"><strong>Zwei verschiedene ZIPs.</strong> Audio ist nicht in Ihrem <em>E-Book</em>-Archiv – ein Hörbuch ist viel zu groß, um neben PDF und EPUB zu liegen. Das Hörbuch hat sein eigenes <strong>Download-Paket (ZIP)</strong> im Hörbuch-Panel, wie oben beschrieben.</div>
   </div>
 
   <!-- FIND A TOPIC -->
@@ -552,7 +457,7 @@ html{scroll-padding-top:6.5rem;}
       <li><strong>Viele Amazon-Phrasen sind bestehende Buchtitel.</strong> "Wie man Freunde gewinnt" ist kein Thema – es ist ein Beweis dafür, dass Leser in diesem Markt Bücher über soziale Fähigkeiten wollen. Die vorgeschlagenen Themen sind die zugrunde liegenden Themen, keine Titel zum Kopieren.</li>
       <li><strong>Die Zeile "in den Nachrichten steigend" ist keine Buchnachfrage.</strong> Es sind Googles tägliche Trend-Suchen, die von Sport, Aktienkursen und Prominenten dominiert werden. Sie wird separat und beschriftet angezeigt, weil gelegentlich eine echte Geschichte ein echtes Buch startet – aber das meiste ist Rauschen.</li>
     </ul>
-    <div class="alert-tip">💡 Land ist so genau, wie es nur geht. Die Buchnachfrage variiert tatsächlich von Stadt zu Stadt, aber keine freie Datenquelle schlüsselt das so weit auf, also tun wir nicht so.</div>
+    <div class="alert-tip">Land ist so genau, wie es nur geht. Die Buchnachfrage variiert tatsächlich von Stadt zu Stadt, aber keine freie Datenquelle schlüsselt das so weit auf, also tun wir nicht so.</div>
 
     <h3>Was die Zahlen bedeuten</h3>
     <p>Das ist der wichtige Teil zu verstehen. Die Nachfragezahlen stammen von <strong>dem, was Amazon und Google automatisch vervollständigen</strong>, wenn jemand tippt – echte Suchanfragen, geordnet nach Häufigkeit. Sie sind <strong>Suchnachfrage-Signale, keine Amazon-Verkaufsränge</strong>.</p>
@@ -580,7 +485,7 @@ html{scroll-padding-top:6.5rem;}
     <p>Wenn ein Buch aus einem recherchierten Thema stammt, werden seine 7 KDP-Schlüsselwörter aus den <strong>tatsächlich in der Suche beobachteten Phrasen</strong> abgeleitet, statt von der KI erfunden. Ein erfundenes Schlüsselwort, das niemand tippt, rankt für nichts, also ist dies ein echter Unterschied in der Auffindbarkeit.</p>
     <h3>Kosten und Caching</h3>
     <p>Die Recherche einer Nische kostet <strong>5 Credits</strong>. Ergebnisse werden für <strong>14 Tage</strong> zwischengespeichert — das erneute Öffnen derselben Nische in diesem Zeitraum ist kostenlos, und die Wortreihenfolge spielt keine Rolle ("Stoizismus für Anfänger" und "Anfänger Stoizismus" sind dieselbe Nische). Das Finden von Quellen für ein Konzept kostet nichts extra.</p>
-    <div class="alert-tip">💡 Wenn die Recherche teilweise fehlschlägt, werden Ihre 5 Credits automatisch erstattet. Wenn eine Nische nichts Nützliches ergibt, versuchen Sie einen breiteren Begriff – „Journaling“ statt „Bullet Journaling für INFJ-Krankenschwestern“.</div>
+    <div class="alert-tip">Wenn die Recherche teilweise fehlschlägt, werden Ihre 5 Credits automatisch erstattet. Wenn eine Nische nichts Nützliches ergibt, versuchen Sie einen breiteren Begriff – „Journaling“ statt „Bullet Journaling für INFJ-Krankenschwestern“.</div>
   </div>
 
   <!-- CREDITS -->
@@ -588,7 +493,7 @@ html{scroll-padding-top:6.5rem;}
     <h2>Guthaben &amp; Preise</h2>
     <p>TubeBook verwendet ein transparentes Creditsystem. Jede Aktion zeigt ihre Kosten, bevor Sie bestätigen.</p>
 
-    <div class="alert-info">🔎 <strong>Hast du irgendwo anders ein &ldquo;lebenslanges&rdquo; oder &ldquo;unbegrenztes&rdquo; TubeBook-Angebot gekauft?</strong> Das waren nicht wir. Ein separates Unternehmen mit ähnlichem Namen verkauft über Launch-Netzwerke; wir sind <strong>TubeBook</strong> (tubebook.org) und nicht mit ihnen verbunden. Wir verkaufen nur über diese Website, wir haben keine Wiederverkäufer und wir haben nie einen lebenslangen oder unbegrenzten Plan angeboten — unsere Pläne kosten 9 $, 29 $ und 49 $ pro Monat, plus einmalige Credit-Pakete. Wenn du für ein unbegrenztes Upgrade bezahlt hast, nennt deine Quittung den Verkäufer, und an den musst du dich für Zugang oder Erstattung wenden. Wir haben die Zahlung nie erhalten, daher können wir weder Zugang gewähren noch erstatten.</div>
+    <div class="alert-info"><strong>Haben Sie irgendwo anders ein &ldquo;Lifetime&rdquo;- oder &ldquo;Unlimited&rdquo;-Angebot von TubeBook gekauft?</strong> Das waren nicht wir. Ein anderes Unternehmen mit ähnlichem Namen verkauft über Launch-Netzwerke; wir sind <strong>TubeBook</strong> (tubebook.org) und stehen in keiner Verbindung zu ihnen. Wir verkaufen nur über diese Seite, haben keine Wiederverkäufer und haben noch nie einen Lifetime- oder Unlimited-Tarif angeboten — unsere Tarife kosten $9, $29, $49 und $99 im Monat, dazu Jahrespreise, Tarife für Ihren eigenen KI-Schlüssel und einmalige Guthabenpakete. Wenn Sie ein Unlimited-Upgrade bezahlt haben, steht der Verkäufer auf Ihrer Rechnung, und an ihn müssen Sie sich für Zugang oder Erstattung wenden. Wir haben die Zahlung nie erhalten und können daher weder das eine noch das andere veranlassen.</div>
     <p>Deine erste Quelle ist immer im Basispreis enthalten, also kostet ein Ein-Quellen-Ebook genau das, was es immer gekostet hat. Ein Lead-Magnet mit 5 Quellen kostet 30 + 4 &times; 8 = <strong>62 Credits</strong>.</p>
     <table>
       <thead><tr><th>Artikel</th><th>Credits</th></tr></thead>
@@ -629,6 +534,13 @@ html{scroll-padding-top:6.5rem;}
     </ul>
     <p>Wie Ebook-Credit-Pakete verfallen diese nie. Wenn du mehr als etwa einmal im Monat vertonst, ist <strong>Pro Audio</strong> günstiger: Es enthält 900 Audio-Credits jeden Monat für $49.</p>
     <p>Kapitelillustrationen kosten 1 zusätzliches Guthaben pro Bild (Cover-Artwork ist kostenlos enthalten). Der genaue Gesamtbetrag wird angezeigt, bevor Sie eine Generierung bestätigen.</p>
+    <h3>Angebote und Promo-Codes</h3>
+    <p>Solange ein Angebot läuft, sehen Sie es in der <strong>Abrechnung</strong> und in den Preisen auf unserer Website, und es wird automatisch abgezogen. Wenn Sie einen Code erhalten haben, öffnen Sie den Link dazu oder geben Sie ihn auf der Abrechnungsseite ein.</p>
+    <ul>
+      <li><strong>Wenn Sie noch keinen Tarif haben:</strong> Der Rabatt gilt für den Tarif, den Sie wählen. Bei einem Monatstarif gilt er für die Anzahl Monate, die im Angebot steht, bei einem Jahrestarif für das erste Jahr.</li>
+      <li><strong>Wenn Sie bereits einen Tarif haben:</strong> Der Rabatt gilt, wenn Sie zu einem teureren Tarif wechseln. Bei einem Monatstarif gilt er für ebenso viele Monate, gerechnet ab dem Wechsel, bei einem Jahrestarif bis zur nächsten Verlängerung.</li>
+      <li>Angebote gelten nicht für Ihren bestehenden Tarif, für einen günstigeren Tarif, für Gründungspreise oder für Guthabenpakete.</li>
+    </ul>
     <h3>So funktioniert das monatliche Kontingent</h3>
     <p>Plan-Credits sind ein <strong>Kontingent, kein Guthaben</strong>. Sie werden zu Beginn jedes Monats auf die monatliche Zahl deines Plans aufgestockt, und was dann ungenutzt ist, verfällt — es gibt also nichts zu horten und nichts aus den Augen zu verlieren.</p>
     <p><strong>Das gilt auch für die jährliche Abrechnung.</strong> Ein Jahresplan kauft zwölf Monate Zugang mit Rabatt, nicht zwölf Monate Credits auf einmal: Du erhältst dasselbe monatliche Kontingent wie ein monatlicher Abonnent, das jeden Monat aufgestockt wird. Audio-Credits funktionieren identisch.</p>
@@ -668,7 +580,7 @@ html{scroll-padding-top:6.5rem;}
       <li>Gründerpreis für die ersten 100 Abonnenten: 49 $/Jahr (Ebook) oder 99 $/Jahr (Studio), gültig solange das Abo aktiv bleibt.</li>
       <li>Bis zu 30 Bücher pro Kalendermonat (der Zähler startet am 1. neu) und 25 Quellen pro Buch.</li>
     </ul>
-    <p>Sie können jederzeit auf der Abrechnungsseite zwischen BYOK- und Credit-Tarifen wechseln. Alle Details stehen in den <a href="terms.html#byok">AGB</a>.</p>
+    <p>Sie können jederzeit auf der Abrechnungsseite zwischen BYOK- und Credit-Tarifen wechseln. Alle Details stehen in den <a href="terms.html#byok">Bedingungen</a>.</p>
   </div>
 
   <div class="card" id="ai-agents">
@@ -698,7 +610,7 @@ html{scroll-padding-top:6.5rem;}
       <li><strong>Veröffentlichungsdateien</strong> — druckfertiger Taschenbuch-Innenteil und Umschlag, Kindle-Cover, HD-Cover und KDP-Metadatenpaket. HD-Cover und Metadatenpaket gibt es in jedem Tarif; die Taschenbuch- und Kindle-Dateien erfordern einen Kauf.</li>
     </ul>
     <p>PDFs auf kostenlosen Konten enthalten einen kleinen "Erstellt mit TubeBook.org"-Fußzeilenhinweis, bis dieses Konto einen Kauf tätigt, einschließlich eines einmaligen Guthabenpakets. Alle anderen Formate sind verfügbar, und Exporte von Konten mit Kauf enthalten kein TubeBook-Branding.</p>
-    <div class="alert-info">📦 Vor dem Löschen eines E-Books bietet TubeBook ein ZIP-Archiv aller Formate plus Cover-Bild an.</div>
+    <div class="alert-info">Vor dem Löschen eines E-Books bietet TubeBook ein ZIP-Archiv aller Formate plus Cover-Bild an.</div>
   </div>
 
   <!-- SELLING -->
@@ -708,7 +620,7 @@ html{scroll-padding-top:6.5rem;}
     <p>Öffnen Sie <strong>Buchseite</strong> in einem fertigen Buch. Sie erhalten eine öffentliche Seite zum Teilen, mit Cover, Inhalt und einem Button für jeden Ort, an dem das Buch verkauft wird. Sehen Sie sich zuerst die Vorschau an: Niemand sonst sieht die Seite, bis Sie sie veröffentlichen.</p>
     <p>Wählen Sie, was Leser für ihre E-Mail-Adresse bekommen: <strong>das erste Kapitel</strong> bei einem Buch, das Sie verkaufen, oder <strong>das ganze Buch</strong> bei einem kostenlosen Ratgeber. Wir senden ihnen den Link per E-Mail, daher gilt eine Adresse erst als bestätigt, wenn ihr Inhaber den Link geöffnet hat.</p>
     <p>Laden Sie Ihre Leserliste herunter, wann Sie möchten, oder verbinden Sie Mailchimp, Kit oder Brevo, dann landen bestätigte Leser von selbst dort. Buchseiten sind in jedem Tarif enthalten. Mit Pro, Pro Audio, Agency und BYOK können Sie „Made with TubeBook“ ausblenden.</p>
-    <div class="alert-tip">💡 Die Seite zeigt eine Kontaktadresse, denn Leser geben Ihnen ihre. In vielen Ländern brauchen Sie außerdem eine Datenschutzseite, sobald Sie E-Mail-Adressen sammeln: Fügen Sie deren Link im selben Formular hinzu.</div>
+    <div class="alert-tip">Die Seite zeigt eine Kontaktadresse, denn Leser geben Ihnen ihre. In vielen Ländern brauchen Sie außerdem eine Datenschutzseite, sobald Sie E-Mail-Adressen sammeln: Fügen Sie deren Link im selben Formular hinzu.</div>
     <h3>Bevor Sie bei Amazon veröffentlichen</h3>
     <p>Der Schritt <strong>Amazon KDP</strong> enthält die Dateien und Texte zum Hochladen sowie eine kurze, für Ihr Buch ausgefüllte Checkliste: ob der Titel passt, welche Druckeinstellungen zur Datei gehören und wie Sie Amazons Frage zu KI beantworten.</p>
     <h3>Was Ihnen ein Exemplar einbringt</h3>
@@ -746,7 +658,7 @@ html{scroll-padding-top:6.5rem;}
     <p>Jede Marke oder jedes Franchise, das markiert wird, enthält einen Ein-Klick-Link zum US-Markenregister, sodass Sie den tatsächlichen Inhaber und den Status der Marke sehen können. "MONOPOLY, eingetragen bei Hasbro" sagt Ihnen weit mehr als "das könnte eine Marke sein" – und die Prüfung dauert Sekunden.</p>
     <p>Bei <strong>jedem Plan</strong> kannst du das Klicken überspringen: Ein Knopf prüft alle markierten Marken und Franchises auf einmal und zeigt neben jedem Befund den eingetragenen Inhaber, den Status (aktiv/inaktiv) und die Seriennummer an. Das kostet <strong>1 Credit für das gesamte Buch</strong>, egal wie viele Markierungen vorhanden sind, und du wirst erst gefragt, nachdem du gesehen hast, was gefunden wurde – nichts wird automatisch geprüft oder berechnet. Ein Buch ohne Markierungen bietet diese Option nie an.</p>
     <p>Die Links pro Marke bleiben bei jedem Plan kostenlos, und die eigene Suche des USPTO ist direkt kostenlos nutzbar. Sie zahlen dafür, dass die Recherchen für Sie erledigt und an Ort und Stelle angezeigt werden, nicht für den Zugang zu öffentlichen Daten.</p>
-    <div class="alert-tip">💡 Warum das nicht nur eine Markendatenbank-Suche ist: Fast jedes gewöhnliche englische Wort ist in irgendeiner Klasse als Marke eingetragen. <em>Citadel</em>, <em>Moment</em>, <em>Toolbox</em>, <em>Journal</em> und <em>Living</em> gehören alle jemandem. Ein Tool, das deinen Titel mit dem Register abgleicht, würde jedes jemals geschriebene Buch markieren, und du würdest zu Recht aufhören, es zu lesen. Das Register dient dazu, einen konkreten Verdacht zu bestätigen, nicht um Verdachtsmomente zu erzeugen.</div>
+    <div class="alert-tip">Warum das nicht nur eine Markendatenbank-Suche ist: Fast jedes gewöhnliche englische Wort ist in irgendeiner Klasse als Marke eingetragen. <em>Citadel</em>, <em>Moment</em>, <em>Toolbox</em>, <em>Journal</em> und <em>Living</em> gehören alle jemandem. Ein Tool, das deinen Titel mit dem Register abgleicht, würde jedes jemals geschriebene Buch markieren, und du würdest zu Recht aufhören, es zu lesen. Das Register dient dazu, einen konkreten Verdacht zu bestätigen, nicht um Verdachtsmomente zu erzeugen.</div>
     <h3>Was es nicht tut</h3>
     <p><strong>Es blockiert dein Buch nie</strong> und <strong>es sagt dir nie, dass ein Buch sicher ist.</strong> Wenn es nichts findet, sagt es „nichts markiert“ – nicht „genehmigt“ und nicht „keine Probleme“, denn das wären Versprechen, die niemand machen kann. Dies ist eine automatisierte Prüfung, keine Rechtsberatung, sie kann Dinge übersehen und kann Amazons Entscheidung nicht vorhersagen. Wenn dein Buch die Rechte anderer berührt, ist die Klärung immer noch deine Aufgabe – und wenn du unsicher bist, frage einen Anwalt statt eines Prüfers.</p>
   </div>
@@ -779,26 +691,38 @@ html{scroll-padding-top:6.5rem;}
     <h2>Konto &amp; Abrechnung</h2>
     <ul>
       <li>Verwalte deinen Plan und deine Zahlungsmethode unter <strong>Abrechnung</strong> in der App.</li>
+      <li>Sie können jederzeit in der <strong>Abrechnung</strong> zu einem anderen Tarif wechseln. Kostet der neue Tarif mehr, zahlen Sie die Differenz für den Rest des Zeitraums sofort. Das Verlängerungsdatum bleibt gleich, es sei denn, Sie wechseln zwischen monatlicher und jährlicher Zahlung.</li>
       <li>Sie können jederzeit kündigen; der Zugriff bleibt bis zum Ende des aktuellen Abrechnungszeitraums bestehen.</li>
+      <li><a href="https://app.tubebook.org/feedback">Feedback</a>: Melden Sie ein Problem, stellen Sie eine Frage oder erzählen Sie anderen, wie Ihr Buch geworden ist. Wir antworten per E-Mail und auf derselben Seite.</li>
       <li>Benötigen Sie Hilfe bei Rückerstattung, Rechnung oder Konto? Schreiben Sie an <a href="mailto:support@tubebook.org">support@tubebook.org</a>.</li>
     </ul>
   </div>
 
-  <div class="alert-info" style="margin-top: 3rem;">
-    ✉ Noch Fragen? Schreiben Sie an <a href="mailto:support@tubebook.org">support@tubebook.org</a> — wir antworten in der Regel innerhalb eines Werktags.
+  <div class="alert-info">
+    Noch Fragen? Schreiben Sie an <a href="mailto:support@tubebook.org">support@tubebook.org</a> — wir antworten in der Regel innerhalb eines Werktags.
   </div>
 </div>
 
-<footer>
-  <div class="footer-inner">
-    <div class="footer-brand">© <span id="y"></span> TubeBook · <a href="https://tubebook.org">tubebook.org</a></div>
+<!-- site:footer -->
+<footer class="site-foot">
+  <p class="footer-note">TubeBook (tubebook.org) ist ein unabhängiges Produkt und <strong>ist mit keiner anderen Einrichtung oder KI-Anwendung verbunden, die unter einem ähnlichen Namen operiert</strong>. TubeBook wird ausschließlich über tubebook.org verkauft – wir haben keine autorisierten Wiederverkäufer, Lifetime-Deals oder unbegrenzte Pläne.</p>
+  <div class="footer-in">
+    <div class="footer-brand">© <span class="year">2026</span> TubeBook. Alle Rechte vorbehalten.</div>
     <div class="footer-links">
-      <a href="/de/">Start</a><a href="/de/help">Hilfe</a><a href="https://tubebook.org/kdp-spine-calculator">KDP-Rechner</a><a href="/de/privacy">Datenschutz</a><a href="/de/terms">AGB</a><a href="/de/contact">Kontakt</a>
+      <a href="https://app.tubebook.org/outline">Kostenlose Gliederung</a>
+      <a href="https://app.tubebook.org/samples">Beispielbücher</a>
+      <a href="https://app.tubebook.org/feedback">Feedback</a>
+      <a href="https://app.tubebook.org/ideas">Buchideen</a>
+      <a href="https://app.tubebook.org/convert">Kostenloser Dateikonverter</a>
+      <a href="https://tubebook.org/kdp-spine-calculator">KDP-Rechner</a>
+      <a href="/de/help">Hilfe &amp; Tutorials</a>
+      <a href="/de/privacy">Datenschutz</a>
+      <a href="/de/terms">Bedingungen</a>
+      <a href="/de/contact">Kontakt</a>
     </div>
   </div>
-  <div class="footer-note">TubeBook (tubebook.org) ist ein unabhängiges Produkt und <strong>ist mit keiner anderen Einrichtung oder KI-Anwendung verbunden, die unter einem ähnlichen Namen operiert</strong>. TubeBook wird ausschließlich über tubebook.org verkauft – wir haben keine autorisierten Wiederverkäufer, Lifetime-Deals oder unbegrenzte Pläne.</div>
 </footer>
-<script>document.getElementById('y').textContent = new Date().getFullYear();</script>
-<script src="/promo-banner.js" defer></script>
+<script src="/promo-banner.js?v=3e5fb409" defer></script>
+<!-- /site:footer -->
 </body>
 </html>

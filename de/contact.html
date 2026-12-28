@@ -3,133 +3,28 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<link rel="icon" type="image/png" sizes="32x32" href="/favicon-tubebook_32x32.png" />
 <title>Kontakt — TubeBook</title>
 <meta name="description" content="Kontaktieren Sie das TubeBook-Team für Support, Abrechnung, Partnerschaften, Presse und Datenschutzanfragen." />
+<!-- site:head -->
+<meta name="theme-color" content="#ffffff" />
+<script>(function(){var t,d=document.documentElement;try{t=(document.cookie.match(/(?:^|; )tubebook_theme=(light|dark)/)||[])[1]||localStorage.getItem("tubebook-theme")}catch(e){}var k=t?t==="dark":!matchMedia("(prefers-color-scheme: light)").matches;d.classList.toggle("dark",k);document.querySelector('meta[name="theme-color"]').content=k?"#08090d":"#ffffff"})()</script>
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-tubebook_32x32.png" />
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400;1,700&family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;0,900;1,700&family=Outfit:wght@400;500;600;700&display=swap" />
+<link rel="stylesheet" href="/brand.css?v=7cfbea99" />
+<script src="/header.js?v=e7c6e585" defer></script>
+<!-- /site:head -->
 <style>
-/* ─── TUBEBOOK INNER PAGE — SHARED CSS ─── */
-*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
-:root {
-  --bg: #08090d; --bg2: #0f1118; --bg3: #14171f; --card: #131620;
-  --border: rgba(255,255,255,0.07); --border2: rgba(255,255,255,0.12);
-  --amber:#ff6b00; --amber2:#ff9542; --amber-dim: rgba(255,107,0,0.12);
-  --red: #ff3b3b; --red-dim: rgba(255,59,59,0.12);
-  --green: #2ecc71; --green-dim: rgba(46,204,113,0.11);
-  --text: #f0eee8; --muted: #7b7d8a; --muted2: #a0a3b1;
-  --radius: 14px; --radius-lg: 20px;
-}
-html { scroll-behavior: smooth; }
-body { font-family: 'Outfit', sans-serif; background: var(--bg); color: var(--text); line-height: 1.65; overflow-x: hidden; }
-a { color: var(--amber); text-decoration: none; transition: color 0.2s; }
-a:hover { color: var(--amber2); text-decoration: underline; }
-strong { color: var(--text); font-weight: 600; }
-code, kbd { background: var(--bg3); border: 1px solid var(--border); padding: 2px 7px; border-radius: 5px; font-size: .85em; font-family: 'DM Mono', 'Fira Code', monospace; color: var(--amber2); }
-
-/* NAV */
-nav { position: sticky; top: 0; z-index: 100; display: flex; align-items: center; justify-content: space-between; padding: 1rem 4rem; background: rgba(8,9,13,0.88); backdrop-filter: blur(18px); border-bottom: 1px solid var(--border); }
-.nav-logo { display: flex; align-items: center; gap: 10px; font-size: 1.2rem; font-weight: 700; color: var(--text); text-decoration: none; }
-.nav-logo:hover { text-decoration: none; }
-.logo-icon { width: 30px; height: 30px; border-radius: 8px; background: linear-gradient(135deg, #ff6b00 0%, #cc5700 100%); display: flex; align-items: center; justify-content: center; font-size: 12px; font-weight: 700; color: #fff; flex-shrink: 0; }
-.logo-text span { color: var(--amber); }
-.nav-links { display: flex; align-items: center; gap: 2rem; }
-.nav-links a { color: var(--muted2); font-size: 0.875rem; text-decoration: none; transition: color 0.2s; }
-.nav-links a:hover, .nav-links a.active { color: var(--amber); text-decoration: none; }
-.nav-cta { background: var(--amber); color: #1a1200 !important; font-size: 0.85rem; font-weight: 600; padding: 0.5rem 1.2rem; border-radius: 8px; text-decoration: none !important; transition: background 0.2s; }
-.nav-cta:hover { background: var(--amber2); }
-
-/* LAYOUT */
-.page-wrap { max-width: 860px; margin: 0 auto; padding: 0 2rem 6rem; }
-.page-header { padding: 4rem 0 2.5rem; border-bottom: 1px solid var(--border); margin-bottom: 3rem; position: relative; overflow: hidden; }
-.page-header::after { content: ''; position: absolute; top: 0; inset-inline-end: -40px; width: 340px; height: 220px; background: radial-gradient(ellipse, rgba(255,107,0,0.06) 0%, transparent 70%); pointer-events: none; }
-.breadcrumb { font-size: 0.78rem; color: var(--muted); margin-bottom: 1rem; display: flex; align-items: center; gap: 6px; }
-.breadcrumb a { color: var(--muted); text-decoration: none; }
-.breadcrumb a:hover { color: var(--amber); }
-.breadcrumb span { opacity: 0.4; }
-h1 { font-family: 'Playfair Display', serif; font-size: clamp(2rem, 5vw, 2.8rem); font-weight: 900; line-height: 1.15; letter-spacing: -0.02em; color: var(--text); }
-.page-lead { font-size: 1.05rem; color: var(--muted2); margin-top: 0.8rem; max-width: 580px; line-height: 1.7; }
-.page-meta { font-size: 0.8rem; color: var(--muted); margin-top: 0.6rem; }
-
-/* TYPOGRAPHY */
-h2 { font-family: 'Playfair Display', serif; font-size: 1.45rem; font-weight: 700; color: var(--text); margin: 3rem 0 1rem; letter-spacing: -0.01em; padding-bottom: 0.6rem; border-bottom: 1px solid var(--border); display: flex; align-items: center; gap: 10px; }
-.sec-num { font-family: 'Outfit', sans-serif; font-size: 0.7rem; font-weight: 600; color: var(--amber); background: var(--amber-dim); border: 1px solid rgba(255,107,0,0.22); padding: 0.15rem 0.55rem; border-radius: 100px; letter-spacing: 0.05em; flex-shrink: 0; }
-h3 { font-size: 0.97rem; font-weight: 600; color: var(--text); margin: 1.5rem 0 0.5rem; }
-p { color: var(--muted2); line-height: 1.75; margin-bottom: 0.8rem; }
-ul, ol { color: var(--muted2); padding-inline-start: 1.4rem; line-height: 1.75; }
-li { margin-bottom: 0.45rem; }
-
-/* CARDS */
-.card { background: var(--card); border: 1px solid var(--border); border-radius: var(--radius); padding: 1.6rem 1.8rem; margin: 1rem 0; position: relative; overflow: hidden; }
-.card::before { content: ''; position: absolute; top: 0; inset-inline-start: 0; inset-inline-end: 0; height: 1px; background: linear-gradient(90deg, transparent, rgba(255,107,0,0.18), transparent); }
-
-/* TOC */
-.toc-box { background: var(--bg2); border: 1px solid var(--border); border-radius: var(--radius); padding: 1.4rem 1.8rem; margin-bottom: 2.5rem; }
-.toc-box-title { font-size: 0.72rem; font-weight: 600; color: var(--muted); letter-spacing: 0.1em; text-transform: uppercase; margin-bottom: 0.8rem; }
-.toc-box ol { padding-inline-start: 1.2rem; }
-.toc-box li { margin-bottom: 0.3rem; }
-.toc-box a { font-size: 0.88rem; color: var(--muted2); text-decoration: none; }
-.toc-box a:hover { color: var(--amber); }
-
-/* TABLES */
-table { width: 100%; border-collapse: collapse; margin: 1rem 0; font-size: 0.9rem; }
-th { text-align:start; padding: 0.7rem 0.9rem; font-size: 0.75rem; font-weight: 600; color: var(--muted); letter-spacing: 0.06em; text-transform: uppercase; border-bottom: 1px solid var(--border2); }
-td { padding: 0.7rem 0.9rem; color: var(--muted2); border-bottom: 1px solid var(--border); }
-tr:last-child td { border-bottom: none; }
-td strong { color: var(--text); }
-
-/* PILLS */
-.pill { display: inline-block; background: var(--amber-dim); border: 1px solid rgba(255,107,0,0.25); color: var(--amber2); font-size: 0.72rem; font-weight: 600; padding: 0.2rem 0.65rem; border-radius: 100px; letter-spacing: 0.04em; margin-inline-end: 6px; vertical-align: middle; }
-
-/* ALERT BOXES */
-.alert-warn { background: rgba(255,59,59,0.07); border: 1px solid rgba(255,59,59,0.2); border-radius: var(--radius); padding: 1rem 1.2rem; margin: 1rem 0; font-size: 0.88rem; color: #ff9a9a; }
-.alert-tip { background: var(--green-dim); border: 1px solid rgba(46,204,113,0.2); border-radius: var(--radius); padding: 1rem 1.2rem; margin: 1rem 0; font-size: 0.88rem; color: #7be8a8; }
-.alert-info { background: var(--amber-dim); border: 1px solid rgba(255,107,0,0.2); border-radius: var(--radius); padding: 1rem 1.2rem; margin: 1rem 0; font-size: 0.88rem; color: var(--amber2); }
-
-/* FOOTER */
-footer { background: var(--bg2); border-top: 0.5mm solid var(--amber); padding: 2.5rem 4rem; }
-.footer-inner { max-width: 860px; margin: 0 auto; display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 1rem; }
-.footer-brand { font-size: 0.82rem; color: var(--muted); }
-.footer-brand a { color: var(--amber); text-decoration: none; }
-.footer-links { display: flex; gap: 1.8rem; flex-wrap: wrap; }
-.footer-links a { font-size: 1rem; font-weight: 600; color: var(--text); text-decoration: none; transition: color 0.2s; }
-.footer-links a:hover { color: var(--amber); }
-
-@media (max-width: 760px) {
-  nav { padding: 0.9rem 1.2rem; }
-  .nav-links { display: none; }
-  .page-wrap { padding: 0 1.2rem 4rem; }
-  footer { padding: 2rem 1.2rem; }
-}
-/* PAGE-SPECIFIC */
-.channel-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 12px; margin: 1.5rem 0 2.5rem; }
-.channel-card { background: var(--card); border: 1px solid var(--border); border-radius: var(--radius); padding: 1.3rem 1.5rem; transition: border-color 0.2s; position: relative; overflow: hidden; }
-.channel-card::before { content: ''; position: absolute; top: 0; inset-inline-start: 0; inset-inline-end: 0; height: 1px; background: linear-gradient(90deg, transparent, rgba(255,107,0,0.18), transparent); }
-.channel-card:hover { border-color: var(--border2); }
-.channel-icon { font-size: 1.3rem; margin-bottom: 0.7rem; display: block; }
-.channel-card h3 { font-size: 0.9rem; font-weight: 600; margin: 0 0 0.3rem; }
-.channel-card p { font-size: 0.8rem; color: var(--muted); margin: 0 0 0.8rem; line-height: 1.45; }
-.channel-card a.ch-btn { display: inline-block; background: var(--amber-dim); border: 1px solid rgba(255,107,0,0.3); color: var(--amber2); font-size: 0.78rem; font-weight: 600; padding: 0.35rem 0.9rem; border-radius: 7px; text-decoration: none; transition: background 0.2s; }
-.channel-card a.ch-btn:hover { background: rgba(255,107,0,0.22); text-decoration: none; }
-.form-wrap { background: var(--card); border: 1px solid var(--border); border-radius: var(--radius-lg); padding: 2rem; margin-top: 0.5rem; position: relative; overflow: hidden; }
-.form-wrap::before { content: ''; position: absolute; top: 0; inset-inline-start: 0; inset-inline-end: 0; height: 1px; background: linear-gradient(90deg, transparent, var(--amber), transparent); }
-.form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; }
-@media (max-width: 520px) { .form-row { grid-template-columns: 1fr; } }
-.form-group { margin-bottom: 1.1rem; }
-label { display: block; font-size: 0.82rem; font-weight: 600; color: var(--muted2); margin-bottom: 0.4rem; }
-input, select, textarea { width: 100%; background: var(--bg3); border: 1px solid var(--border); border-radius: 9px; padding: 0.7rem 1rem; color: var(--text); font-family: 'Outfit', sans-serif; font-size: 0.92rem; outline: none; transition: border-color 0.2s, box-shadow 0.2s; }
-input:focus, select:focus, textarea:focus { border-color: rgba(255,107,0,0.4); box-shadow: 0 0 0 3px rgba(255,107,0,0.08); }
-select option { background: var(--bg3); }
-textarea { min-height: 140px; resize: vertical; line-height: 1.6; }
-.btn-submit { background: var(--amber); color: #1a1200; font-size: 0.95rem; font-weight: 700; padding: 0.8rem 2rem; border-radius: 10px; border: none; cursor: pointer; font-family: 'Outfit', sans-serif; transition: background 0.2s, transform 0.15s; display: inline-flex; align-items: center; gap: 8px; margin-top: 0.5rem; }
-.btn-submit:hover { background: var(--amber2); transform: translateY(-1px); }
-.form-note { font-size: 0.76rem; color: var(--muted); margin-top: 0.6rem; }
-.quick-links { display: flex; flex-direction: column; gap: 0.55rem; margin-top: 1rem; }
-.quick-link { display: flex; align-items: center; gap: 10px; padding: 0.75rem 1rem; background: var(--bg3); border: 1px solid var(--border); border-radius: 10px; font-size: 0.875rem; color: var(--muted2); text-decoration: none; transition: border-color 0.2s, color 0.2s; }
-.quick-link:hover { border-color: rgba(255,107,0,0.3); color: var(--amber); text-decoration: none; }
-.quick-link-arrow { margin-inline-start: auto; opacity: 0.5; }
-
+.channel-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); gap: 1rem; margin: 1.4rem 0 1.6rem; }
+.channel-card { display: flex; flex-direction: column; align-items: flex-start; padding: 1.4rem; }
+.channel-card h3 { margin-top: 0; }
+.channel-card p { flex: 1; }
+.form-wrap { padding: 2rem; }
+.form-wrap h3 { margin: 0.8rem 0 0.4rem; font-size: 1.35rem; }
+.form-note { font-size: 0.95rem !important; margin: 0.9rem 0 0 !important; }
+.channel-grid + .form-note { margin: 0 !important; }
+.page-wrap .btn-submit { margin-top: 0.4rem; }
 </style>
 <!-- i18n:begin -->
 <link rel="alternate" hreflang="en" href="https://tubebook.org/contact" />
@@ -142,23 +37,27 @@ textarea { min-height: 140px; resize: vertical; line-height: 1.6; }
 <link rel="alternate" hreflang="ar" href="https://tubebook.org/ar/contact" />
 <link rel="alternate" hreflang="x-default" href="https://tubebook.org/contact" />
 <link rel="canonical" href="https://tubebook.org/de/contact" />
-<script src="/lang-switcher.js" defer></script>
 <!-- i18n:end -->
 </head>
 <body>
 
-<nav>
-  <a href="/de/" class="nav-logo" style="padding:0;">
-    <img src="/logo-tubebook-1500x450.png" alt="TubeBook" style="height:48px;width:auto;display:block;" />
-  </a>
-  <div class="nav-links">
-    <a href="/de/help">Hilfe</a>
-    <a href="/de/privacy">Datenschutz</a>
-    <a href="/de/terms">AGB</a>
-    <a href="/de/contact" class="active">Kontakt</a>
+<!-- site:header -->
+<nav class="site-nav">
+  <div class="nav-in">
+    <a href="/de/" class="nav-logo"><img class="logo-light" src="/assets/logo-light.png" width="152" height="40" alt="TubeBook" /><img class="logo-dark" src="/assets/logo-dark.png" width="152" height="40" alt="TubeBook" /></a>
+    <div class="nav-links">
+      <a href="/de/#features">Funktionen</a>
+      <a href="https://app.tubebook.org/outline">Kostenlose Gliederung</a>
+      <a href="https://app.tubebook.org/samples">Beispielbücher</a>
+      <a href="https://app.tubebook.org/convert">Konvertieren</a>
+      <a href="/de/#pricing">Preise</a>
+      <a href="/de/help">Hilfe</a>
+    </div>
+    <div class="nav-tools"><a href="https://app.tubebook.org/login" class="nav-login">Anmelden</a></div>
+    <a href="https://app.tubebook.org/signup" class="nav-cta">Kostenlos starten</a>
   </div>
-  <a href="https://app.tubebook.org" class="nav-cta">App öffnen →</a>
 </nav>
+<!-- /site:header -->
 
 <div class="page-wrap">
   <div class="page-header">
@@ -167,84 +66,87 @@ textarea { min-height: 140px; resize: vertical; line-height: 1.6; }
     <p class="page-lead">Wir antworten in der Regel innerhalb eines Werktags. Für schnelle Hilfe schauen Sie zuerst auf der <a href="/de/help">Hilfe &amp; Tutorials</a> Seite nach.</p>
   </div>
 
-  <div class="form-wrap" style="margin-bottom: 2.5rem;">
+  <div class="form-wrap">
     <span class="pill">Am schnellsten &amp; sichersten</span>
-    <h3 style="margin: 0.8rem 0 0.4rem; font-size: 1.15rem;">Schreiben Sie uns aus der App</h3>
-    <p style="margin-bottom: 1.2rem;">Das Formular in der App ist der schnellste Weg zu uns. Ihre Nachricht ist mit Ihrem Konto und dem Buch verknüpft, um das es geht – so können wir helfen, ohne dass Sie hin und her schreiben müssen. Die Antwort kommt per E-Mail und bleibt auf derselben Seite.</p>
-    <a class="btn-submit" href="https://app.tubebook.org/feedback?about=problem" style="text-decoration:none;">Support-Formular öffnen →</a>
-    <p class="form-note">Erfordert ein kostenloses TubeBook-Konto – melden Sie sich an und wählen Sie ein Thema: Hilfe, Fehler, Abrechnung oder Feedback.</p>
+    <h3>Schreiben Sie uns aus der App</h3>
+    <p>Das Formular in der App ist der schnellste Weg zu uns. Ihre Nachricht ist mit Ihrem Konto und dem Buch verknüpft, um das es geht – so können wir helfen, ohne dass Sie hin und her schreiben müssen. Die Antwort kommt per E-Mail und bleibt auf derselben Seite.</p>
+    <a class="btn-submit" href="https://app.tubebook.org/feedback?about=problem">Support-Formular öffnen</a>
+    <p class="form-note">Sie brauchen ein kostenloses TubeBook-Konto. Ohne Konto schreiben Sie uns per E-Mail.</p>
   </div>
 
   <h2>Lieber per E-Mail?</h2>
   <p>Ein Postfach für alles – setzen Sie das Thema in die Betreffzeile und wir leiten es weiter.</p>
   <div class="channel-grid">
     <div class="channel-card">
-      <span class="channel-icon">🛠</span>
       <h3>Support</h3>
       <p>Konto, Generierungen, Exporte, Fehler.</p>
-      <a class="ch-btn mail-link" data-s="Support" href="#">Schreiben Sie uns</a>
+      <a class="btn-secondary mail-link" data-s="Support" href="#">Schreiben Sie uns</a>
     </div>
     <div class="channel-card">
-      <span class="channel-icon">💳</span>
       <h3>Abrechnung</h3>
       <p>Rechnungen, Erstattungen, Tarifänderungen, Guthabenpakete.</p>
-      <a class="ch-btn mail-link" data-s="Billing" href="#">Schreiben Sie uns</a>
+      <a class="btn-secondary mail-link" data-s="Billing" href="#">Schreiben Sie uns</a>
     </div>
     <div class="channel-card">
-      <span class="channel-icon">🔒</span>
       <h3>Datenschutz &amp; Rechtliches</h3>
       <p>Datenanfragen, DSGVO/CCPA, Löschungen.</p>
-      <a class="ch-btn mail-link" data-s="Privacy / legal" href="#">Schreiben Sie uns</a>
+      <a class="btn-secondary mail-link" data-s="Privacy / legal" href="#">Schreiben Sie uns</a>
     </div>
     <div class="channel-card">
-      <span class="channel-icon">🤝</span>
       <h3>Partnerschaften &amp; Presse</h3>
       <p>Kooperationen, Integrationen, Interviews.</p>
-      <a class="ch-btn mail-link" data-s="Partnership / press" href="#">Schreiben Sie uns</a>
+      <a class="btn-secondary mail-link" data-s="Partnership / press" href="#">Schreiben Sie uns</a>
     </div>
   </div>
-  <p class="form-note" style="margin-top:-1.4rem;">Unsere Adresse lautet <span class="mail-inline">JavaScript aktivieren, um es zu sehen</span> — Die Schaltflächen oben öffnen eine voradressierte E-Mail. Wenn Sie über ein E-Book-Problem schreiben, geben Sie den E-Book-Titel oder die ID an.</p>
+  <p class="form-note">Unsere Adresse lautet <span class="mail-inline">JavaScript aktivieren, um es zu sehen</span> — Die Schaltflächen oben öffnen eine voradressierte E-Mail. Wenn Sie über ein E-Book-Problem schreiben, geben Sie den E-Book-Titel oder die ID an.</p>
 
   <div class="alert-info" style="margin-top:2rem;">
     <strong>Sicherheit:</strong> Wir senden E-Mails ausschließlich von <strong>@tubebook.org</strong> und fragen niemals per E-Mail nach Ihrem Passwort, einem Bestätigungscode oder Zahlungsdaten. Wenn etwas, das vorgibt, TubeBook zu sein, dies tut, sind wir es nicht – leiten Sie es an unsere Support-Adresse weiter.
   </div>
 
   <h2 style="margin-top: 3.5rem;">Bevor Sie schreiben</h2>
-  <p style="color:var(--muted2);">Hier finden Sie vielleicht schneller eine Antwort:</p>
+  <p>Hier finden Sie vielleicht schneller eine Antwort:</p>
   <div class="quick-links">
     <a href="/de/help#getting-started" class="quick-link">
-      <span>🚀</span> Erste-Schritte-Anleitung
-      <span class="quick-link-arrow">→</span>
+      Erste-Schritte-Anleitung
     </a>
     <a href="/de/help#credits" class="quick-link">
-      <span>💎</span> Credits &amp; Preise erklärt
-      <span class="quick-link-arrow">→</span>
+      Credits &amp; Preise erklärt
     </a>
     <a href="/de/help#troubleshooting" class="quick-link">
-      <span>🔧</span> Häufige Probleme beheben
-      <span class="quick-link-arrow">→</span>
+      Häufige Probleme beheben
     </a>
     <a href="/de/help#account" class="quick-link">
-      <span>👤</span> Konto &amp; Abrechnung
-      <span class="quick-link-arrow">→</span>
+      Konto &amp; Abrechnung
     </a>
     <a href="/de/#pricing" class="quick-link">
-      <span>📊</span> Tarifvergleich &amp; Preise
-      <span class="quick-link-arrow">→</span>
+      Tarifvergleich &amp; Preise
     </a>
   </div>
 </div>
 
-<footer>
-  <div class="footer-inner">
-    <div class="footer-brand">© <span id="y"></span> TubeBook · <a href="https://tubebook.org">tubebook.org</a></div>
+<!-- site:footer -->
+<footer class="site-foot">
+  <p class="footer-note">TubeBook (tubebook.org) ist ein unabhängiges Produkt und <strong>nicht mit anderen Unternehmen oder KI-Anwendungen mit ähnlichem Namen verbunden</strong>. TubeBook wird ausschließlich über tubebook.org verkauft – wir haben keine autorisierten Wiederverkäufer, Lifetime-Deals oder unbegrenzte Pläne.</p>
+  <div class="footer-in">
+    <div class="footer-brand">© <span class="year">2026</span> TubeBook. Alle Rechte vorbehalten.</div>
     <div class="footer-links">
-      <a href="/de/">Start</a><a href="/de/help">Hilfe</a><a href="https://tubebook.org/kdp-spine-calculator">KDP-Rechner</a><a href="/de/privacy">Datenschutz</a><a href="/de/terms">AGB</a><a href="/de/contact">Kontakt</a>
+      <a href="https://app.tubebook.org/outline">Kostenlose Gliederung</a>
+      <a href="https://app.tubebook.org/samples">Beispielbücher</a>
+      <a href="https://app.tubebook.org/feedback">Feedback</a>
+      <a href="https://app.tubebook.org/ideas">Buchideen</a>
+      <a href="https://app.tubebook.org/convert">Kostenloser Dateikonverter</a>
+      <a href="https://tubebook.org/kdp-spine-calculator">KDP-Rechner</a>
+      <a href="/de/help">Hilfe &amp; Tutorials</a>
+      <a href="/de/privacy">Datenschutz</a>
+      <a href="/de/terms">Bedingungen</a>
+      <a href="/de/contact">Kontakt</a>
     </div>
   </div>
 </footer>
+<script src="/promo-banner.js?v=3e5fb409" defer></script>
+<!-- /site:footer -->
 <script>
-document.getElementById('y').textContent = new Date().getFullYear();
 // Assemble the support address at runtime so harvesters scraping the raw
 // HTML never see a mailto: or a complete address.
 (function () {
@@ -255,10 +157,8 @@ document.getElementById('y').textContent = new Date().getFullYear();
   });
   document.querySelectorAll('.mail-inline').forEach(function (el) {
     el.textContent = email;
-    el.style.color = 'var(--amber2)';
   });
 })();
 </script>
-<script src="/promo-banner.js" defer></script>
 </body>
 </html>

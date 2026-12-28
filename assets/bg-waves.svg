@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 900" preserveAspectRatio="none">
+  <!-- Light-theme page background: layered waves in pale tints of the logo
+       orange (#ff6a01), lightest at the top, so dark text stays readable on it. -->
+  <rect width="1440" height="900" fill="#fffaf5"/>
+  <path fill="#fff4ea" d="M0 0H640C820 60 1000 160 1200 150C1300 145 1380 110 1440 90V900H0Z"/>
+  <path fill="#ffeddd" d="M0 140C220 120 420 260 700 300C980 340 1180 200 1440 150V900H0Z"/>
+  <path fill="#ffe5cf" d="M0 420C200 470 420 500 640 440C860 380 1100 300 1440 330V900H0Z"/>
+  <path fill="#ffdcbf" d="M0 720C260 650 520 520 880 500C1100 490 1300 530 1440 560V900H0Z"/>
+  <path fill="#ffd2ad" d="M0 900V820C200 740 420 690 640 690C900 690 1150 790 1300 900Z"/>
+</svg>

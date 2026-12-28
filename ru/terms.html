@@ -3,109 +3,18 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<link rel="icon" type="image/png" sizes="32x32" href="/favicon-tubebook_32x32.png" />
 <title>Условия и положения — TubeBook</title>
 <meta name="description" content="Условия использования TubeBook, включая подписки, кредиты, допустимое использование и право собственности на контент." />
+<!-- site:head -->
+<meta name="theme-color" content="#ffffff" />
+<script>(function(){var t,d=document.documentElement;try{t=(document.cookie.match(/(?:^|; )tubebook_theme=(light|dark)/)||[])[1]||localStorage.getItem("tubebook-theme")}catch(e){}var k=t?t==="dark":!matchMedia("(prefers-color-scheme: light)").matches;d.classList.toggle("dark",k);document.querySelector('meta[name="theme-color"]').content=k?"#08090d":"#ffffff"})()</script>
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-tubebook_32x32.png" />
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400;1,700&family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
-<style>
-/* ─── TUBEBOOK INNER PAGE — SHARED CSS ─── */
-*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
-:root {
-  --bg: #08090d; --bg2: #0f1118; --bg3: #14171f; --card: #131620;
-  --border: rgba(255,255,255,0.07); --border2: rgba(255,255,255,0.12);
-  --amber:#ff6b00; --amber2:#ff9542; --amber-dim: rgba(255,107,0,0.12);
-  --red: #ff3b3b; --red-dim: rgba(255,59,59,0.12);
-  --green: #2ecc71; --green-dim: rgba(46,204,113,0.11);
-  --text: #f0eee8; --muted: #7b7d8a; --muted2: #a0a3b1;
-  --radius: 14px; --radius-lg: 20px;
-}
-html { scroll-behavior: smooth; }
-body { font-family: 'Outfit', sans-serif; background: var(--bg); color: var(--text); line-height: 1.65; overflow-x: hidden; }
-a { color: var(--amber); text-decoration: none; transition: color 0.2s; }
-a:hover { color: var(--amber2); text-decoration: underline; }
-strong { color: var(--text); font-weight: 600; }
-code, kbd { background: var(--bg3); border: 1px solid var(--border); padding: 2px 7px; border-radius: 5px; font-size: .85em; font-family: 'DM Mono', 'Fira Code', monospace; color: var(--amber2); }
-
-/* NAV */
-nav { position: sticky; top: 0; z-index: 100; display: flex; align-items: center; justify-content: space-between; padding: 1rem 4rem; background: rgba(8,9,13,0.88); backdrop-filter: blur(18px); border-bottom: 1px solid var(--border); }
-.nav-logo { display: flex; align-items: center; gap: 10px; font-size: 1.2rem; font-weight: 700; color: var(--text); text-decoration: none; }
-.nav-logo:hover { text-decoration: none; }
-.logo-icon { width: 30px; height: 30px; border-radius: 8px; background: linear-gradient(135deg, #ff6b00 0%, #cc5700 100%); display: flex; align-items: center; justify-content: center; font-size: 12px; font-weight: 700; color: #fff; flex-shrink: 0; }
-.logo-text span { color: var(--amber); }
-.nav-links { display: flex; align-items: center; gap: 2rem; }
-.nav-links a { color: var(--muted2); font-size: 0.875rem; text-decoration: none; transition: color 0.2s; }
-.nav-links a:hover, .nav-links a.active { color: var(--amber); text-decoration: none; }
-.nav-cta { background: var(--amber); color: #1a1200 !important; font-size: 0.85rem; font-weight: 600; padding: 0.5rem 1.2rem; border-radius: 8px; text-decoration: none !important; transition: background 0.2s; }
-.nav-cta:hover { background: var(--amber2); }
-
-/* LAYOUT */
-.page-wrap { max-width: 860px; margin: 0 auto; padding: 0 2rem 6rem; }
-.page-header { padding: 4rem 0 2.5rem; border-bottom: 1px solid var(--border); margin-bottom: 3rem; position: relative; overflow: hidden; }
-.page-header::after { content: ''; position: absolute; top: 0; inset-inline-end: -40px; width: 340px; height: 220px; background: radial-gradient(ellipse, rgba(255,107,0,0.06) 0%, transparent 70%); pointer-events: none; }
-.breadcrumb { font-size: 0.78rem; color: var(--muted); margin-bottom: 1rem; display: flex; align-items: center; gap: 6px; }
-.breadcrumb a { color: var(--muted); text-decoration: none; }
-.breadcrumb a:hover { color: var(--amber); }
-.breadcrumb span { opacity: 0.4; }
-h1 { font-family: 'Playfair Display', serif; font-size: clamp(2rem, 5vw, 2.8rem); font-weight: 900; line-height: 1.15; letter-spacing: -0.02em; color: var(--text); }
-.page-lead { font-size: 1.05rem; color: var(--muted2); margin-top: 0.8rem; max-width: 580px; line-height: 1.7; }
-.page-meta { font-size: 0.8rem; color: var(--muted); margin-top: 0.6rem; }
-
-/* TYPOGRAPHY */
-h2 { font-family: 'Playfair Display', serif; font-size: 1.45rem; font-weight: 700; color: var(--text); margin: 3rem 0 1rem; letter-spacing: -0.01em; padding-bottom: 0.6rem; border-bottom: 1px solid var(--border); display: flex; align-items: center; gap: 10px; }
-.sec-num { font-family: 'Outfit', sans-serif; font-size: 0.7rem; font-weight: 600; color: var(--amber); background: var(--amber-dim); border: 1px solid rgba(255,107,0,0.22); padding: 0.15rem 0.55rem; border-radius: 100px; letter-spacing: 0.05em; flex-shrink: 0; }
-h3 { font-size: 0.97rem; font-weight: 600; color: var(--text); margin: 1.5rem 0 0.5rem; }
-p { color: var(--muted2); line-height: 1.75; margin-bottom: 0.8rem; }
-ul, ol { color: var(--muted2); padding-inline-start: 1.4rem; line-height: 1.75; }
-li { margin-bottom: 0.45rem; }
-
-/* CARDS */
-.card { background: var(--card); border: 1px solid var(--border); border-radius: var(--radius); padding: 1.6rem 1.8rem; margin: 1rem 0; position: relative; overflow: hidden; }
-.card::before { content: ''; position: absolute; top: 0; inset-inline-start: 0; inset-inline-end: 0; height: 1px; background: linear-gradient(90deg, transparent, rgba(255,107,0,0.18), transparent); }
-
-/* TOC */
-.toc-box { background: var(--bg2); border: 1px solid var(--border); border-radius: var(--radius); padding: 1.4rem 1.8rem; margin-bottom: 2.5rem; }
-.toc-box-title { font-size: 0.72rem; font-weight: 600; color: var(--muted); letter-spacing: 0.1em; text-transform: uppercase; margin-bottom: 0.8rem; }
-.toc-box ol { padding-inline-start: 1.2rem; }
-.toc-box li { margin-bottom: 0.3rem; }
-.toc-box a { font-size: 0.88rem; color: var(--muted2); text-decoration: none; }
-.toc-box a:hover { color: var(--amber); }
-
-/* TABLES */
-table { width: 100%; border-collapse: collapse; margin: 1rem 0; font-size: 0.9rem; }
-th { text-align:start; padding: 0.7rem 0.9rem; font-size: 0.75rem; font-weight: 600; color: var(--muted); letter-spacing: 0.06em; text-transform: uppercase; border-bottom: 1px solid var(--border2); }
-td { padding: 0.7rem 0.9rem; color: var(--muted2); border-bottom: 1px solid var(--border); }
-tr:last-child td { border-bottom: none; }
-td strong { color: var(--text); }
-
-/* PILLS */
-.pill { display: inline-block; background: var(--amber-dim); border: 1px solid rgba(255,107,0,0.25); color: var(--amber2); font-size: 0.72rem; font-weight: 600; padding: 0.2rem 0.65rem; border-radius: 100px; letter-spacing: 0.04em; margin-inline-end: 6px; vertical-align: middle; }
-
-/* ALERT BOXES */
-.alert-warn { background: rgba(255,59,59,0.07); border: 1px solid rgba(255,59,59,0.2); border-radius: var(--radius); padding: 1rem 1.2rem; margin: 1rem 0; font-size: 0.88rem; color: #ff9a9a; }
-.alert-tip { background: var(--green-dim); border: 1px solid rgba(46,204,113,0.2); border-radius: var(--radius); padding: 1rem 1.2rem; margin: 1rem 0; font-size: 0.88rem; color: #7be8a8; }
-.alert-info { background: var(--amber-dim); border: 1px solid rgba(255,107,0,0.2); border-radius: var(--radius); padding: 1rem 1.2rem; margin: 1rem 0; font-size: 0.88rem; color: var(--amber2); }
-
-/* FOOTER */
-footer { background: var(--bg2); border-top: 0.5mm solid var(--amber); padding: 2.5rem 4rem; }
-.footer-inner { max-width: 860px; margin: 0 auto; display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 1rem; }
-.footer-brand { font-size: 0.82rem; color: var(--muted); }
-.footer-brand a { color: var(--amber); text-decoration: none; }
-.footer-links { display: flex; gap: 1.8rem; flex-wrap: wrap; }
-.footer-links a { font-size: 1rem; font-weight: 600; color: var(--text); text-decoration: none; transition: color 0.2s; }
-.footer-links a:hover { color: var(--amber); }
-
-@media (max-width: 760px) {
-  nav { padding: 0.9rem 1.2rem; }
-  .nav-links { display: none; }
-  .page-wrap { padding: 0 1.2rem 4rem; }
-  footer { padding: 2rem 1.2rem; }
-}
-.warn-card { background: rgba(255,59,59,0.06); border: 1px solid rgba(255,59,59,0.2); border-radius: var(--radius); padding: 1.2rem 1.5rem; margin: 1rem 0; }
-.warn-card ul, .warn-card p { color: var(--muted2); }
-
-</style>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;0,900;1,700&family=Outfit:wght@400;500;600;700&display=swap" />
+<link rel="stylesheet" href="/brand.css?v=7cfbea99" />
+<script src="/header.js?v=e7c6e585" defer></script>
+<!-- /site:head -->
 <!-- i18n:begin -->
 <link rel="alternate" hreflang="en" href="https://tubebook.org/terms" />
 <link rel="alternate" hreflang="fr" href="https://tubebook.org/fr/terms" />
@@ -117,30 +26,34 @@ footer { background: var(--bg2); border-top: 0.5mm solid var(--amber); padding: 
 <link rel="alternate" hreflang="ar" href="https://tubebook.org/ar/terms" />
 <link rel="alternate" hreflang="x-default" href="https://tubebook.org/terms" />
 <link rel="canonical" href="https://tubebook.org/ru/terms" />
-<script src="/lang-switcher.js" defer></script>
 <!-- i18n:end -->
 </head>
 <body>
 
-<nav>
-  <a href="/ru/" class="nav-logo" style="padding:0;">
-    <img src="/logo-tubebook-1500x450.png" alt="TubeBook" style="height:48px;width:auto;display:block;" />
-  </a>
-  <div class="nav-links">
-    <a href="/ru/help">Помощь</a>
-    <a href="/ru/privacy">Конфиденциальность</a>
-    <a href="/ru/terms" class="active">Условия</a>
-    <a href="/ru/contact">Контакты</a>
+<!-- site:header -->
+<nav class="site-nav">
+  <div class="nav-in">
+    <a href="/ru/" class="nav-logo"><img class="logo-light" src="/assets/logo-light.png" width="152" height="40" alt="TubeBook" /><img class="logo-dark" src="/assets/logo-dark.png" width="152" height="40" alt="TubeBook" /></a>
+    <div class="nav-links">
+      <a href="/ru/#features">Возможности</a>
+      <a href="https://app.tubebook.org/outline">План бесплатно</a>
+      <a href="https://app.tubebook.org/samples">Примеры книг</a>
+      <a href="https://app.tubebook.org/convert">Конвертер</a>
+      <a href="/ru/#pricing">Тарифы</a>
+      <a href="/ru/help">Помощь</a>
+    </div>
+    <div class="nav-tools"><a href="https://app.tubebook.org/login" class="nav-login">Войти</a></div>
+    <a href="https://app.tubebook.org/signup" class="nav-cta">Начать бесплатно</a>
   </div>
-  <a href="https://app.tubebook.org" class="nav-cta">Открыть приложение →</a>
 </nav>
+<!-- /site:header -->
 
 <div class="page-wrap">
   <div class="page-header">
     <div class="breadcrumb"><a href="/ru/">Главная</a><span>/</span>Условия и положения</div>
     <h1>Условия и положения</h1>
     <p class="page-lead">Создавая аккаунт или используя Сервис, вы соглашаетесь с этими Условиями. Если вы не согласны, не используйте Сервис.</p>
-    <p class="page-meta">Последнее обновление: 15 ноября 2026 г.</p>
+    <p class="page-meta">Обновлено: 29 декабря 2026 г.</p>
   </div>
 
   <div class="toc-box">
@@ -148,7 +61,7 @@ footer { background: var(--bg2); border-top: 0.5mm solid var(--amber); padding: 
     <ol>
       <li><a href="#s1">Сервис</a></li>
       <li><a href="#s2">Аккаунты</a></li>
-      <li><a href="#s3">Подписки, кредиты и оплата</a> <span style="opacity:.7;">— вкл. <a href="#withdrawal">право на отказ от покупки</a></span></li>
+      <li><a href="#s3">Подписки, кредиты и оплата</a> <span>— вкл. <a href="#withdrawal">право на отказ от покупки</a></span></li>
       <li><a href="#s4">Контент и права собственности</a></li>
       <li><a href="#s5">Данные исследования тем и отсутствие коммерческих гарантий</a></li>
       <li><a href="#s6">Допустимое использование</a></li>
@@ -158,7 +71,7 @@ footer { background: var(--bg2); border-top: 0.5mm solid var(--amber); padding: 
       <li><a href="#s10">Прекращение действия</a></li>
       <li><a href="#s11">Изменения</a></li>
       <li><a href="#s12">Применимое право</a></li>
-      <li><a href="#s13">Контакты</a></li>
+      <li><a href="#s13">Контакт</a></li>
     </ol>
   </div>
 
@@ -192,6 +105,7 @@ footer { background: var(--bg2); border-top: 0.5mm solid var(--amber); padding: 
       <li><strong>Оформление:</strong> каждый план может создавать обложку и иллюстрации глав с помощью ИИ, искать в поддерживаемых библиотеках стоковых фотографий или загружать изображения, права на использование которых есть у пользователя. ИИ-иллюстрации глав являются необязательными и оплачиваются дополнительным 1 кредитом за изображение; точная сумма отображается перед подтверждением. Обложка включена без дополнительных кредитов на электронные книги. Использование стоковых фотографий остается предметом лицензии и требований к указанию авторства поставщика, и TubeBook включает доступные кредиты фотографов и ссылки в поддерживаемых экспортах.</li>
       <li><strong>Ежемесячное пособие и потеря:</strong> подписные кредиты — как кредиты на электронные книги, так и аудиокредиты — являются пособием, которое пополняется до ежемесячного объема вашего плана в начале каждого месячного периода. Любая часть, оставшаяся неизрасходованной на этот момент, теряется и не переносится. Это применяется при любом цикле выставления счетов, <strong>включая годовые планы</strong>, которые получают ежемесячное пособие каждый месяц, а не годовой объем кредитов заранее.</li>
       <li>Разовые пакеты кредитов не сгорают и действуют, пока аккаунт активен. Если у вас есть и те, и другие, сначала расходуются подписные кредиты с ограниченным сроком.</li>
+      <li><strong>Акции и промокоды:</strong> акция действует для новой подписки и при переходе на более дорогой тариф, пока она идёт. На месячном тарифе скидка действует столько месяцев, сколько указано в условиях акции, на годовом — до следующего продления. Акции не распространяются на ваш текущий тариф, на более дешёвый тариф, на цены для первых пользователей и на пакеты кредитов.</li>
       <li>Все платежи списываются через Stripe заранее и не возвращаются, кроме случаев, предусмотренных законом или явно указанных.</li>
       <li>Вы можете отменить подписку в любой момент; доступ сохраняется до конца текущего расчетного периода.</li>
       <li>Мы можем менять цены с уведомлением за 30 дней; текущие расчетные периоды не затрагиваются.</li>
@@ -236,7 +150,7 @@ footer { background: var(--bg2); border-top: 0.5mm solid var(--amber); padding: 
     <li><strong>Умная адаптация</strong> — переписывает и перестраивает источник. Обычно безопаснее для оригинальной публикации, но вы несете ответственность за проверку того, что результат не воспроизводит защищенное выражение.</li>
     <li><strong>Низкая точность</strong> — использует видео только как тематическое зерно и создает в значительной степени оригинальный контент. Рекомендуется для коммерческой публикации, если вы не владеете источником. Чтобы максимизировать защиту авторских прав, добавьте свои собственные редакторские материалы перед публикацией.</li>
   </ul>
-  <div class="alert-warn">⚠ Во многих юрисдикциях чисто сгенерированный ИИ текст имеет ограниченную защиту авторских прав. Ваши редакторские решения, индивидуальные инструкции и правки после генерации создают авторство человека. TubeBook не гарантирует, что конкретный результат может быть зарегистрирован как ваше авторское произведение.</div>
+  <div class="alert-warn">Во многих юрисдикциях чисто сгенерированный ИИ текст имеет ограниченную защиту авторских прав. Ваши редакторские решения, индивидуальные инструкции и правки после генерации создают авторство человека. TubeBook не гарантирует, что конкретный результат может быть зарегистрирован как ваше авторское произведение.</div>
   <h3>Проверка издательских рисков</h3>
   <p>Сервис может отмечать возможные риски интеллектуальной собственности в метаданных вашей книги — например, торговые марки, франшизы, имена физических лиц или заявления о одобрении в названии, подзаголовке или ключевых словах — и может предоставить ссылку на публичный реестр товарных знаков, чтобы вы могли самостоятельно проверить отмеченный термин. Мы не выполняем этот поиск за вас и не делаем заявлений о содержимом реестра. Это <strong>автоматизированный, консультативный инструмент. Он не является юридической консультацией, не является поиском на предмет правовых рисков и не является юридическим заключением</strong>, и из него не возникает отношений адвокат-клиент.</p>
   <p>Проверка намеренно неполная: она проверяет метаданные и заголовки глав, а не всю вашу рукопись, она может пропустить что-то, сторонние данные могут быть неверными или устаревшими, и она не может предсказать решение Amazon или любого другого розничного продавца. <strong>Отсутствие предупреждения не является заключением о том, что ваша книга свободна от прав третьих лиц, и на него нельзя полагаться как на таковое.</strong> Если Сервис сообщает, что ничего не было отмечено, это означает только то, что эта автоматическая проверка ничего не выявила — а не то, что вашу книгу безопасно публиковать.</p>
@@ -284,19 +198,30 @@ footer { background: var(--bg2); border-top: 0.5mm solid var(--amber); padding: 
   <h2 id="s12"><span class="sec-num">12</span>Применимое право</h2>
   <p>Настоящие Условия регулируются законодательством, применимым к организации, управляющей TubeBook, без учета коллизионных норм. Споры будут разрешаться в компетентных судах этой юрисдикции, если местное законодательство о защите прав потребителей не предусматривает иное.</p>
 
-  <h2 id="s13"><span class="sec-num">13</span>Контакты</h2>
+  <h2 id="s13"><span class="sec-num">13</span>Контакт</h2>
   <p>Вопросы об этих Условиях: <a href="mailto:support@tubebook.org">support@tubebook.org</a></p>
 </div>
 
-<footer>
-  <div class="footer-inner">
-    <div class="footer-brand">© <span id="y"></span> TubeBook · <a href="https://tubebook.org">tubebook.org</a></div>
+<!-- site:footer -->
+<footer class="site-foot">
+  <p class="footer-note">TubeBook (tubebook.org) — независимый продукт и <strong>не аффилирован с другими организациями или ИИ-приложениями, работающими под похожим названием</strong>. TubeBook продаётся исключительно через tubebook.org — у нас нет авторизованных реселлеров, пожизненных сделок или безлимитных планов.</p>
+  <div class="footer-in">
+    <div class="footer-brand">© <span class="year">2026</span> TubeBook. Все права защищены.</div>
     <div class="footer-links">
-      <a href="/ru/">Главная</a><a href="/ru/help">Помощь</a><a href="https://tubebook.org/kdp-spine-calculator">Калькулятор KDP</a><a href="/ru/privacy">Конфиденциальность</a><a href="/ru/terms">Условия</a><a href="/ru/contact">Контакты</a>
+      <a href="https://app.tubebook.org/outline">План бесплатно</a>
+      <a href="https://app.tubebook.org/samples">Примеры книг</a>
+      <a href="https://app.tubebook.org/feedback">Отзывы</a>
+      <a href="https://app.tubebook.org/ideas">Идеи для книг</a>
+      <a href="https://app.tubebook.org/convert">Бесплатный конвертер файлов</a>
+      <a href="https://tubebook.org/kdp-spine-calculator">Калькулятор KDP</a>
+      <a href="/ru/help">Справка и руководства</a>
+      <a href="/ru/privacy">Конфиденциальность</a>
+      <a href="/ru/terms">Условия</a>
+      <a href="/ru/contact">Контакт</a>
     </div>
   </div>
 </footer>
-<script>document.getElementById('y').textContent = new Date().getFullYear();</script>
-<script src="/promo-banner.js" defer></script>
+<script src="/promo-banner.js?v=3e5fb409" defer></script>
+<!-- /site:footer -->
 </body>
 </html>

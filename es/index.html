@@ -3,7 +3,6 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<link rel="icon" type="image/png" sizes="32x32" href="/favicon-tubebook_32x32.png" />
 <title>TubeBook — Convierte videos de YouTube y artículos en ebooks publicables</title>
 <meta name="description" content="Empieza con 50 créditos gratis. Convierte vídeos, artículos, documentos o un manuscrito en un ebook completamente escrito e ilustrado — pruébalo gratis con un lead magnet y desbloquea todos los tamaños de libro con cualquier compra." />
 <meta property="og:type" content="website" />
@@ -15,302 +14,191 @@
 <meta property="og:image:height" content="600" />
 <meta name="twitter:card" content="summary_large_image" />
 <meta name="twitter:image" content="https://tubebook.org/banner-tubebook_1200x600.png" />
+<!-- site:head -->
+<meta name="theme-color" content="#ffffff" />
+<script>(function(){var t,d=document.documentElement;try{t=(document.cookie.match(/(?:^|; )tubebook_theme=(light|dark)/)||[])[1]||localStorage.getItem("tubebook-theme")}catch(e){}var k=t?t==="dark":!matchMedia("(prefers-color-scheme: light)").matches;d.classList.toggle("dark",k);document.querySelector('meta[name="theme-color"]').content=k?"#08090d":"#ffffff"})()</script>
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-tubebook_32x32.png" />
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400;1,700&family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;0,900;1,700&family=Outfit:wght@400;500;600;700&display=swap" />
+<link rel="stylesheet" href="/brand.css?v=7cfbea99" />
+<script src="/header.js?v=e7c6e585" defer></script>
+<!-- /site:head -->
 <style>
-*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
-:root {
-  --bg:#08090d;--bg2:#0f1118;--bg3:#14171f;--card:#131620;
-  --border:rgba(255,255,255,0.07);--border2:rgba(255,255,255,0.12);
-  --amber:#ff6b00;--amber2:#ff9542;--amber-dim:rgba(255,107,0,0.12);
-  --red:#ff3b3b;--red-dim:rgba(255,59,59,0.12);
-  --green:#2ecc71;--green-dim:rgba(46,204,113,0.11);
-  --yellow:#f5c842;--yellow-dim:rgba(245,200,66,0.11);
-  --text:#f0eee8;--muted:#7b7d8a;--muted2:#a0a3b1;
-  --radius:14px;--radius-lg:20px;
-}
-html{scroll-behavior:smooth;}
-body{font-family:'Outfit',sans-serif;background:var(--bg);color:var(--text);overflow-x:hidden;line-height:1.6;}
-nav{position:fixed;top:0;inset-inline-start:0;inset-inline-end:0;z-index:100;display:flex;align-items:center;justify-content:space-between;padding:1.1rem 4rem;background:rgba(8,9,13,0.80);backdrop-filter:blur(18px);border-bottom:1px solid var(--border);}
-.nav-logo{display:flex;align-items:center;gap:10px;font-size:1.35rem;font-weight:700;color:var(--text);text-decoration:none;}
-.logo-icon{width:34px;height:34px;border-radius:9px;background:linear-gradient(135deg,var(--red) 0%,#b72a2a 100%);display:flex;align-items:center;justify-content:center;font-size:14px;font-weight:700;color:#fff;flex-shrink:0;}
-.logo-text span{color:var(--amber);}
-.nav-links{display:flex;align-items:center;gap:2rem;}
-.nav-links a{color:var(--muted2);font-size:0.9rem;text-decoration:none;font-weight:400;transition:color 0.2s;}
-.nav-links a:hover{color:var(--text);}
-.nav-cta{background:var(--amber);color:#1a1200;font-size:0.875rem;font-weight:600;padding:0.55rem 1.35rem;border-radius:8px;text-decoration:none;transition:background 0.2s,transform 0.15s;}
-.nav-cta:hover{background:var(--amber2);transform:translateY(-1px);}
+section { max-width: 1152px; margin: 0 auto; padding: 0 1.5rem 5rem; }
+section h2 { font-size: clamp(1.75rem, 3.4vw, 2.1rem); font-weight: 700; max-width: 46rem; }
+section h3 { font-size: 1.16rem; font-weight: 700; }
+.lead { margin-top: 0.9rem; max-width: 46rem; font-size: 1.1rem; color: var(--muted2); }
+.fine { margin-top: 1.4rem; font-size: 0.95rem; color: var(--muted); }
 
 /* HERO */
-.hero{min-height:100vh;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:7.5rem 1.5rem 5rem;position:relative;overflow:hidden;}
-.hero-orb-1{position:absolute;top:-180px;left:50%;transform:translateX(-50%);width:700px;height:700px;border-radius:50%;background:radial-gradient(circle,rgba(255,107,0,0.08) 0%,transparent 70%);pointer-events:none;}
-.hero-orb-2{position:absolute;bottom:-120px;inset-inline-end:-160px;width:500px;height:500px;border-radius:50%;background:radial-gradient(circle,rgba(255,59,59,0.07) 0%,transparent 70%);pointer-events:none;}
-.hero-badge{display:inline-flex;align-items:center;gap:8px;background:var(--amber-dim);border:1px solid rgba(255,107,0,0.25);color:var(--amber2);font-size:0.8rem;font-weight:500;padding:0.4rem 1rem;border-radius:100px;margin-bottom:1.6rem;animation:fadeDown 0.6s ease both;}
-.hero-badge svg{width:14px;height:14px;fill:var(--amber2);}
-h1{font-family:'Playfair Display',serif;font-size:clamp(2.1rem,4.6vw,3.9rem);font-weight:900;line-height:1.12;letter-spacing:-0.02em;color:var(--text);max-width:980px;animation:fadeUp 0.7s 0.1s ease both;}
-h1 em{font-style:italic;color:var(--amber);display:block;}
-.hero-sub{max-width:700px;margin:1.4rem auto 0;font-size:1.1rem;color:var(--muted2);line-height:1.7;animation:fadeUp 0.7s 0.2s ease both;}
-.hero-sub strong{color:var(--text);}
-.hero-actions{display:flex;align-items:center;gap:1rem;margin-top:2.8rem;flex-wrap:wrap;justify-content:center;animation:fadeUp 0.7s 0.3s ease both;}
-.btn-primary{background:var(--amber);color:#1a1200;font-size:1rem;font-weight:700;padding:0.85rem 2.2rem;border-radius:10px;text-decoration:none;display:flex;align-items:center;gap:8px;transition:background 0.2s,transform 0.15s,box-shadow 0.2s;box-shadow:0 4px 24px rgba(255,107,0,0.25);}
-.btn-primary:hover{background:var(--amber2);transform:translateY(-2px);box-shadow:0 8px 36px rgba(255,107,0,0.35);}
-.btn-secondary{background:transparent;color:var(--muted2);font-size:1rem;font-weight:500;padding:0.85rem 1.8rem;border-radius:10px;text-decoration:none;border:1px solid var(--border2);transition:border-color 0.2s,color 0.2s;}
-.btn-secondary:hover{border-color:var(--amber);color:var(--amber);}
-.hero-try{width:100%;max-width:640px;margin:1.9rem auto 0;animation:fadeUp 0.7s 0.3s ease both;}
-.hero-try label{display:block;font-size:0.95rem;font-weight:600;color:var(--text);margin-bottom:0.7rem;}
-.hero-try-row{display:flex;gap:0.6rem;}
-.hero-try input{flex:1;min-width:0;height:54px;padding:0 1.1rem;border-radius:10px;border:1px solid var(--border2);background:var(--card);color:var(--text);font:inherit;font-size:1rem;}
-.hero-try input::placeholder{color:var(--muted);}
-.hero-try input:focus-visible{outline:2px solid var(--amber);outline-offset:1px;border-color:var(--amber);}
-.hero-try button{height:54px;border:0;cursor:pointer;font-family:inherit;white-space:nowrap;justify-content:center;padding:0 1.6rem;}
-.hero-try p{margin-top:0.8rem;font-size:0.9rem;color:var(--muted2);}
-.hero-try+.hero-actions{margin-top:1.8rem;}
-@media(max-width:600px){.hero-try-row{flex-direction:column;}.hero-try input{flex:none;}.hero-try button{white-space:normal;}}
-.hero-note{margin-top:1.2rem;font-size:0.82rem;color:var(--muted);animation:fadeUp 0.7s 0.4s ease both;}
+.hero { max-width: 900px; padding: 4rem 1.5rem 4rem; text-align: center; }
+.hero h1 { font-size: clamp(2.3rem, 6.4vw, 3.75rem); }
+.hero-new { font-weight: 500; margin-bottom: 1.3rem; }
+.hero-sub { max-width: 42rem; margin: 1.25rem auto 0; font-size: 1.12rem; color: var(--muted2); }
+.hero-try { display: flex; gap: 0.75rem; max-width: 42rem; margin: 2rem auto 0; }
+.hero-try input { flex: 1; min-width: 0; height: 54px; padding: 0 1rem; border: var(--bw) solid var(--border2); border-radius: 12px; background: var(--field); color: var(--text); font: inherit; font-size: 1rem; }
+.hero-try input::placeholder { color: var(--muted); opacity: 1; }
+.hero-try .btn-primary { min-height: 54px; }
+.hero-free { margin-top: 0.8rem; color: var(--muted2); }
+.hero-actions { display: flex; flex-wrap: wrap; justify-content: center; gap: 0.75rem; margin-top: 1.5rem; }
 
-/* DEMO CARD */
-.demo-wrap{margin-top:4.5rem;width:100%;max-width:700px;animation:fadeUp 0.8s 0.5s ease both;}
-.demo-card{background:var(--card);border:1px solid var(--border2);border-radius:var(--radius-lg);padding:1.6rem 1.8rem;position:relative;overflow:hidden;}
-.demo-card::before{content:'';position:absolute;top:0;inset-inline-start:0;inset-inline-end:0;height:1px;background:linear-gradient(90deg,transparent,var(--amber),transparent);}
-.demo-row{display:flex;align-items:center;gap:10px;margin-bottom:1.2rem;}
-.demo-yt{background:var(--red-dim);border:1px solid rgba(255,59,59,0.2);border-radius:8px;padding:0.55rem 0.9rem;font-size:0.8rem;color:#ff7b7b;font-weight:500;display:flex;align-items:center;gap:7px;flex:1;overflow:hidden;white-space:nowrap;text-overflow:ellipsis;}
-.demo-arrow{color:var(--amber);font-size:1.1rem;font-weight:700;flex-shrink:0;animation:pulse 1.5s infinite;}
-.demo-book-tag{background:var(--amber-dim);border:1px solid rgba(255,107,0,0.25);border-radius:8px;padding:0.55rem 0.9rem;font-size:0.8rem;color:var(--amber2);font-weight:500;display:flex;align-items:center;gap:6px;flex-shrink:0;}
-.demo-controls{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-bottom:1rem;}
-.demo-control-chip{background:var(--bg3);border:1px solid var(--border);border-radius:8px;padding:0.55rem 0.85rem;font-size:0.72rem;}
-.chip-label{color:var(--muted);margin-bottom:2px;}
-.chip-value{color:var(--text);font-weight:600;display:flex;align-items:center;gap:6px;}
-.chip-dot{width:7px;height:7px;border-radius:50%;flex-shrink:0;}
-.chip-dot.green{background:var(--green);}
-.chip-dot.yellow{background:var(--yellow);}
-.chip-dot.red{background:var(--red);}
-.demo-steps{display:grid;grid-template-columns:repeat(6,1fr);gap:6px;}
-.demo-step{background:var(--bg3);border:1px solid var(--border);border-radius:8px;padding:0.6rem 0.4rem;text-align:center;font-size:0.66rem;color:var(--muted);line-height:1.3;}
-.demo-step.active{border-color:rgba(255,107,0,0.35);color:var(--amber2);background:var(--amber-dim);}
-.demo-step .step-icon{font-size:0.95rem;margin-bottom:3px;display:block;}
-
-/* LOGOS */
-.logos-section{padding:2.8rem 4rem;border-top:1px solid var(--border);border-bottom:1px solid var(--border);text-align:center;}
-.logos-label{font-size:0.78rem;color:var(--muted);letter-spacing:0.1em;text-transform:uppercase;margin-bottom:1.6rem;}
-.logos-row{display:flex;align-items:center;justify-content:center;gap:3rem;flex-wrap:wrap;}
-.logo-badge{font-size:0.88rem;color:var(--muted);font-weight:500;display:flex;align-items:center;gap:7px;opacity:0.55;filter:grayscale(1);transition:opacity 0.2s,filter 0.2s;}
-.logo-badge:hover{opacity:1;filter:none;}
-.logo-badge .dot{width:6px;height:6px;border-radius:50%;background:var(--amber);opacity:0.5;}
-
-/* SECTIONS */
-section{padding:6rem 4rem;}
-.section-label{display:inline-block;font-size:0.75rem;font-weight:600;color:var(--amber);letter-spacing:0.12em;text-transform:uppercase;margin-bottom:1rem;}
-.section-title{font-family:'Playfair Display',serif;font-size:clamp(2rem,4vw,3rem);font-weight:700;line-height:1.2;letter-spacing:-0.02em;margin-bottom:1rem;}
-.section-sub{font-size:1.05rem;color:var(--muted2);max-width:520px;line-height:1.7;}
+/* SAMPLE BOOKS */
+.samples { display: grid; grid-template-columns: 1fr 1.3fr; align-items: center; gap: 2.5rem; padding: 2.5rem; }
+.samples .btn-primary { margin-top: 1.5rem; }
+.covers { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.25rem; }
+.covers a { color: var(--text); text-decoration: none; }
+.covers img { display: block; width: 100%; height: auto; border-radius: 8px; box-shadow: 0 10px 24px -8px rgba(0, 0, 0, 0.45); transition: transform 0.2s; }
+.covers a:hover img { transform: translateY(-4px); }
+.covers strong { display: block; margin-top: 0.9rem; font-size: 0.95rem; line-height: 1.35; }
+.covers small { display: block; margin-top: 0.3rem; font-size: 0.86rem; line-height: 1.45; color: var(--muted2); }
 
 /* HOW IT WORKS */
-.hiw{background:var(--bg2);}
-.hiw-inner{max-width:1100px;margin:0 auto;}
-.hiw-header{margin-bottom:3.5rem;}
-.steps-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1.5px;background:var(--border);border-radius:var(--radius-lg);overflow:hidden;}
-.step-card.step-wide{grid-column:span 2;}
-.step-card{background:var(--card);padding:2rem 1.4rem;position:relative;transition:background 0.3s;}
-.step-card:hover{background:#181b28;}
-.step-num{font-family:'Playfair Display',serif;font-size:2.4rem;font-weight:900;color:rgba(255,107,0,0.14);line-height:1;margin-bottom:1rem;}
-.step-icon-wrap{width:40px;height:40px;border-radius:10px;background:var(--amber-dim);border:1px solid rgba(255,107,0,0.2);display:flex;align-items:center;justify-content:center;margin-bottom:1rem;}
-.step-icon-wrap svg{width:20px;height:20px;stroke:var(--amber2);fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;}
-.step-icon-wrap.red-tint{background:var(--red-dim);border-color:rgba(255,59,59,0.2);}
-.step-icon-wrap.red-tint svg{stroke:#ff7b7b;}
-.step-card h3{font-size:0.92rem;font-weight:600;margin-bottom:0.4rem;}
-.step-card p{font-size:0.82rem;color:var(--muted2);line-height:1.6;}
-.step-badge{display:inline-block;font-size:0.62rem;font-weight:600;padding:0.18rem 0.55rem;border-radius:100px;margin-top:0.6rem;letter-spacing:0.04em;background:var(--amber-dim);color:var(--amber2);border:1px solid rgba(255,107,0,0.25);}
+.steps { list-style: none; display: grid; grid-template-columns: 1fr 1fr; gap: 3rem 2.5rem; margin-top: 2rem; }
+.steps li { display: grid; grid-template-rows: auto auto 1fr auto; border-top: 2px solid var(--amber); padding-top: 0.9rem; }
+.step-num { font-family: 'Playfair Display', serif; font-size: 1.5rem; font-weight: 700; color: var(--amber); }
+.steps p { margin-top: 0.3rem; color: var(--muted2); }
+.steps img { display: block; width: 100%; height: auto; margin-top: 1.1rem; border-radius: var(--radius); }
 
 /* FIDELITY */
-.fidelity-inner{max-width:1100px;margin:0 auto;}
-.fidelity-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.5px;background:var(--border);border-radius:var(--radius-lg);overflow:hidden;margin-top:3.5rem;}
-.fidelity-card{background:var(--card);padding:2.2rem 2rem;position:relative;overflow:hidden;transition:background 0.3s;}
-.fidelity-card:hover{background:#181b28;}
-.legal-badge{display:inline-flex;align-items:center;gap:7px;font-size:0.72rem;font-weight:700;padding:0.28rem 0.8rem;border-radius:100px;margin-bottom:1.4rem;letter-spacing:0.05em;text-transform:uppercase;}
-.legal-badge.red{background:rgba(255,59,59,0.13);color:#ff7b7b;border:1px solid rgba(255,59,59,0.25);}
-.legal-badge.yellow{background:rgba(245,200,66,0.12);color:var(--yellow);border:1px solid rgba(245,200,66,0.25);}
-.legal-badge.green{background:var(--green-dim);color:var(--green);border:1px solid rgba(46,204,113,0.25);}
-.legal-dot{width:8px;height:8px;border-radius:50%;flex-shrink:0;}
-.legal-dot.red{background:var(--red);}
-.legal-dot.yellow{background:var(--yellow);}
-.legal-dot.green{background:var(--green);}
-.fidelity-card h3{font-family:'Playfair Display',serif;font-size:1.2rem;font-weight:700;margin-bottom:0.5rem;}
-.fidelity-tagline{font-size:0.78rem;font-weight:600;color:var(--muted);text-transform:uppercase;letter-spacing:0.08em;margin-bottom:1rem;}
-.fidelity-card p{font-size:0.88rem;color:var(--muted2);line-height:1.7;margin-bottom:1rem;}
-.fidelity-uses{display:flex;flex-direction:column;gap:0.45rem;margin-top:1.2rem;}
-.fidelity-use{font-size:0.8rem;color:var(--muted2);display:flex;align-items:center;gap:8px;}
-.fidelity-use::before{content:'→';color:var(--amber);font-size:0.8rem;flex-shrink:0;}
-.fidelity-card.highlight-green{background:linear-gradient(160deg,#0d1a12 0%,var(--card) 100%);}
-.fidelity-card.highlight-green::before{content:'';position:absolute;top:0;inset-inline-start:0;inset-inline-end:0;height:2px;background:linear-gradient(90deg,transparent,var(--green),transparent);}
-.ownership-note{background:rgba(255,59,59,0.07);border:1px solid rgba(255,59,59,0.18);border-radius:10px;padding:0.7rem 1rem;margin-top:1.2rem;font-size:0.76rem;color:#ff9a9a;line-height:1.5;display:flex;gap:8px;align-items:flex-start;}
-.kdp-tip{background:var(--green-dim);border:1px solid rgba(46,204,113,0.2);border-radius:10px;padding:0.7rem 1rem;margin-top:1.2rem;font-size:0.76rem;color:#7be8a8;line-height:1.5;display:flex;gap:8px;align-items:flex-start;}
+.fidelity-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.25rem; margin-top: 2rem; }
+.fidelity-card { display: flex; flex-direction: column; align-items: flex-start; background: var(--card); border: var(--bw) solid var(--border); border-radius: var(--radius-lg); box-shadow: var(--shadow); padding: 1.75rem; }
+.legal-badge { display: inline-flex; align-items: center; gap: 7px; font-size: 0.85rem; font-weight: 600; padding: 0.2rem 0.75rem; border-radius: 100px; margin-bottom: 1.1rem; }
+.legal-badge.red { background: var(--red-dim); color: var(--red); }
+.legal-badge.yellow { background: var(--yellow-dim); color: var(--yellow); }
+.legal-badge.green { background: var(--green-dim); color: var(--green); }
+.legal-dot { width: 8px; height: 8px; border-radius: 50%; background: currentColor; }
+.fidelity-tagline { font-weight: 600; color: var(--amber); }
+.fidelity-tagline span { font-weight: 400; color: var(--muted); }
+.fidelity-card h3 { margin: 0.2rem 0 0.6rem; font-size: 1.25rem; }
+.fidelity-card p { color: var(--muted2); }
+.fidelity-uses { display: grid; gap: 0.45rem; margin: 1.1rem 0; }
+.fidelity-use { display: flex; gap: 0.6rem; }
+.ownership-note, .kdp-tip { margin-top: auto; border-radius: 12px; padding: 0.8rem 1rem; font-size: 0.92rem; line-height: 1.55; }
+.ownership-note { background: var(--red-dim); }
+.kdp-tip { background: var(--green-dim); }
 
-/* ANALYSIS */
-.analysis-section{background:var(--bg3);border-top:1px solid var(--border);border-bottom:1px solid var(--border);}
-.analysis-inner{max-width:1100px;margin:0 auto;}
-.analysis-layout{display:grid;grid-template-columns:1fr 1.2fr;gap:5rem;align-items:center;}
-.analysis-card{background:var(--card);border:1px solid var(--border2);border-radius:var(--radius-lg);padding:2rem;position:relative;overflow:hidden;}
-.analysis-card::before{content:'';position:absolute;top:0;inset-inline-start:0;inset-inline-end:0;height:1px;background:linear-gradient(90deg,transparent,var(--amber),transparent);}
-.analysis-title{font-size:0.7rem;color:var(--muted);text-transform:uppercase;letter-spacing:0.1em;margin-bottom:1.4rem;}
-.density-row{display:flex;align-items:center;justify-content:space-between;margin-bottom:0.6rem;}
-.density-label{font-size:0.82rem;color:var(--muted2);}
-.density-score{font-size:0.82rem;font-weight:700;color:var(--amber2);}
-.density-bar-wrap{background:var(--bg3);border-radius:100px;height:5px;margin-bottom:1.4rem;overflow:hidden;}
-.density-bar{height:100%;border-radius:100px;background:linear-gradient(90deg,var(--amber),var(--amber2));transition:width 1s ease;}
-.toc-preview{margin-top:1.4rem;border-top:1px solid var(--border);padding-top:1.2rem;}
-.toc-preview-label{font-size:0.7rem;color:var(--muted);text-transform:uppercase;letter-spacing:0.1em;margin-bottom:0.8rem;}
-.toc-items{display:flex;flex-direction:column;gap:0.5rem;}
-.toc-item{display:flex;align-items:center;gap:10px;font-size:0.82rem;color:var(--muted2);}
-.toc-num{width:20px;height:20px;border-radius:5px;background:var(--amber-dim);border:1px solid rgba(255,107,0,0.2);color:var(--amber2);font-size:0.65rem;font-weight:700;display:flex;align-items:center;justify-content:center;flex-shrink:0;}
-.toc-item span{color:var(--text);font-size:0.82rem;}
-.wc-selector{margin-top:1.4rem;border-top:1px solid var(--border);padding-top:1.2rem;}
-.wc-label{font-size:0.7rem;color:var(--muted);text-transform:uppercase;letter-spacing:0.1em;margin-bottom:0.8rem;}
-.wc-options{display:grid;grid-template-columns:1fr 1fr;gap:8px;}
-.wc-option{background:var(--bg3);border:1px solid var(--border);border-radius:10px;padding:0.7rem 0.9rem;cursor:pointer;transition:all 0.2s;}
-.wc-option.selected{border-color:rgba(255,107,0,0.4);background:var(--amber-dim);}
-.wc-name{font-size:0.8rem;font-weight:600;color:var(--text);}
-.wc-words{font-size:0.72rem;color:var(--muted);}
-.warn-banner{margin-top:0.8rem;background:rgba(245,200,66,0.08);border:1px solid rgba(245,200,66,0.2);border-radius:8px;padding:0.65rem 0.9rem;font-size:0.76rem;color:var(--yellow);line-height:1.5;display:none;gap:8px;align-items:flex-start;}
-.warn-banner.visible{display:flex;}
+/* The tick of the app, in front of each thing in a list. */
+.chk, .fidelity-use::before { content: ''; flex-shrink: 0; width: 1.05rem; height: 1.05rem; margin-top: 0.28rem; background: var(--green); -webkit-mask: var(--tick) center / contain no-repeat; mask: var(--tick) center / contain no-repeat; --tick: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M20 6 9 17l-5-5'/%3E%3C/svg%3E"); }
+
+/* Text beside a box */
+.two { display: grid; grid-template-columns: 1fr 1fr; align-items: center; gap: 3.5rem; }
 
 /* WRITING STYLES */
-.styles-section{background:var(--bg2);}
-.styles-inner{max-width:1100px;margin:0 auto;}
-.styles-layout{display:grid;grid-template-columns:1fr 1fr;gap:4rem;align-items:center;margin-top:3.5rem;}
-.style-tags{display:flex;flex-wrap:wrap;gap:10px;margin-top:2rem;}
-.style-tag{background:var(--card);border:1px solid var(--border2);border-radius:100px;padding:0.5rem 1.1rem;font-size:0.85rem;font-weight:500;color:var(--muted2);cursor:pointer;transition:all 0.2s;user-select:none;}
-.style-tag:hover,.style-tag.active{background:var(--amber-dim);border-color:rgba(255,107,0,0.4);color:var(--amber2);}
-.styles-preview{background:var(--card);border:1px solid var(--border);border-radius:var(--radius-lg);padding:1.8rem;position:relative;overflow:hidden;min-height:240px;}
-.styles-preview::before{content:'';position:absolute;top:0;inset-inline-start:0;inset-inline-end:0;height:1px;background:linear-gradient(90deg,transparent,var(--amber),transparent);}
-.preview-label{font-size:0.7rem;color:var(--muted);letter-spacing:0.1em;text-transform:uppercase;margin-bottom:1rem;}
-.preview-title{font-family:'Playfair Display',serif;font-size:1rem;font-weight:700;color:var(--text);margin-bottom:0.8rem;}
-.preview-text{font-size:0.88rem;color:var(--muted2);line-height:1.75;}
-.preview-text em{color:var(--amber2);font-style:normal;font-weight:600;}
-.preview-style-chip{display:inline-flex;align-items:center;gap:6px;background:var(--amber-dim);border:1px solid rgba(255,107,0,0.2);color:var(--amber2);font-size:0.7rem;font-weight:600;padding:0.2rem 0.65rem;border-radius:100px;margin-bottom:1.2rem;}
+.style-tags { display: flex; flex-wrap: wrap; gap: 0.6rem; margin-top: 1.5rem; }
+.style-tag { min-height: 42px; padding: 0 1.1rem; border: var(--bw) solid var(--border2); border-radius: 100px; background: var(--card); color: var(--text); font: inherit; font-weight: 500; cursor: pointer; }
+.style-tag:hover { background: var(--hover); }
+.style-tag[aria-pressed="true"] { background: var(--amber); border-color: var(--amber); color: var(--on-amber); }
+.styles-preview { min-height: 260px; padding: 2rem; }
+.styles-preview small { font-size: 0.92rem; color: var(--muted); }
+.styles-preview h3 { margin: 0.3rem 0 0.8rem; font-size: 1.3rem; }
+.styles-preview p { font-size: 1.05rem; line-height: 1.75; color: var(--muted2); }
+.styles-preview em { font-style: normal; font-weight: 600; color: var(--amber); }
 
-/* FEATURES */
-.features-inner{max-width:1100px;margin:0 auto;}
-.features-grid{margin-top:3.5rem;display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--border);border-radius:var(--radius-lg);overflow:hidden;}
-.feat-card{background:var(--bg);padding:2rem 1.8rem;transition:background 0.3s;}
-.feat-card:hover{background:var(--card);}
-.feat-icon{width:40px;height:40px;border-radius:10px;display:flex;align-items:center;justify-content:center;margin-bottom:1.2rem;}
-.feat-icon.amber{background:var(--amber-dim);}
-.feat-icon.red{background:var(--red-dim);}
-.feat-icon.blue{background:rgba(80,130,255,0.12);}
-.feat-icon.green{background:var(--green-dim);}
-.feat-icon svg{width:20px;height:20px;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;fill:none;}
-.feat-icon.amber svg{stroke:var(--amber2);}
-.feat-icon.red svg{stroke:#ff6b6b;}
-.feat-icon.blue svg{stroke:#7ab0ff;}
-.feat-icon.green svg{stroke:var(--green);}
-.feat-card h3{font-size:0.98rem;font-weight:600;margin-bottom:0.5rem;}
-.feat-card p{font-size:0.86rem;color:var(--muted2);line-height:1.65;}
-.feat-card a{color:var(--amber2);}
-.feat-new{display:inline-block;font-size:0.62rem;font-weight:700;background:var(--amber-dim);color:var(--amber2);border:1px solid rgba(255,107,0,0.25);padding:0.15rem 0.5rem;border-radius:100px;margin-inline-start:6px;vertical-align:middle;letter-spacing:0.04em;}
+/* FEATURES: columns, so that a short text leaves no hole beside a long one */
+.feats { columns: 3 17rem; column-gap: 2.5rem; margin-top: 2rem; }
+.feat { break-inside: avoid; margin-bottom: 2.2rem; border-top: 2px solid var(--amber); padding-top: 1rem; }
+.feat svg { display: block; width: 24px; height: 24px; margin-bottom: 0.6rem; fill: none; stroke: var(--amber); stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+.feat p { margin-top: 0.4rem; color: var(--muted2); }
+.feat h3 .pill { margin-inline: 4px 0; }
+
+/* READY FOR THE SHOPS */
+.points { list-style: none; display: grid; gap: 1.2rem; margin-top: 1.6rem; }
+.points li { border-inline-start: 3px solid var(--brand); padding-inline-start: 1.1rem; }
+.points p { margin-top: 0.2rem; color: var(--muted2); }
+.kdp { padding: 2rem; }
+.analysis-title { font-family: 'Playfair Display', serif; font-size: 1.16rem; font-weight: 700; margin-bottom: 1rem; }
+.density-row { display: flex; justify-content: space-between; gap: 1rem; padding: 0.45rem 0; border-top: 1px solid var(--line); }
+.density-label { color: var(--muted2); }
+.density-score { font-weight: 600; text-align: end; }
+.toc-preview { margin-top: 1.3rem; }
+.toc-preview-label { font-weight: 600; margin-bottom: 0.5rem; }
+.toc-items { display: grid; gap: 0.5rem; }
+.toc-item { display: flex; align-items: center; gap: 0.7rem; color: var(--muted2); }
+.toc-num { display: inline-flex; align-items: center; justify-content: center; width: 24px; height: 24px; flex-shrink: 0; border-radius: 7px; background: var(--amber-dim); color: var(--amber2); font-size: 0.82rem; font-weight: 700; }
 
 /* PRICING */
-.pricing{background:var(--bg2);}
-.pricing-inner{max-width:1000px;margin:0 auto;text-align:center;}
-.pricing-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1.25rem;margin-top:3.5rem;text-align:start;}
-.plan-card{background:var(--card);border:1px solid var(--border);border-radius:var(--radius-lg);padding:2rem 1.8rem;position:relative;transition:border-color 0.3s,transform 0.3s;}
-.plan-card:hover{transform:translateY(-4px);}
-.plan-card.popular{border-color:rgba(255,107,0,0.4);background:linear-gradient(160deg,#1a1c28 0%,#141620 100%);}
-.popular-badge{position:absolute;top:-13px;left:50%;transform:translateX(-50%);background:var(--amber);color:#1a1200;font-size:0.72rem;font-weight:700;padding:0.28rem 1rem;border-radius:100px;letter-spacing:0.05em;text-transform:uppercase;white-space:nowrap;}
-.plan-name{font-size:0.8rem;font-weight:600;color:var(--muted2);letter-spacing:0.08em;text-transform:uppercase;margin-bottom:0.8rem;}
-.plan-price{font-family:'Playfair Display',serif;font-size:2.6rem;font-weight:900;line-height:1;margin-bottom:0.3rem;}
-.plan-price sup{font-size:1.2rem;vertical-align:super;font-family:'Outfit',sans-serif;font-weight:600;}
-.plan-price .per{font-family:'Outfit',sans-serif;font-size:0.9rem;font-weight:400;color:var(--muted);}
-.billing-switch{display:inline-flex;gap:0.25rem;padding:0.3rem;margin-top:1.6rem;border:1px solid var(--border2);border-radius:999px;background:rgba(255,255,255,0.04);}
-.billing-switch button{font:inherit;font-size:0.9rem;font-weight:600;padding:0.5rem 1.15rem;border:0;border-radius:999px;background:transparent;color:var(--muted2, #aaa);cursor:pointer;display:inline-flex;align-items:center;gap:0.45rem;}
-.billing-switch button[aria-pressed="true"]{background:var(--amber);color:#fff;}
-.billing-switch .bs-save{font-size:0.72rem;font-weight:700;padding:0.12rem 0.5rem;border-radius:999px;background:rgba(46,204,113,0.16);color:var(--green);}
-.billing-switch button[aria-pressed="true"] .bs-save{background:rgba(255,255,255,0.22);color:#fff;}
-.plan-yearly-note{font-size:0.8rem;color:var(--muted2, #aaa);margin:-0.1rem 0 0.4rem;}
-#pricing[data-billing="monthly"] [data-period="yearly"],#pricing[data-billing="yearly"] [data-period="monthly"]{display:none;}
-.plan-target{font-size:0.78rem;font-weight:600;color:var(--amber);margin:0.5rem 0;}
-.plan-desc{font-size:0.84rem;color:var(--muted2);margin:0.6rem 0 1.2rem;line-height:1.5;}
-.plan-divider{height:1px;background:var(--border);margin:1.2rem 0;}
-.plan-wide{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.6fr);gap:1.5rem 3rem;align-items:center;margin-top:1.25rem;text-align:start;}
-.plan-wide[hidden]{display:none;}
-.plan-wide .plan-btn{margin-top:1.2rem;}
-@media(max-width:760px){.plan-wide{grid-template-columns:minmax(0,1fr);}}
-.reviews{background:var(--bg);}
-.reviews[hidden]{display:none;}
-.reviews-inner{max-width:1000px;margin:0 auto;}
-.reviews-grid{list-style:none;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,290px),1fr));gap:1.25rem;margin-top:3rem;}
-.review{display:flex;flex-direction:column;background:var(--card);border:1px solid var(--border);border-radius:var(--radius-lg);padding:1.8rem;}
-.review-stars{color:var(--amber);letter-spacing:0.12em;font-size:1rem;}
-.review blockquote{flex:1;margin:0.9rem 0 1.2rem;font-size:0.95rem;line-height:1.65;white-space:pre-line;overflow-wrap:anywhere;}
-.review strong{display:block;font-size:0.92rem;overflow-wrap:anywhere;}
-.review small{display:block;color:var(--muted2);font-size:0.84rem;overflow-wrap:anywhere;}
-.reviews-more{text-align:center;margin-top:2.5rem;}
-.reviews-more a{color:var(--amber);font-weight:600;}
-a[href$="#byok"]{color:var(--amber);}
-.plan-features{list-style:none;display:flex;flex-direction:column;gap:0.65rem;}
-.plan-features li{font-size:0.85rem;color:var(--muted2);display:flex;align-items:flex-start;gap:8px;}
-.chk{width:16px;height:16px;flex-shrink:0;border-radius:50%;background:var(--amber-dim);border:1px solid rgba(255,107,0,0.3);display:flex;align-items:center;justify-content:center;font-size:0.6rem;color:var(--amber);margin-top:2px;}
-.plan-features li.dimmed{color:var(--muted);}
-.plan-features li.dimmed .chk{background:rgba(255,255,255,0.04);border-color:var(--border);color:transparent;}
-.plan-btn{display:block;text-align:center;margin-top:1.8rem;padding:0.75rem;border-radius:9px;font-size:0.9rem;font-weight:600;text-decoration:none;transition:all 0.2s;}
-.plan-btn.outline{border:1px solid var(--border2);color:var(--muted2);}
-.plan-btn.outline:hover{border-color:var(--amber);color:var(--amber);}
-.plan-btn.filled{background:var(--amber);color:#1a1200;}
-.plan-btn.filled:hover{background:var(--amber2);transform:translateY(-1px);}
+.billing-switch { display: inline-flex; gap: 0.25rem; padding: 0.3rem; margin-top: 1.6rem; border: var(--bw) solid var(--border2); border-radius: 999px; background: var(--card); }
+.billing-switch button { display: inline-flex; align-items: center; gap: 0.5rem; min-height: 40px; padding: 0 1.15rem; border: 0; border-radius: 999px; background: transparent; color: var(--text); font: inherit; font-weight: 600; cursor: pointer; }
+.billing-switch button[aria-pressed="true"] { background: var(--amber); color: var(--on-amber); }
+.bs-save { padding: 0.1rem 0.55rem; border-radius: 999px; background: var(--green-dim); color: var(--green); font-size: 0.82rem; }
+#pricing[data-billing="monthly"] [data-period="yearly"], #pricing[data-billing="yearly"] [data-period="monthly"] { display: none; }
+.pricing-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1.25rem; margin-top: 2.2rem; }
+.plan-card { position: relative; display: flex; flex-direction: column; padding: 1.6rem 1.5rem; }
+.plan-card.popular { border: 2px solid var(--brand); }
+.popular-badge { position: absolute; top: -0.95rem; inset-inline-start: 1.4rem; padding: 0.2rem 0.85rem; border-radius: 100px; background: var(--amber); color: var(--on-amber); font-size: 0.82rem; font-weight: 600; }
+.plan-price { margin-top: 0.7rem; font-family: 'Playfair Display', serif; font-size: 2.35rem; font-weight: 900; line-height: 1.1; }
+.plan-price sup { font-size: 1em; vertical-align: baseline; }
+.plan-price .per { font-family: 'Outfit', sans-serif; font-size: 1rem; font-weight: 400; color: var(--muted); margin-inline-start: 0.25rem; }
+.plan-yearly-note { margin-top: 0.35rem; font-size: 0.92rem; color: var(--muted); }
+.plan-target { margin-top: 0.6rem; font-weight: 600; color: var(--amber); }
+.plan-desc { margin-top: 0.4rem; color: var(--muted2); }
+.plan-features { list-style: none; flex: 1; display: flex; flex-direction: column; gap: 0.6rem; margin-top: 1.2rem; }
+.plan-features li { display: flex; align-items: flex-start; gap: 0.55rem; font-size: 0.95rem; line-height: 1.5; }
+.plan-features .chk { margin-top: 0.18rem; }
+.plan-btn { margin-top: 1.5rem; }
+.plan-wide { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.6fr); align-items: center; gap: 1.5rem 3rem; margin-top: 1.25rem; padding: 1.8rem; }
+.plan-wide .plan-features { margin-top: 0; }
+.packs { display: grid; grid-template-columns: 1fr 1fr; gap: 2.5rem; margin-top: 3.5rem; }
+.packs > div { display: flex; flex-direction: column; align-items: flex-start; }
+.packs h3, #byok > h3 { font-size: 1.35rem; }
+.packs p, #byok > p:not(.fine) { margin-top: 0.4rem; color: var(--muted2); }
+.pack-list { list-style: none; width: 100%; margin: auto 0 1rem; }
+.packs p + .pack-list { margin-top: 1.2rem; }
+.pack-list li { display: flex; align-items: center; gap: 1rem; padding: 0.95rem 1.3rem; }
+.pack-list li + li { border-top: 1px solid var(--line); }
+.pack-price { width: 3.6rem; flex-shrink: 0; font-family: 'Playfair Display', serif; font-size: 1.5rem; font-weight: 700; }
+.pack-list strong { display: block; }
+.pack-list small { font-size: 0.92rem; color: var(--muted2); }
+#byok { margin-top: 3.5rem; }
+#byok > p { max-width: 46rem; }
+#byok > .fine { margin-top: 1.4rem; }
+.byok-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 1.25rem; margin-top: 1.5rem; }
+
+/* REVIEWS */
+.reviews-grid { list-style: none; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 290px), 1fr)); gap: 1.25rem; margin: 2rem 0 1.5rem; }
+.review { display: flex; flex-direction: column; padding: 1.6rem; }
+.review-stars { color: var(--amber); letter-spacing: 0.12em; }
+.review blockquote { flex: 1; margin: 0.7rem 0 1rem; white-space: pre-line; overflow-wrap: anywhere; }
+.review strong { display: block; overflow-wrap: anywhere; }
+.review small { color: var(--muted2); font-size: 0.92rem; overflow-wrap: anywhere; }
+
+/* FAQ */
+.faq-list { margin-top: 2rem; overflow: hidden; }
+.faq-item + .faq-item { border-top: 1px solid var(--line); }
+.faq-item summary { display: flex; justify-content: space-between; align-items: center; gap: 1rem; padding: 1.05rem 1.5rem; font-size: 1.04rem; font-weight: 600; list-style: none; cursor: pointer; transition: color 0.15s; }
+.faq-item summary::-webkit-details-marker { display: none; }
+.faq-item summary::after { content: '+'; flex-shrink: 0; font-size: 1.5rem; font-weight: 400; line-height: 1; color: var(--amber); transition: transform 0.2s; }
+.faq-item[open] summary::after { transform: rotate(45deg); }
+.faq-item summary:hover { color: var(--amber); }
+.faq-item summary:focus-visible { outline-offset: -3px; }
+.faq-a { max-width: 60rem; padding: 0 1.5rem 1.3rem; color: var(--muted2); }
 
 /* CTA */
-.cta-section{background:var(--bg);text-align:center;position:relative;overflow:hidden;}
-.cta-orb{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:600px;height:300px;border-radius:50%;background:radial-gradient(ellipse,rgba(255,107,0,0.07) 0%,transparent 70%);pointer-events:none;}
-.cta-inner{position:relative;z-index:1;max-width:680px;margin:0 auto;}
+.cta { padding: 3rem 1.5rem; text-align: center; }
+.cta h2, .cta .lead { margin-inline: auto; }
+.cta .btn-primary { margin-top: 1.6rem; }
 
-/* FOOTER */
-footer{background:var(--bg2);border-top:0.5mm solid var(--amber);padding:3.5rem 4rem;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:1.5rem;}
-.footer-brand{font-size:0.82rem;color:var(--muted);}
-.footer-brand a{color:var(--amber);text-decoration:none;}
-.footer-links{display:flex;gap:2rem;flex-wrap:wrap;}
-.footer-links a{font-size:1rem;font-weight:600;color:var(--text);text-decoration:none;transition:color 0.2s;}
-.footer-links a:hover{color:var(--amber);}
-
-/* ANIMATIONS */
-@keyframes fadeUp{from{opacity:0;transform:translateY(24px);}to{opacity:1;transform:translateY(0);}}
-@keyframes fadeDown{from{opacity:0;transform:translateY(-12px);}to{opacity:1;transform:translateY(0);}}
-@keyframes pulse{0%,100%{transform:translateX(0);opacity:1;}50%{transform:translateX(3px);opacity:0.7;}}
-@keyframes blink{0%,100%{opacity:1;}50%{opacity:0;}}
-.typing-cursor{display:inline-block;width:2px;height:1em;background:var(--amber);margin-inline-start:2px;vertical-align:text-bottom;animation:blink 0.9s infinite;}
-.fade-in-up{opacity:0;transform:translateY(30px);transition:opacity 0.7s ease,transform 0.7s ease;}
-.fade-in-up.visible{opacity:1;transform:translateY(0);}
-
-/* RESPONSIVE */
-.samples-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:2rem;max-width:1000px;margin:3rem auto 0;}.sample-card{display:flex;flex-direction:column;text-decoration:none;color:var(--text);}.sample-card img{width:100%;height:auto;border-radius:10px;box-shadow:0 18px 40px rgba(0,0,0,0.35);transition:transform 0.2s;}.sample-card:hover img,.sample-card:focus-visible img{transform:translateY(-4px);}.sample-card strong{display:block;margin-top:1.2rem;font-size:1.05rem;line-height:1.35;}.sample-card small{display:block;margin-top:0.4rem;color:var(--muted2);font-size:0.88rem;}.samples-more{text-align:center;margin-top:2.5rem;}
-@media(max-width:1400px){.steps-grid{grid-template-columns:repeat(3,1fr);}.step-card.step-wide{grid-column:auto;}.pricing-grid{grid-template-columns:repeat(2,1fr);}}
-@media(max-width:1000px){.steps-grid{grid-template-columns:1fr 1fr;}.fidelity-grid{grid-template-columns:1fr;}.styles-layout{grid-template-columns:1fr;gap:2.5rem;}.analysis-layout{grid-template-columns:1fr;gap:2.5rem;}.features-grid{grid-template-columns:1fr 1fr;}.pricing-grid{grid-template-columns:1fr;}}
-@media(max-width:760px){nav{padding:1rem 1.5rem;}.nav-links{display:none;}section{padding:4.5rem 1.5rem;}.logos-section{padding:2rem 1.5rem;}.steps-grid{grid-template-columns:1fr;}.features-grid{grid-template-columns:1fr;}.samples-grid{grid-template-columns:1fr;max-width:300px;}footer{padding:2.5rem 1.5rem;}}
-
-    .faq-section { padding: 6rem 4rem; background: var(--bg2); }
-    .faq-inner { max-width: 820px; margin: 0 auto; }
-    .faq-list { margin-top: 3rem; display: flex; flex-direction: column; gap: 0.75rem; }
-    .faq-item { background: var(--card); border: 1px solid var(--border); border-radius: var(--radius-lg); overflow: hidden; }
-    .faq-item summary { cursor: pointer; padding: 1.15rem 1.4rem; font-weight: 600; font-size: 1rem; list-style: none; display: flex; justify-content: space-between; align-items: center; gap: 1rem; transition: color .15s; }
-    .faq-item summary::-webkit-details-marker { display: none; }
-    .faq-item summary::after { content: "+"; font-size: 1.4rem; font-weight: 400; color: var(--amber); line-height: 1; flex-shrink: 0; transition: transform .2s; }
-    .faq-item[open] summary::after { transform: rotate(45deg); }
-    .faq-item summary:hover { color: var(--amber); }
-    .faq-item[open] { border-color: var(--border2); }
-    .faq-a { padding: 0 1.4rem 1.25rem; color: var(--muted2); font-size: 0.94rem; line-height: 1.7; }
-    .faq-a p { margin: 0; }
-    .faq-a strong { color: var(--fg, #fff); font-weight: 600; }
-    @media (max-width: 720px) {
-      .faq-section { padding: 4rem 1.25rem; }
-      .faq-item summary { padding: 1rem 1.1rem; font-size: 0.95rem; }
-      .faq-a { padding: 0 1.1rem 1.1rem; }
-    }
-
-    .footer-note { max-width: 780px; margin: 1.25rem auto 0; font-size: 0.78rem; line-height: 1.6; color: var(--muted); text-align: center; }
-    .footer-note strong { color: var(--muted2); font-weight: 600; }
-
-
-/* Credit packs (3 per row) and the demo steps stack on phones instead of spilling past the screen edge. */
-.packs-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem;max-width:780px;margin:0 auto;}
-@media(max-width:760px){.packs-grid{grid-template-columns:1fr;}.demo-steps{grid-template-columns:repeat(3,1fr);}}
+@media (max-width: 1080px) {
+  .pricing-grid { grid-template-columns: 1fr 1fr; }
+  .samples { grid-template-columns: 1fr; gap: 2rem; }
+  .fidelity-grid { grid-template-columns: 1fr; }
+  .two { grid-template-columns: 1fr; gap: 2rem; }
+}
+@media (max-width: 700px) {
+  section { padding: 0 1rem 3.75rem; }
+  .hero { padding: 2.5rem 1rem 3rem; }
+  .hero-try { flex-direction: column; }
+  .hero-try input { flex: none; }
+  .samples { padding: 1.5rem 1.1rem; }
+  .covers { gap: 0.75rem; }
+  .covers strong { font-size: 0.86rem; }
+  .covers small { display: none; }
+  .steps, .packs, .byok-grid, .pricing-grid, .plan-wide { grid-template-columns: minmax(0, 1fr); }
+  .kdp, .styles-preview, .fidelity-card { padding: 1.4rem 1.2rem; }
+  .faq-item summary { padding: 0.95rem 1.1rem; }
+  .faq-a { padding: 0 1.1rem 1.1rem; }
+}
 </style>
 <!-- i18n:begin -->
 <link rel="alternate" hreflang="en" href="https://tubebook.org/" />
@@ -323,183 +211,104 @@ footer{background:var(--bg2);border-top:0.5mm solid var(--amber);padding:3.5rem 
 <link rel="alternate" hreflang="ar" href="https://tubebook.org/ar/" />
 <link rel="alternate" hreflang="x-default" href="https://tubebook.org/" />
 <link rel="canonical" href="https://tubebook.org/es/" />
-<script src="/lang-switcher.js" defer></script>
 <!-- i18n:end -->
 </head>
 <body>
-
-<!-- NAV -->
-<nav>
-  <a href="/es/" class="nav-logo" style="padding:0;">
-    <img src="/logo-tubebook-1500x450.png" alt="TubeBook" style="height:48px;width:auto;display:block;" />
-  </a>
-  <div class="nav-links">
-    <a href="#how-it-works">Cómo funciona</a>
-    <a href="#fidelity">Modos de fidelidad</a>
-    <a href="#samples">Libros de ejemplo</a>
-    <a href="#features">Funciones</a>
-    <a href="#pricing">Precios</a>
-    <a href="#faq">Preguntas frecuentes</a>
+<!-- site:header -->
+<nav class="site-nav">
+  <div class="nav-in">
+    <a href="/es/" class="nav-logo"><img class="logo-light" src="/assets/logo-light.png" width="152" height="40" alt="TubeBook" /><img class="logo-dark" src="/assets/logo-dark.png" width="152" height="40" alt="TubeBook" /></a>
+    <div class="nav-links">
+      <a href="/es/#features">Funciones</a>
+      <a href="https://app.tubebook.org/outline">Esquema gratis</a>
+      <a href="https://app.tubebook.org/samples">Libros de muestra</a>
+      <a href="https://app.tubebook.org/convert">Convertir</a>
+      <a href="/es/#pricing">Precios</a>
+      <a href="/es/help">Ayuda</a>
+    </div>
+    <div class="nav-tools"><a href="https://app.tubebook.org/login" class="nav-login">Iniciar sesión</a></div>
+    <a href="https://app.tubebook.org/signup" class="nav-cta">Empezar gratis</a>
   </div>
-  <a href="https://app.tubebook.org/signup" class="nav-cta">Empieza gratis →</a>
 </nav>
+<!-- /site:header -->
 
 <!-- HERO -->
 <section class="hero">
-  <div class="hero-orb-1"></div>
-  <div class="hero-orb-2"></div>
-  <div class="hero-badge">
-    <svg viewBox="0 0 24 24"><path d="M13 10V3L4 14h7v7l9-11h-7z"/></svg>
-    Nuevo: mira el minuto del vídeo detrás de cada dato
-  </div>
-  <h1>Encuentra el tema. Reúne las fuentes.<br><em>Publica el libro — en cualquier idioma, impreso o en audio.</em></h1>
-  <p class="hero-sub">TubeBook no transcribe: <strong>escribe un libro completo</strong>. Añade videos, artículos, documentos o tu propio manuscrito, aprueba el esquema antes de que se escriba una palabra, y, por defecto, cada dato sale de <strong>tus fuentes y de nada más</strong>.</p>
+  <p class="hero-new"><span class="pill">Nuevo</span> Ve el minuto del vídeo que respalda cada dato</p>
+  <h1>Pega un video. <em>Recibe un libro terminado.</em></h1>
+  <p class="hero-sub">TubeBook lee tus videos, artículos y documentos y escribe el libro entero: capítulos, imágenes, portada y archivos. Tú apruebas el esquema antes de que se escriba una palabra.</p>
   <form class="hero-try" action="https://app.tubebook.org/outline" method="get">
-    <label for="try-url">Pega el enlace de un video de YouTube</label>
-    <div class="hero-try-row">
-      <input id="try-url" name="url" type="text" inputmode="url" autocomplete="off" required maxlength="300" dir="ltr" placeholder="https://www.youtube.com/watch?v=…">
-      <button type="submit" class="btn-primary">Ver el libro que saldría</button>
-    </div>
-    <p>Gratis y sin cuenta: TubeBook lee el video y te muestra el título y todos los capítulos.</p>
+    <input name="url" type="text" inputmode="url" autocomplete="off" required maxlength="300" dir="ltr" aria-label="Pega el enlace de un video de YouTube" placeholder="https://www.youtube.com/watch?v=…" />
+    <button type="submit" class="btn-primary">Muéstrame el libro</button>
   </form>
+  <p class="hero-free">Gratis y sin cuenta: ves el título y todos los capítulos.</p>
   <div class="hero-actions">
-    <a href="https://app.tubebook.org/signup" class="btn-secondary">Genera tu primer ebook gratis</a>
-    <a href="#how-it-works" class="btn-secondary">Ver cómo funciona</a>
-  </div>
-  <p class="hero-note">Plan gratuito · 50 créditos para empezar · Sin tarjeta de crédito</p>
-
-  <div class="demo-wrap">
-    <div class="demo-card">
-      <div class="demo-row">
-        <div class="demo-yt">
-          <span style="color:var(--red);font-size:0.9rem;flex-shrink:0;">▶</span>
-          youtube.com/watch?v=<span id="typing-url"></span><span class="typing-cursor"></span>
-        </div>
-        <div class="demo-arrow">→</div>
-        <div class="demo-book-tag">📖 Ebook</div>
-      </div>
-      <div class="demo-controls">
-        <div class="demo-control-chip">
-          <div class="chip-label">Modo de fidelidad</div>
-          <div class="chip-value" id="demo-fidelity"><span class="chip-dot green"></span> Bajo — Listo para publicar</div>
-        </div>
-        <div class="demo-control-chip">
-          <div class="chip-label">Estilo de escritura</div>
-          <div class="chip-value" id="demo-style">✦ Profesional</div>
-        </div>
-      </div>
-      <div class="demo-steps">
-        <div class="demo-step"><span class="step-icon">🎬</span>Analizar</div>
-        <div class="demo-step"><span class="step-icon">⚙️</span>Configurar</div>
-        <div class="demo-step"><span class="step-icon">📋</span>Vista previa del índice</div>
-        <div class="demo-step"><span class="step-icon">✍️</span>Redactar</div>
-        <div class="demo-step"><span class="step-icon">🔍</span>Control de calidad</div>
-        <div class="demo-step"><span class="step-icon">📄</span>Exportar</div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- LOGOS -->
-<div class="logos-section">
-  <p class="logos-label">Construido sobre infraestructura de primer nivel</p>
-  <div class="logos-row">
-    <div class="logo-badge"><div class="dot"></div>IA multimodelo</div>
-    <div class="logo-badge"><div class="dot"></div>Supabase</div>
-    <div class="logo-badge"><div class="dot"></div>Cloudflare Workers</div>
-    <div class="logo-badge"><div class="dot"></div>Pagos con Stripe</div>
-    <div class="logo-badge"><div class="dot"></div>TanStack Start</div>
-  </div>
-</div>
-
-<!-- HOW IT WORKS -->
-<section class="hiw" id="how-it-works">
-  <div class="hiw-inner">
-    <div class="hiw-header fade-in-up">
-      <span class="section-label">El proceso</span>
-      <h2 class="section-title">Siete pasos, un libro listo para publicar</h2>
-      <p class="section-sub">Empieza con un tema investigado o salta directamente con tus propias fuentes. En cualquier caso, apruebas la estructura antes de que se escriba una sola palabra.</p>
-    </div>
-    <div class="steps-grid fade-in-up">
-      <div class="step-card">
-        <div class="step-num">01</div>
-        <div class="step-icon-wrap red-tint"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg></div>
-        <h3>Encuentra un tema <span style="font-size:0.7rem;color:var(--muted);font-weight:400;">(opcional)</span></h3>
-        <p>Introduce un nicho y descubre las frases que la gente escribe en Amazon y Google, cuáles muestran intención de compra de libros y cuán saturado está cada nicho. Luego elige un concepto de libro basado en los huecos. 5 créditos, reabrible gratis durante 14 días.</p>
-      </div>
-      <div class="step-card">
-        <div class="step-num">02</div>
-        <div class="step-icon-wrap red-tint"><svg viewBox="0 0 24 24"><path d="M15 10l-4 4-4-4"/><circle cx="12" cy="12" r="10"/></svg></div>
-        <h3>Añade tus fuentes</h3>
-        <p>Deja que TubeBook preseleccione hasta 25 videos, artículos y documentos sobre tu tema — solo los que realmente puede leer — o añade los tuyos: videos de YouTube, una lista de reproducción o un canal entero, páginas web, <strong>archivos de Word, PowerPoint y PDF</strong>, o pega un manuscrito completo de 500 páginas. Hasta 25 fuentes por libro.</p>
-      </div>
-      <div class="step-card">
-        <div class="step-num">03</div>
-        <div class="step-icon-wrap"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 8v4l3 3"/></svg></div>
-        <h3>Análisis automático de fuentes</h3>
-        <p>TubeBook lee cada fuente, detecta el idioma y mapea el tema, los temas y la audiencia en todas ellas antes de escribir una palabra.</p>
-      </div>
-      <div class="step-card">
-        <div class="step-num">04</div>
-        <div class="step-icon-wrap"><svg viewBox="0 0 24 24"><path d="M12 20h9"/><path d="M16.5 3.5a2.121 2.121 0 013 3L7 19l-4 1 1-4L16.5 3.5z"/></svg></div>
-        <h3>Configura tu libro</h3>
-        <p>Elige el modo de fidelidad (Alto / Inteligente / Bajo), el estilo de escritura, el estilo de portada, las ilustraciones y tus propias instrucciones personalizadas — antes de que comience cualquier generación.</p>
-      </div>
-      <div class="step-card">
-        <div class="step-num">05</div>
-        <div class="step-icon-wrap"><svg viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z"/><polyline points="14,2 14,8 20,8"/><line x1="16" y1="13" x2="8" y2="13"/></svg></div>
-        <h3>Vista previa y aprobación del índice</h3>
-        <p>Revisa la estructura de capítulos generada por IA. Edita o reescribe los capítulos libremente, y en libros de múltiples fuentes, ve de qué fuentes se nutre cada capítulo: nada se redacta hasta que lo apruebes, y las generaciones fallidas se reembolsan automáticamente.</p>
-      </div>
-      <div class="step-card">
-        <div class="step-num">06</div>
-        <div class="step-icon-wrap"><svg viewBox="0 0 24 24"><path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 01-2 2H5a2 2 0 01-2-2V5a2 2 0 012-2h11"/></svg></div>
-        <h3>Control de calidad</h3>
-        <p>Cada capítulo pasa por una segunda revisión antes de que lo veas: una corrección de estilo para estructura y legibilidad, luego una verificación de integridad que <strong>completa un capítulo cortado a mitad de frase</strong>, elimina cualquier instrucción que se haya filtrado en la prosa, corrige encabezados repetidos o numerados, y aplica las reglas tipográficas del idioma del libro. La mayoría de las herramientas te dan el primer borrador. Este es el pase que lo convierte en manuscrito.</p>
-      </div>
-      <div class="step-card step-wide">
-        <div class="step-num">07</div>
-        <div class="step-icon-wrap"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18M9 21V9"/></svg></div>
-        <h3>Descarga tu ebook</h3>
-        <p>PDF, DOCX, EPUB y PPTX en todos los planes, con la portada, las ilustraciones y las fuentes que elijas — y además, en las cuentas de pago, un interior listo para imprenta en tapa blanda con su cubierta envolvente, portada para Kindle y un paquete de metadatos para KDP. Después, dale al libro su propia página pública y consigue lectores.</p>
-      </div>
-    </div>
+    <a href="https://app.tubebook.org/signup" class="btn-secondary">Crea una cuenta: 50 créditos gratis</a>
+    <a href="#how-it-works" class="btn-ghost">Cómo funciona</a>
   </div>
 </section>
 
 <!-- SAMPLE BOOKS -->
 <section id="samples">
-  <div style="text-align:center;" class="fade-in-up">
-    <span class="section-label">Libros de ejemplo</span>
-    <h2 class="section-title">Mira el resultado</h2>
-    <p class="section-sub" style="margin-left:auto;margin-right:auto;">Tres libros terminados, cada uno junto al vídeo del que salió. Lee un capítulo o descárgalo entero. No hace falta cuenta.</p>
-  </div>
-  <div class="samples-grid fade-in-up">
-      <a class="sample-card" href="https://app.tubebook.org/samples/teach-yourself-anything">
-        <img src="/assets/samples/teach-yourself-anything.jpg" width="403" height="600" loading="lazy" alt="">
+  <div class="box frame samples">
+    <div>
+      <h2>Mira el resultado</h2>
+      <p class="lead">Tres libros terminados, cada uno junto al vídeo del que salió. Lee un capítulo o descárgalo entero. No hace falta cuenta.</p>
+      <a href="https://app.tubebook.org/samples" class="btn-primary">Leer los libros de ejemplo</a>
+    </div>
+    <div class="covers">
+      <a href="https://app.tubebook.org/samples/teach-yourself-anything">
+        <img src="/assets/samples/teach-yourself-anything.jpg" width="403" height="600" alt="">
         <strong>Teach Yourself Anything</strong> <small>En inglés. Lead magnet, 37 páginas, de un vídeo</small>
       </a>
-      <a class="sample-card" href="https://app.tubebook.org/samples/food-gardeners-playbook">
-        <img src="/assets/samples/food-gardeners-playbook.jpg" width="403" height="600" loading="lazy" alt="">
+      <a href="https://app.tubebook.org/samples/food-gardeners-playbook">
+        <img src="/assets/samples/food-gardeners-playbook.jpg" width="403" height="600" alt="">
         <strong>The First-Time Food Gardener’s Playbook</strong> <small>En inglés. Libro corto, 72 páginas, de dos vídeos</small>
       </a>
-      <a class="sample-card" href="https://app.tubebook.org/samples/parler-avec-eloquence">
-        <img src="/assets/samples/parler-avec-eloquence.jpg" width="403" height="600" loading="lazy" alt="">
+      <a href="https://app.tubebook.org/samples/parler-avec-eloquence">
+        <img src="/assets/samples/parler-avec-eloquence.jpg" width="403" height="600" alt="">
         <strong lang="fr">Parler avec éloquence, ça s'apprend</strong> <small>En francés. Libro corto, 71 páginas, de dos vídeos</small>
       </a>
+    </div>
   </div>
-  <p class="samples-more"><a href="https://app.tubebook.org/samples" class="btn-secondary">Leer los libros de ejemplo</a></p>
+</section>
+
+<!-- HOW IT WORKS: the four steps and the screens of the app's own start page -->
+<section id="how-it-works">
+  <h2>Cómo funciona</h2>
+  <ol class="steps">
+      <li>
+        <span class="step-num">1</span>
+        <h3>Añade lo que tienes</h3>
+        <p>Un video, una lista de reproducción entera, páginas web, documentos o tu propio texto. Un libro admite hasta 25 fuentes.</p>
+        <img class="frame" src="/assets/tour/es-1.webp" width="1080" height="900" loading="lazy" alt="" />
+      </li>
+      <li>
+        <span class="step-num">2</span>
+        <h3>Aprueba el esquema</h3>
+        <p>Renombra, mueve, añade o elimina capítulos. No se escribe nada hasta que tú lo digas.</p>
+        <img class="frame" src="/assets/tour/es-2.webp" width="1080" height="900" loading="lazy" alt="" />
+      </li>
+      <li>
+        <span class="step-num">3</span>
+        <h3>Léelo y cámbialo</h3>
+        <p>Edita cada frase, elige la portada y las imágenes, y mira de dónde sale cada dato, con el minuto del vídeo.</p>
+        <img class="frame" src="/assets/tour/es-3.webp" width="1080" height="900" loading="lazy" alt="" />
+      </li>
+      <li>
+        <span class="step-num">4</span>
+        <h3>Publícalo</h3>
+        <p>PDF, EPUB, Word y PowerPoint, archivos de impresión para Amazon, un audiolibro si quieres y una página pública que reúne a tus lectores.</p>
+        <img class="frame" src="/assets/tour/es-4.webp" width="1080" height="900" loading="lazy" alt="" />
+      </li>
+  </ol>
 </section>
 
 <!-- FIDELITY MODES -->
 <section id="fidelity">
-  <div class="fidelity-inner">
-    <div class="fade-in-up" style="text-align:center;max-width:640px;margin:0 auto;">
-      <span class="section-label">Modos de fidelidad</span>
-      <h2 class="section-title">¿Qué tan fiel debe ser tu ebook al video?</h2>
-      <p class="section-sub" style="margin:0 auto;">Tres modos. Tres posturas legales. Tú decides cuán original debe ser el resultado.</p>
-    </div>
-    <div class="fidelity-grid fade-in-up">
+  <h2>¿Qué tan fiel debe ser tu ebook al video?</h2>
+  <p class="lead">Tres modos. Tres posturas legales. Tú decides cuán original debe ser el resultado.</p>
+  <div class="fidelity-grid">
       <div class="fidelity-card">
         <div class="legal-badge red"><span class="legal-dot red"></span>Solo reutilización</div>
         <div class="fidelity-tagline">Alta fidelidad</div>
@@ -510,11 +319,11 @@ footer{background:var(--bg2);border-top:0.5mm solid var(--amber);padding:3.5rem 
           <div class="fidelity-use">Material de curso → guía complementaria</div>
           <div class="fidelity-use">Serie de conferencias → libro de texto impreso</div>
         </div>
-        <div class="ownership-note">⚠ Debes ser dueño de los derechos del video fuente. Distribuir salidas de Alta fidelidad de contenido de terceros sin permiso es una infracción de derechos de autor.</div>
+        <div class="ownership-note">Debes ser dueño de los derechos del video fuente. Distribuir salidas de Alta fidelidad de contenido de terceros sin permiso es una infracción de derechos de autor.</div>
       </div>
       <div class="fidelity-card">
         <div class="legal-badge yellow"><span class="legal-dot yellow"></span>Verifica tus derechos</div>
-        <div class="fidelity-tagline">Adaptación inteligente <span style="font-size:0.68rem;color:var(--muted);font-weight:400;">(predeterminado)</span></div>
+        <div class="fidelity-tagline">Adaptación inteligente <span>(predeterminado)</span></div>
         <h3>Mismas ideas, estructura reconstruida</h3>
         <p>La IA reescribe y reestructura la fuente: los nombres pueden cambiar, el flujo se reconstruye, pero el contenido central permanece cerca del original.</p>
         <div class="fidelity-uses">
@@ -523,7 +332,7 @@ footer{background:var(--bg2);border-top:0.5mm solid var(--amber);padding:3.5rem 
           <div class="fidelity-use">Reempaqueta entrevistas en casos de estudio</div>
         </div>
       </div>
-      <div class="fidelity-card highlight-green">
+      <div class="fidelity-card">
         <div class="legal-badge green"><span class="legal-dot green"></span>Listo para uso comercial</div>
         <div class="fidelity-tagline">Baja fidelidad</div>
         <h3>Inspirado en el video, verdaderamente original</h3>
@@ -533,36 +342,171 @@ footer{background:var(--bg2);border-top:0.5mm solid var(--amber);padding:3.5rem 
           <div class="fidelity-use">Publica en Gumroad o en tu propio sitio</div>
           <div class="fidelity-use">Genera ebooks desde cualquier video público</div>
         </div>
-        <div class="kdp-tip">💡 Para poseer completamente los derechos de autor, añade tus propias ideas al borrador de IA antes de publicar. La edición humana es lo que crea la autoría.</div>
+        <div class="kdp-tip">Para poseer completamente los derechos de autor, añade tus propias ideas al borrador de IA antes de publicar. La edición humana es lo que crea la autoría.</div>
+      </div>
+  </div>
+</section>
+
+<!-- WRITING STYLES -->
+<section id="styles">
+  <div class="two">
+    <div>
+      <h2>Tu libro, tu voz</h2>
+      <p class="lead">Elige el estilo de escritura que se adapte a tu audiencia antes de generar. La IA adapta su tono, vocabulario y estructura en consecuencia, desde el rigor académico hasta la narración casual.</p>
+      <div class="style-tags" id="style-tags">
+          <button type="button" class="style-tag" aria-pressed="true">Profesional</button>
+          <button type="button" class="style-tag" aria-pressed="false">Conversacional</button>
+          <button type="button" class="style-tag" aria-pressed="false">Estoico</button>
+          <button type="button" class="style-tag" aria-pressed="false">Narrativo</button>
+          <button type="button" class="style-tag" aria-pressed="false">Académico</button>
+          <button type="button" class="style-tag" aria-pressed="false">Inspirador</button>
+      </div>
+    </div>
+    <div class="box styles-preview" aria-live="polite">
+      <small>Párrafo de muestra — Capítulo 2</small>
+      <h3>El marco central explicado</h3>
+      <div id="style-texts">
+          <p>El siguiente marco proporciona un enfoque sistemático para optimizar tu flujo de trabajo. Al implementar estas <em>metodologías basadas en evidencia</em>, las organizaciones pueden lograr mejoras medibles en eficiencia operativa.</p>
+          <p hidden>Esto es lo que nadie te cuenta sobre la productividad: no va de hacer más. Va de <em>hacer lo correcto</em>. Déjame contarte qué fue lo que de verdad lo cambió todo para mí.</p>
+          <p hidden>El obstáculo que tienes delante no es una barrera. Es el camino. <em>Lo que resistes, persiste; lo que afrontas, te transforma.</em> Empieza donde estás. Usa lo que tienes. Haz lo que puedas.</p>
+          <p hidden>Era un martes de octubre cuando Marcus se dio cuenta por primera vez de que el sistema estaba roto. Llevaba <em>tres años</em> siguiendo la misma rutina, y por primera vez se detuvo a preguntarse por qué.</p>
+          <p hidden>Este capítulo examina los fundamentos teóricos del modelo propuesto. A partir del <em>concepto de capital cultural de Bourdieu</em>, el análisis sitúa los hallazgos en un contexto socioeconómico más amplio.</p>
+          <p hidden>Ya tienes todo lo que necesitas. La distancia entre donde estás y donde quieres estar no es cuestión de talento: es cuestión de <em>decisión</em>. Hoy es el día en que cierras esa distancia.</p>
       </div>
     </div>
   </div>
 </section>
 
-<!-- ANALYSIS DEEP DIVE -->
-<section class="analysis-section" id="analysis">
-  <div class="analysis-inner">
-    <div class="analysis-layout fade-in-up">
-      <div>
-        <span class="section-label">Diseñado para ser descubierto</span>
-        <h2 class="section-title" style="font-size:clamp(1.8rem,3.5vw,2.5rem);">Listo para publicar y para buscar,<br>desde el primer momento</h2>
-        <p class="section-sub" style="max-width:100%;">Cada libro se entrega optimizado para los lugares donde los lectores realmente lo encuentran: la búsqueda de Amazon, Google y los pipelines de ingesta de tiendas. Sin tarea de SEO.</p>
-        <div style="margin-top:2rem;display:flex;flex-direction:column;gap:1rem;">
-          <div style="display:flex;gap:12px;align-items:flex-start;">
-            <div style="width:32px;height:32px;border-radius:8px;background:var(--amber-dim);border:1px solid rgba(255,107,0,0.2);display:flex;align-items:center;justify-content:center;flex-shrink:0;font-size:0.8rem;color:var(--amber2);font-weight:700;">1</div>
-            <div><div style="font-size:0.9rem;font-weight:600;margin-bottom:0.2rem;">Títulos y subtítulos optimizados para búsqueda</div><div style="font-size:0.84rem;color:var(--muted2);">Los subtítulos se escriben para contener las frases que los lectores realmente escriben en Amazon y Google: la superficie de clasificación más fuerte que un autor controla.</div></div>
-          </div>
-          <div style="display:flex;gap:12px;align-items:flex-start;">
-            <div style="width:32px;height:32px;border-radius:8px;background:var(--amber-dim);border:1px solid rgba(255,107,0,0.2);display:flex;align-items:center;justify-content:center;flex-shrink:0;font-size:0.8rem;color:var(--amber2);font-weight:700;">2</div>
-            <div><div style="font-size:0.9rem;font-weight:600;margin-bottom:0.2rem;">Metadatos incrustados en cada archivo</div><div style="font-size:0.84rem;color:var(--muted2);">PDF, EPUB, DOCX y PPTX se envían con título, autor, descripción, palabras clave e idioma integrados en el archivo: lo que realmente leen la ingesta de tiendas y los motores de búsqueda.</div></div>
-          </div>
-          <div style="display:flex;gap:12px;align-items:flex-start;">
-            <div style="width:32px;height:32px;border-radius:8px;background:var(--amber-dim);border:1px solid rgba(255,107,0,0.2);display:flex;align-items:center;justify-content:center;flex-shrink:0;font-size:0.8rem;color:var(--amber2);font-weight:700;">3</div>
-            <div><div style="font-size:0.9rem;font-weight:600;margin-bottom:0.2rem;">Un kit completo de KDP por libro</div><div style="font-size:0.84rem;color:var(--muted2);">Descripción lista para Amazon (texto plano + HTML formateado), 7 palabras clave de búsqueda, 3 sugerencias de categoría, texto de contraportada y ancho de lomo exacto: un clic para copiar cada uno.</div></div>
-          </div>
-        </div>
+<!-- FEATURES -->
+<section id="features">
+  <h2>Todo lo que TubeBook puede hacer</h2>
+  <div class="feats">
+      <div class="feat">
+        <svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><polygon points="10 8 16 12 10 16 10 8"/></svg>
+        <h3>Mira de dónde sale cada dato <span class="pill">Nuevo</span></h3>
+        <p>Para cada dato, cifra y consejo, TubeBook te muestra las palabras de tus fuentes que lo dicen, <strong>con el minuto del vídeo</strong>. Lo que tus fuentes no dicen queda marcado, para que lo compruebes antes de publicar. Imprímelo como informe o cierra el libro con una página de sus fuentes. Gratis.</p>
       </div>
-      <div class="analysis-card">
+      <div class="feat">
+        <svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+        <h3>Encuentra un tema</h3>
+        <p>¿No sabes sobre qué escribir? Explora lo que está en tendencia en EE. UU., Reino Unido, Alemania, Canadá, Australia y Francia — gratis. Luego ve las frases que los lectores realmente escriben en Amazon, cuántos libros ya compiten, y obtén una lista corta de los mejores videos y artículos para construir. <strong>Demanda de búsqueda, no suposiciones.</strong></p>
+      </div>
+      <div class="feat">
+        <svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="7.5" cy="15.5" r="5.5"/><path d="m21 2-9.6 9.6"/><path d="m15.5 7.5 3 3L22 7l-3-3"/></svg>
+        <h3>Usa tu propia clave</h3>
+        <p>¿Ya pagas Claude, OpenAI, DeepSeek o Gemini? Usa TubeBook con tu propia clave por una tarifa fija — todas las funciones, sin créditos, hasta 30 libros al mes. Tus claves se cifran y <strong>un libro solo se ejecuta con las claves que tú añadiste.</strong></p>
+      </div>
+      <div class="feat">
+        <svg aria-hidden="true" viewBox="0 0 24 24"><rect x="4" y="8" width="16" height="12" rx="2"/><path d="M12 8V4"/><circle cx="12" cy="3" r="1"/><circle cx="9" cy="14" r="1"/><circle cx="15" cy="14" r="1"/></svg>
+        <h3>Funciona con Claude, ChatGPT &amp; agentes de IA</h3>
+        <p>Conecta TubeBook a <strong>Claude o ChatGPT con un clic</strong>, o a Cursor y Claude Code con una clave. Luego solo pide: «convierte estos cinco vídeos en un lead magnet». Tu asistente investiga el tema, crea el libro, te muestra el índice y obtiene los archivos. Los <strong>webhooks</strong> avisan a Zapier, Make o n8n cuando un libro está terminado. En cuentas de pago. <a href="/es/help#ai-agents">Cómo conectarlo</a></p>
+      </div>
+      <div class="feat">
+        <svg aria-hidden="true" viewBox="0 0 24 24"><polygon points="12 2 2 7 12 12 22 7 12 2"/><polyline points="2 17 12 22 22 17"/><polyline points="2 12 12 17 22 12"/></svg>
+        <h3>Libros de múltiples fuentes</h3>
+        <p>Combina hasta 25 videos de YouTube, artículos web, <strong>documentos de Word, PowerPoint y PDF</strong> y texto pegado en un solo libro — subidos desde tu computadora o enlazados. Pega un manuscrito completo inédito, de hasta 500 páginas impresas, y haz que lo reestructuren. TubeBook lee todo, construye un esquema único para el conjunto, y luego escribe cada capítulo a partir de las fuentes que realmente lo cubren.</p>
+      </div>
+      <div class="feat">
+        <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><polyline points="9 12 11 14 15 10"/></svg>
+        <h3>Solo tus fuentes</h3>
+        <p>TubeBook nunca busca en la web mientras escribe. Por defecto, tampoco usará el conocimiento propio de la IA — <strong>cada dato, cifra y nombre se remonta a material que tú proporcionaste, y todo ejemplo inventado lo deja claro empezando por «Imagina…»</strong>, para que puedas respaldar tu propio libro. ¿Quieres también el conocimiento de fondo del modelo? Actívalo deliberadamente, y esos libros se marcan para que sepas cuál es cuál. Ninguna configuración puede inventar una estadística, un estudio o una cita.</p>
+      </div>
+      <div class="feat">
+        <svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+        <h3>3 modos de fidelidad y 6 estilos de escritura</h3>
+        <p>Un pipeline de modelos de vanguardia con conmutación automática escribe prosa coherente y lista para publicar, no un volcado de transcripción. Alta fidelidad para reutilizar tu propio contenido, Adaptación inteligente para un cambio de marca, Baja fidelidad para ebooks comerciales completamente originales. Luego elige Profesional, Conversacional, Narrativo, Académico, Inspirador o Estoico. Todo se elige antes de escribir una palabra.</p>
+      </div>
+      <div class="feat">
+        <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><line x1="12" y1="8" x2="12" y2="12"/><line x1="12" y1="16" x2="12.01" y2="16"/></svg>
+        <h3>Verificación de riesgo de publicación</h3>
+        <p>Antes de publicar, TubeBook revisa tu título, subtítulo y palabras clave de KDP en busca de marcas, franquicias, autores vivos y afirmaciones de respaldo oficial: los metadatos por los que Amazon suprime libros. Explica cada hallazgo y sugiere una redacción más segura. Un crédito comprueba a la vez todas las marcas señaladas en el registro de marcas de EE. UU. Nunca te dice que un libro es seguro: <strong>comprobar los derechos siempre es cosa tuya.</strong></p>
+      </div>
+      <div class="feat">
+        <svg aria-hidden="true" viewBox="0 0 24 24"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg>
+        <h3>Listo para SEO y KDP</h3>
+        <p>Subtítulos optimizados con palabras clave, metadatos incrustados en cada archivo y un paquete de copiar y pegar para KDP: descripción, 7 palabras clave, categorías, texto de contraportada. Investiga un tema primero y esas palabras clave provienen de <strong>frases de búsqueda reales observadas</strong> en lugar de suposiciones.</p>
+      </div>
+      <div class="feat">
+        <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z"/><polyline points="14,2 14,8 20,8"/><line x1="16" y1="13" x2="8" y2="13"/></svg>
+        <h3>Aprobación y partes del libro</h3>
+        <p>Revisa y edita la estructura de capítulos antes de empezar a escribir y marca exactamente qué partes incluye el libro: una página de copyright real, un prólogo, una introducción, una conclusión, sobre el autor, un código QR para tu edición impresa. Elige si los capítulos terminan con <strong>Ideas clave</strong> y una pregunta de <strong>Reflexión</strong>. Si cambias de opinión después, los archivos se regeneran gratis.</p>
+      </div>
+      <div class="feat">
+        <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M4 15s1-1 4-1 5 2 8 2 4-1 4-1V3s-1 1-4 1-5-2-8-2-4 1-4 1z"/><line x1="4" y1="22" x2="4" y2="15"/></svg>
+        <h3>Tres longitudes</h3>
+        <p>Un lead magnet de 14-36 páginas para hacer crecer tu lista, un libro breve de 36-72 páginas que puedes vender en tapa blanda en KDP o un libro comercial completo de 25,000+ palabras: lo eliges antes de generar. Ajusta la tipografía a <strong>12, 14 o un auténtico 16 pt de letra grande</strong> para lectores mayores, elige entre ocho tamaños de corte de KDP y doce fuentes, y mira cómo se actualiza en directo la estimación de páginas frente al mínimo de 24 páginas en tapa blanda de Amazon.</p>
+      </div>
+      <div class="feat">
+        <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M4 15s1-1 4-1 5 2 8 2 4-1 4-1V3s-1 1-4 1-5-2-8-2-4 1-4 1z"/><line x1="4" y1="22" x2="4" y2="15"/></svg>
+        <h3>Portada e ilustraciones que tú eliges</h3>
+        <p>Para la portada y cada capítulo, elige entre <strong>tres opciones dibujadas por IA</strong>, busca <strong>fotos de stock</strong> en Unsplash, Pexels y Pixabay o <strong>sube tu propia ilustración</strong>, en cualquier plan. Un mismo brief artístico mantiene las imágenes en el mismo estilo y tú decides dónde aparece cada una. 14 ajustes de diseño, 1 crédito por ilustración generada, portada gratis.</p>
+      </div>
+      <div class="feat">
+        <svg aria-hidden="true" viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/></svg>
+        <h3>Doce plantillas de libro</h3>
+        <p>Elige <strong>qué tipo de libro</strong> antes de escribirlo: una guía práctica, un plan de 7 días, un cuaderno de trabajo, un libro de lecturas diarias, una guía de campo, un manual de consulta. Cada uno fija la extensión y el tono y cambia cómo se construye un capítulo: un cuaderno de trabajo da más espacio al trabajo de tu lector que a la explicación. Todo lo que fija una plantilla es un ajuste que aún puedes cambiar.</p>
+      </div>
+      <div class="feat">
+        <svg aria-hidden="true" viewBox="0 0 24 24"><path d="m12 19 7-7 3 3-7 7-3-3z"/><path d="m18 13-1.5-7.5L2 2l3.5 14.5L13 18l5-5z"/><path d="m2 2 7.586 7.586"/><circle cx="11" cy="11" r="2"/></svg>
+        <h3>Escrito en tu propio estilo</h3>
+        <p>Sube algo que ya hayas escrito —una entrada, un capítulo, un ensayo— y tus libros se escribirán <strong>como escribes tú</strong>: tu cadencia, la forma de tus frases, cómo abres una idea y cómo la cierras. Tus archivos se leen una vez y luego se borran; nada se usa para entrenar un modelo y tu escritura nunca toca los libros de nadie más.</p>
+      </div>
+      <div class="feat">
+        <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+        <h3>Una segunda opinión mientras editas</h3>
+        <p>Pregunta sobre dirección, ritmo o si un capítulo merece su extensión — y obtén una respuesta de algo que ha leído tu esquema y el capítulo frente a ti. Pide un cambio en la redacción y vuelve como <strong>una propuesta que lees completa y aceptas o descartas</strong>. Nunca edita tu libro por su cuenta.</p>
+      </div>
+      <div class="feat">
+        <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 20h9"/><path d="M16.5 3.5a2.12 2.12 0 0 1 3 3L7 19l-4 1 1-4Z"/></svg>
+        <h3>Edítalo después de escrito <span class="pill">Nuevo</span></h3>
+        <p>Un libro terminado no es un libro congelado. Escribe y se guarda solo, con el resultado junto al texto, y <strong>se conservan las últimas 30 versiones de cada capítulo</strong>. Tus propios cambios son gratis. La corrección de un revisor cuesta <strong>0.1 crédito</strong>, y <strong>reescribirte una sección cuesta 1 crédito</strong>, con el mismo estilo y en el mismo idioma que el resto del libro.</p>
+      </div>
+      <div class="feat">
+        <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg>
+        <h3>Cada capítulo revisado antes de que lo veas</h3>
+        <p>Cada capítulo recibe una segunda pasada antes de llegar a tus archivos: una edición de línea para la estructura y después una revisión que <strong>escribe el final que falta en un capítulo cortado</strong>, elimina cualquier instrucción que se haya colado en la prosa, sustituye los encabezados repetidos palabra por palabra y aplica la tipografía del idioma del propio libro. Tú nunca la ejecutas y nunca cuesta un crédito.</p>
+      </div>
+      <div class="feat">
+        <svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/><path d="m8 11 2 2 4-4"/></svg>
+        <h3>Corrección antes de publicar</h3>
+        <p>Gramática, repetición y claridad capítulo por capítulo — más los problemas que ningún capítulo individual puede mostrar: un término nombrado de dos maneras diferentes, una idea introducida después de usarse, una promesa nunca cumplida. Cada hallazgo <strong>cita las palabras exactas</strong>, y hacer clic en uno te lleva directamente a ellas. Gratis, sin importar cuántas veces lo ejecutes.</p>
+      </div>
+      <div class="feat">
+        <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>
+        <h3>Referencias que son realmente ciertas</h3>
+        <p>Una bibliografía construida a partir de <strong>las fuentes con las que se escribió tu libro</strong>, agrupada por el capítulo que usó cada una — no una lista que un modelo inventó para parecer académica. Actívala para un libro que terminaste el mes pasado y reconstruye.</p>
+      </div>
+      <div class="feat">
+        <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 3v18l15-9z"/></svg>
+        <h3>Audiolibros</h3>
+        <p>Convierte cualquier libro terminado en un audiolibro narrado, con voces masculinas y femeninas en diez idiomas. Obtienes <strong>un archivo por parte</strong>, o las partes que elijas en un solo archivo, y un <strong>paquete de distribución</strong> con los archivos que pide un agregador: MP3 numerados a 192 kbps, una portada cuadrada, una muestra de cinco minutos y metadatos que declaran la narración con IA. Véndelo en tu propia web o llega a Audible a través de un agregador que acepte narración con IA (<a href="/es/help#audiobooks">qué saber primero</a>).</p>
+      </div>
+      <div class="feat">
+        <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M2 12h20"/><path d="M12 2a15 15 0 010 20 15 15 0 010-20z"/><circle cx="12" cy="12" r="10"/></svg>
+        <h3>Doce idiomas</h3>
+        <p>Inglés, francés, español, portugués, alemán, italiano, neerlandés, ruso, coreano, árabe y chino en sus dos escrituras. Cada una se convierte en <strong>su propio libro</strong> — que es lo que Amazon necesita, ya que cada idioma es una lista separada. Tu arte de portada e ilustraciones se reutilizan y las palabras clave se investigan de nuevo para ese mercado, así que una segunda edición cuesta alrededor del 40% de la primera. <strong>Diez idiomas también se pueden narrar</strong>, con voz masculina o femenina, así que una edición traducida puede salir como audiolibro igual que el original. El ruso y el árabe aún no se pueden narrar.</p>
+      </div>
+      <div class="feat">
+        <svg aria-hidden="true" viewBox="0 0 24 24"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0110 0v4"/></svg>
+        <h3>Seguro y privado</h3>
+        <p>Todos los archivos en buckets privados con ámbito de propietario. Seguridad a nivel de fila en cada tabla de la base de datos. Tu contenido es solo tuyo — siempre.</p>
+      </div>
+  </div>
+</section>
+
+<!-- READY FOR THE SHOPS -->
+<section id="analysis">
+  <div class="two">
+    <div>
+      <h2>Listo para publicar y para que te encuentren, desde el primer momento</h2>
+      <p class="lead">Cada libro se entrega optimizado para los lugares donde los lectores realmente lo encuentran: la búsqueda de Amazon, Google y los pipelines de ingesta de tiendas. Sin tarea de SEO.</p>
+      <ul class="points">
+        <li><h3>Títulos y subtítulos optimizados para búsqueda</h3><p>Los subtítulos se escriben para contener las frases que los lectores realmente escriben en Amazon y Google: la superficie de clasificación más fuerte que un autor controla.</p></li>
+        <li><h3>Metadatos incrustados en cada archivo</h3><p>PDF, EPUB, DOCX y PPTX se envían con título, autor, descripción, palabras clave e idioma integrados en el archivo: lo que realmente leen la ingesta de tiendas y los motores de búsqueda.</p></li>
+        <li><h3>Un kit completo de KDP por libro</h3><p>Descripción lista para Amazon (texto plano + HTML formateado), 7 palabras clave de búsqueda, 3 sugerencias de categoría, texto de contraportada y ancho de lomo exacto: un clic para copiar cada uno.</p></li>
+      </ul>
+    </div>
+    <div class="box kdp">
         <div class="analysis-title">Paquete de metadatos KDP: generado con cada libro</div>
         <div class="density-row"><span class="density-label">Descripción de Amazon</span><span class="density-score">✓ texto plano + HTML</span></div>
         <div class="density-row"><span class="density-label">Texto de contraportada</span><span class="density-score">✓ listo para imprimir</span></div>
@@ -584,303 +528,133 @@ footer{background:var(--bg2);border-top:0.5mm solid var(--amber);padding:3.5rem 
             <div class="toc-item"><div class="toc-num">›</div><span>Autoayuda &gt; Transformación personal</span></div>
           </div>
         </div>
-      </div>
     </div>
   </div>
 </section>
 
 <!-- AFTER THE BOOK IS WRITTEN -->
 <section id="readers">
-  <div class="features-inner">
-    <div class="fade-in-up">
-      <span class="section-label">Cuando el libro ya está escrito</span>
-      <h2 class="section-title">Véndelo y encuentra a sus lectores</h2>
-      <p class="section-sub">Lo que puedes hacer con un libro terminado. Nada de esto cuesta créditos.</p>
-    </div>
-    <div class="features-grid fade-in-up">
-      <div class="feat-card">
-        <div class="feat-icon amber"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18"/><path d="M7 14h6"/></svg></div>
+  <h2>Véndelo y encuentra a sus lectores</h2>
+  <p class="lead">Lo que puedes hacer con un libro terminado. Nada de esto cuesta créditos.</p>
+  <div class="feats">
+      <div class="feat">
+        <svg aria-hidden="true" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18"/><path d="M7 14h6"/></svg>
         <h3>Una página para tu libro</h3>
         <p>Cada libro puede tener su propia página pública: la portada, lo que contiene y dónde comprarlo. Los lectores dejan su email y reciben el primer capítulo, o el libro entero si es una guía gratuita. Descarga la lista o envía a los lectores confirmados directamente a <strong>Mailchimp, Kit o Brevo</strong>. En todos los planes.</p>
       </div>
-      <div class="feat-card">
-        <div class="feat-icon green"><svg viewBox="0 0 24 24"><line x1="12" y1="1" x2="12" y2="23"/><path d="M17 5H9.5a3.5 3.5 0 000 7h5a3.5 3.5 0 010 7H6"/></svg></div>
+      <div class="feat">
+        <svg aria-hidden="true" viewBox="0 0 24 24"><line x1="12" y1="1" x2="12" y2="23"/><path d="M17 5H9.5a3.5 3.5 0 000 7h5a3.5 3.5 0 010 7H6"/></svg>
         <h3>Lo que te deja cada ejemplar</h3>
         <p>Pon un precio y mira <strong>cuánto te paga Amazon</strong> por cada ebook y cada tapa blanda, descontados la entrega y la impresión, en siete tiendas de Amazon. Te avisa cuando un precio es demasiado bajo para que Amazon lo acepte.</p>
       </div>
-      <div class="feat-card">
-        <div class="feat-icon blue"><svg viewBox="0 0 24 24"><path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 01-2 2H5a2 2 0 01-2-2V5a2 2 0 012-2h11"/></svg></div>
+      <div class="feat">
+        <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 01-2 2H5a2 2 0 01-2-2V5a2 2 0 012-2h11"/></svg>
         <h3>Una lista de comprobación antes de publicar</h3>
         <p>Breve y rellenada con los datos de tu libro: si el título cabe, qué ajustes de impresión encajan con tu archivo y <strong>cómo responder a la pregunta de Amazon sobre la IA</strong>.</p>
       </div>
-      <div class="feat-card">
-        <div class="feat-icon red"><svg viewBox="0 0 24 24"><path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 01-8 0"/></svg></div>
+      <div class="feat">
+        <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 01-8 0"/></svg>
         <h3>Etsy, Gumroad y Shopify</h3>
         <p>Un anuncio escrito para cada tienda, con el título, la descripción y las etiquetas que pide, y los archivos que hay que subir.</p>
       </div>
-      <div class="feat-card">
-        <div class="feat-icon blue"><svg viewBox="0 0 24 24"><path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 00-3-3.87"/><path d="M16 3.13a4 4 0 010 7.75"/></svg></div>
+      <div class="feat">
+        <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 00-3-3.87"/><path d="M16 3.13a4 4 0 010 7.75"/></svg>
         <h3>Clientes y seudónimos</h3>
         <p>Haz libros para otra persona o bajo otro nombre. Cada uno tiene su propio nombre de autor, biografía, logo, página de contacto y oferta, y los tuyos no aparecen en sus libros. <strong>3 incluidos en Pro, 25 en Agency.</strong></p>
       </div>
-      <div class="feat-card">
-        <div class="feat-icon amber"><svg viewBox="0 0 24 24"><polyline points="20 12 20 22 4 22 4 12"/><rect x="2" y="7" width="20" height="5"/><line x1="12" y1="22" x2="12" y2="7"/><path d="M12 7H7.5a2.5 2.5 0 010-5C11 2 12 7 12 7z"/><path d="M12 7h4.5a2.5 2.5 0 000-5C13 2 12 7 12 7z"/></svg></div>
+      <div class="feat">
+        <svg aria-hidden="true" viewBox="0 0 24 24"><polyline points="20 12 20 22 4 22 4 12"/><rect x="2" y="7" width="20" height="5"/><line x1="12" y1="22" x2="12" y2="7"/><path d="M12 7H7.5a2.5 2.5 0 010-5C11 2 12 7 12 7z"/><path d="M12 7h4.5a2.5 2.5 0 000-5C13 2 12 7 12 7z"/></svg>
         <h3>Invita a alguien</h3>
         <p>Envía tu enlace a alguien que haga vídeos. Cuando pague por primera vez, <strong>tú ganas 50 créditos y esa persona recibe 20 más</strong>.</p>
       </div>
-    </div>
-  </div>
-</section>
-
-<!-- WRITING STYLES -->
-<section class="styles-section" id="styles">
-  <div class="styles-inner">
-    <div class="fade-in-up" style="max-width:1100px;margin:0 auto;">
-      <span class="section-label">Estilos de escritura</span>
-      <h2 class="section-title">Tu libro, tu voz</h2>
-    </div>
-    <div class="styles-layout fade-in-up" style="max-width:1100px;margin:0 auto;">
-      <div>
-        <p class="section-sub" style="max-width:100%;">Elige el estilo de escritura que se adapte a tu audiencia antes de generar. La IA adapta su tono, vocabulario y estructura en consecuencia, desde el rigor académico hasta la narración casual.</p>
-        <div class="style-tags" id="style-tags">
-          <div class="style-tag active" data-style="Professional" data-preview="The following framework provides a systematic approach to optimising your workflow. By implementing these <em>evidence-based methodologies</em>, organisations can achieve measurable improvements in operational efficiency.">Profesional</div>
-          <div class="style-tag" data-style="Conversational" data-preview="Here's the thing nobody tells you about productivity — it's not about doing more. It's about <em>doing the right things</em>. Let me walk you through what actually changed everything for me.">Conversacional</div>
-          <div class="style-tag" data-style="Stoic" data-preview="The obstacle before you is not a barrier. It is the path. <em>What you resist persists; what you engage with transforms.</em> Begin where you are. Use what you have. Do what you can.">Estoico</div>
-          <div class="style-tag" data-style="Storytelling" data-preview="It was a Tuesday in October when Marcus first realised the system was broken. He'd spent <em>three years</em> following the same routine — and for the first time, he stopped to ask why.">Narrativo</div>
-          <div class="style-tag" data-style="Academic" data-preview="This chapter examines the theoretical underpinnings of the proposed model. Drawing upon <em>Bourdieu's concept of cultural capital</em>, the analysis situates the findings within a broader socio-economic context.">Académico</div>
-          <div class="style-tag" data-style="Inspirational" data-preview="You already have everything you need. The gap between where you are and where you want to be isn't talent — it's <em>decision</em>. Today is the day you close that gap.">Inspirador</div>
-        </div>
-      </div>
-      <div>
-        <div class="styles-preview">
-          <div class="preview-style-chip" id="style-chip">✦ Profesional</div>
-          <div class="preview-label">Párrafo de muestra — Capítulo 2</div>
-          <div class="preview-title">El marco central explicado</div>
-          <div class="preview-text" id="style-preview-text">El siguiente marco proporciona un enfoque sistemático para optimizar tu flujo de trabajo. Al implementar estas <em>metodologías basadas en evidencia</em>, las organizaciones pueden lograr mejoras medibles en eficiencia operativa.</div>
-        </div>
-        <p style="font-size:0.78rem;color:var(--muted);margin-top:1rem;text-align:center;">Haz clic en cualquier estilo para previsualizar el tono de la IA</p>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- FEATURES -->
-<section id="features">
-  <div class="features-inner">
-    <div class="fade-in-up">
-      <span class="section-label">Funciones</span>
-      <h2 class="section-title">Todo lo que necesitas para<br>publicar como un profesional</h2>
-    </div>
-    <div class="features-grid fade-in-up">
-      <div class="feat-card">
-        <div class="feat-icon green"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><polygon points="10 8 16 12 10 16 10 8"/></svg></div>
-        <h3>Mira de dónde sale cada dato <span class="feat-new">Nuevo</span></h3>
-        <p>Para cada dato, cifra y consejo, TubeBook te muestra las palabras de tus fuentes que lo dicen, <strong>con el minuto del vídeo</strong>. Lo que tus fuentes no dicen queda marcado, para que lo compruebes antes de publicar. Imprímelo como informe o cierra el libro con una página de sus fuentes. Gratis.</p>
-      </div>
-      <div class="feat-card">
-        <div class="feat-icon amber"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg></div>
-        <h3>Encuentra un tema</h3>
-        <p>¿No sabes sobre qué escribir? Explora lo que está en tendencia en EE. UU., Reino Unido, Alemania, Canadá, Australia y Francia — gratis. Luego ve las frases que los lectores realmente escriben en Amazon, cuántos libros ya compiten, y obtén una lista corta de los mejores videos y artículos para construir. <strong>Demanda de búsqueda, no suposiciones.</strong></p>
-      </div>
-      <div class="feat-card">
-        <div class="feat-icon green"><svg viewBox="0 0 24 24"><circle cx="7.5" cy="15.5" r="5.5"/><path d="m21 2-9.6 9.6"/><path d="m15.5 7.5 3 3L22 7l-3-3"/></svg></div>
-        <h3>Usa tu propia clave</h3>
-        <p>¿Ya pagas Claude, OpenAI, DeepSeek o Gemini? Usa TubeBook con tu propia clave por una tarifa fija — todas las funciones, sin créditos, hasta 30 libros al mes. Tus claves se cifran y <strong>un libro solo se ejecuta con las claves que tú añadiste.</strong></p>
-      </div>
-      <div class="feat-card">
-        <div class="feat-icon blue"><svg viewBox="0 0 24 24"><rect x="4" y="8" width="16" height="12" rx="2"/><path d="M12 8V4"/><circle cx="12" cy="3" r="1"/><circle cx="9" cy="14" r="1"/><circle cx="15" cy="14" r="1"/></svg></div>
-        <h3>Funciona con Claude, ChatGPT &amp; agentes de IA</h3>
-        <p>Conecta TubeBook a <strong>Claude o ChatGPT con un clic</strong>, o a Cursor y Claude Code con una clave. Luego solo pide: «convierte estos cinco vídeos en un lead magnet». Tu asistente investiga el tema, crea el libro, te muestra el índice y obtiene los archivos. Los <strong>webhooks</strong> avisan a Zapier, Make o n8n cuando un libro está terminado. En cuentas de pago. <a href="/es/help#ai-agents">Cómo conectarlo</a></p>
-      </div>
-      <div class="feat-card">
-        <div class="feat-icon green"><svg viewBox="0 0 24 24"><polygon points="12 2 2 7 12 12 22 7 12 2"/><polyline points="2 17 12 22 22 17"/><polyline points="2 12 12 17 22 12"/></svg></div>
-        <h3>Libros de múltiples fuentes</h3>
-        <p>Combina hasta 25 videos de YouTube, artículos web, <strong>documentos de Word, PowerPoint y PDF</strong> y texto pegado en un solo libro — subidos desde tu computadora o enlazados. Pega un manuscrito completo inédito, de hasta 500 páginas impresas, y haz que lo reestructuren. TubeBook lee todo, construye un esquema único para el conjunto, y luego escribe cada capítulo a partir de las fuentes que realmente lo cubren.</p>
-      </div>
-      <div class="feat-card">
-        <div class="feat-icon blue"><svg viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><polyline points="9 12 11 14 15 10"/></svg></div>
-        <h3>Solo tus fuentes</h3>
-        <p>TubeBook nunca busca en la web mientras escribe. Por defecto, tampoco usará el conocimiento propio de la IA — <strong>cada dato, cifra y nombre se remonta a material que tú proporcionaste, y todo ejemplo inventado lo deja claro empezando por «Imagina…»</strong>, para que puedas respaldar tu propio libro. ¿Quieres también el conocimiento de fondo del modelo? Actívalo deliberadamente, y esos libros se marcan para que sepas cuál es cuál. Ninguna configuración puede inventar una estadística, un estudio o una cita.</p>
-      </div>
-      <div class="feat-card">
-        <div class="feat-icon green"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg></div>
-        <h3>3 modos de fidelidad y 6 estilos de escritura</h3>
-        <p>Un pipeline de modelos de vanguardia con conmutación automática escribe prosa coherente y lista para publicar, no un volcado de transcripción. Alta fidelidad para reutilizar tu propio contenido, Adaptación inteligente para un cambio de marca, Baja fidelidad para ebooks comerciales completamente originales. Luego elige Profesional, Conversacional, Narrativo, Académico, Inspirador o Estoico. Todo se elige antes de escribir una palabra.</p>
-      </div>
-      <div class="feat-card">
-        <div class="feat-icon amber"><svg viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><line x1="12" y1="8" x2="12" y2="12"/><line x1="12" y1="16" x2="12.01" y2="16"/></svg></div>
-        <h3>Verificación de riesgo de publicación</h3>
-        <p>Antes de publicar, TubeBook revisa tu título, subtítulo y palabras clave de KDP en busca de marcas, franquicias, autores vivos y afirmaciones de respaldo oficial — los metadatos por los que Amazon suprime libros. Señala cada uno, explica por qué importa, sugiere una redacción más segura y te enlaza directamente al registro de marcas de EE. UU. para ver quién es el dueño del nombre. En todos los planes, un crédito verifica todas las marcas señaladas a la vez y te muestra el propietario y si está activa. Nunca te bloquea, y nunca te dice que un libro es seguro: <strong>los derechos siempre son tuyos para verificar.</strong></p>
-      </div>
-      <div class="feat-card">
-        <div class="feat-icon amber"><svg viewBox="0 0 24 24"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg></div>
-        <h3>Listo para SEO y KDP</h3>
-        <p>Subtítulos optimizados con palabras clave, metadatos incrustados en cada archivo y un paquete de copiar y pegar para KDP: descripción, 7 palabras clave, categorías, texto de contraportada. Investiga un tema primero y esas palabras clave provienen de <strong>frases de búsqueda reales observadas</strong> en lugar de suposiciones.</p>
-      </div>
-      <div class="feat-card">
-        <div class="feat-icon red"><svg viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z"/><polyline points="14,2 14,8 20,8"/><line x1="16" y1="13" x2="8" y2="13"/></svg></div>
-        <h3>Aprobación y partes del libro</h3>
-        <p>Revisa y edita la estructura de capítulos antes de que comience la escritura, y marca exactamente qué partes incluye el libro — introducción, conclusión, sobre el autor y más. Los preliminares son de calidad editorial: una página de derechos de autor real con pie de imprenta, ciudad, edición, créditos de diseño y un aviso opcional de servicios profesionales, un prólogo con su firma de colaborador y un código QR para tu edición impresa. Cualquier cosa que dejes en blanco simplemente se omite. Elige si los capítulos terminan con <strong>Conclusiones clave</strong> y una indicación de <strong>Reflexión</strong> — o ninguna. Nada se redacta hasta que apruebes, las generaciones fallidas se reembolsan, y si cambias de opinión después, los archivos se reconstruyen gratis.</p>
-      </div>
-      <div class="feat-card">
-        <div class="feat-icon red"><svg viewBox="0 0 24 24"><path d="M4 15s1-1 4-1 5 2 8 2 4-1 4-1V3s-1 1-4 1-5-2-8-2-4 1-4 1z"/><line x1="4" y1="22" x2="4" y2="15"/></svg></div>
-        <h3>Tres longitudes</h3>
-        <p>Un lead magnet de 14-36 páginas para hacer crecer tu lista, un libro breve de 36-72 páginas que puedes vender en tapa blanda en KDP o un libro comercial completo de 25,000+ palabras: lo eliges antes de generar. Ajusta la tipografía a <strong>12, 14 o un auténtico 16 pt de letra grande</strong> para lectores mayores, elige entre ocho tamaños de corte de KDP y doce fuentes, y mira cómo se actualiza en directo la estimación de páginas frente al mínimo de 24 páginas en tapa blanda de Amazon.</p>
-      </div>
-      <div class="feat-card">
-        <div class="feat-icon red"><svg viewBox="0 0 24 24"><path d="M4 15s1-1 4-1 5 2 8 2 4-1 4-1V3s-1 1-4 1-5-2-8-2-4 1-4 1z"/><line x1="4" y1="22" x2="4" y2="15"/></svg></div>
-        <h3>Portada e ilustraciones que tú eliges</h3>
-        <p>Para la portada y cada capítulo, elige <strong>tres opciones dibujadas por IA</strong>, busca <strong>fotos de stock</strong> en Unsplash, Pexels y Pixabay o <strong>sube tu propia ilustración</strong>: todo en todos los planes. Los créditos y enlaces de las fotos de stock se conservan en el libro exportado. Coloca la imagen de cada capítulo automáticamente o elige la sección y el párrafo exactos tras los que aparece. Escribe un brief visual para lograr un lenguaje gráfico coherente, compara las opciones lado a lado y vuelve a generar solo cuando hayas elegido. 14 ajustes de diseño, 1 crédito por ilustración generada, arte de portada gratis. Los pies de foto se escriben a partir de lo que muestra cada imagen, y puedes cambiarlos.</p>
-      </div>
-      <div class="feat-card">
-        <div class="feat-icon amber"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/></svg></div>
-        <h3>Doce plantillas de libro</h3>
-        <p>Elige <strong>qué tipo de libro</strong> antes de escribirlo — una guía práctica, un plan de 7 días, un cuaderno de trabajo, un libro de lectura diaria, una guía de campo, un manual de referencia. Cada uno establece la longitud, el tono y los bloques de capítulos, y cambia cómo se construye realmente un capítulo: una guía de campo usa los mismos tres compases cada vez, un libro de lectura diaria se sostiene solo en cada entrada, un cuaderno de trabajo da más espacio al trabajo del lector que a la explicación. Todo lo que establece una plantilla es un control que aún puedes cambiar.</p>
-      </div>
-      <div class="feat-card">
-        <div class="feat-icon amber"><svg viewBox="0 0 24 24"><path d="m12 19 7-7 3 3-7 7-3-3z"/><path d="m18 13-1.5-7.5L2 2l3.5 14.5L13 18l5-5z"/><path d="m2 2 7.586 7.586"/><circle cx="11" cy="11" r="2"/></svg></div>
-        <h3>Escrito en tu propio estilo</h3>
-        <p>Sube algo que ya hayas escrito — un post, un capítulo, un ensayo — y tus libros se escriben <strong>como escribes tú</strong>: tu cadencia, tus formas de oración, cómo abres una idea y cómo la aterrizas. En lugar del registro plano y cuidadoso al que la escritura de IA tiende por defecto. Tus archivos se leen una vez y luego se eliminan; nada se usa para entrenar un modelo, y tu escritura nunca toca los libros de nadie más.</p>
-      </div>
-      <div class="feat-card">
-        <div class="feat-icon amber"><svg viewBox="0 0 24 24"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg></div>
-        <h3>Una segunda opinión mientras editas</h3>
-        <p>Pregunta sobre dirección, ritmo o si un capítulo merece su extensión — y obtén una respuesta de algo que ha leído tu esquema y el capítulo frente a ti. Pide un cambio en la redacción y vuelve como <strong>una propuesta que lees completa y aceptas o descartas</strong>. Nunca edita tu libro por su cuenta.</p>
-      </div>
-      <div class="feat-card">
-        <div class="feat-icon amber"><svg viewBox="0 0 24 24"><path d="M12 20h9"/><path d="M16.5 3.5a2.12 2.12 0 0 1 3 3L7 19l-4 1 1-4Z"/></svg></div>
-        <h3>Edítalo después de escrito <span class="feat-new">Nuevo</span></h3>
-        <p>Un libro terminado no es un libro congelado. Escribe y se guarda solo, con el resultado junto al texto, y <strong>se conservan las últimas 30 versiones de cada capítulo</strong>. Tus propios cambios son gratis. La corrección de un revisor cuesta <strong>0.1 crédito</strong>, y <strong>reescribirte una sección cuesta 1 crédito</strong>, con el mismo estilo y en el mismo idioma que el resto del libro.</p>
-      </div>
-      <div class="feat-card">
-        <div class="feat-icon amber"><svg viewBox="0 0 24 24"><path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg></div>
-        <h3>Cada capítulo revisado antes de que lo veas</h3>
-        <p>Un modelo de lenguaje se detiene a mitad de frase cuando se queda sin espacio, y el borrador parece completo porque el párrafo anterior se lee bien. Así que cada capítulo recibe una segunda pasada: una corrección de estilo para estructura, luego una verificación que <strong>escribe el final que falta de un capítulo que fue cortado</strong>, elimina cualquier instrucción que se haya filtrado en la prosa, reemplaza encabezados repetidos palabra por palabra y aplica la tipografía del idioma del libro — los espacios estrechos antes de la puntuación francesa, las comillas correctas, los guiones correctos. Nunca lo ejecutas y nunca cuesta un crédito. Ocurre en el camino a tus archivos, y lo ves ocurrir en la barra de progreso.</p>
-      </div>
-      <div class="feat-card">
-        <div class="feat-icon amber"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/><path d="m8 11 2 2 4-4"/></svg></div>
-        <h3>Corrección antes de publicar</h3>
-        <p>Gramática, repetición y claridad capítulo por capítulo — más los problemas que ningún capítulo individual puede mostrar: un término nombrado de dos maneras diferentes, una idea introducida después de usarse, una promesa nunca cumplida. Cada hallazgo <strong>cita las palabras exactas</strong>, y hacer clic en uno te lleva directamente a ellas. Gratis, sin importar cuántas veces lo ejecutes.</p>
-      </div>
-      <div class="feat-card">
-        <div class="feat-icon amber"><svg viewBox="0 0 24 24"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg></div>
-        <h3>Referencias que son realmente ciertas</h3>
-        <p>Una bibliografía construida a partir de <strong>las fuentes con las que se escribió tu libro</strong>, agrupada por el capítulo que usó cada una — no una lista que un modelo inventó para parecer académica. Actívala para un libro que terminaste el mes pasado y reconstruye.</p>
-      </div>
-      <div class="feat-card">
-        <div class="feat-icon amber"><svg viewBox="0 0 24 24"><path d="M5 3v18l15-9z"/></svg></div>
-        <h3>Audiolibros</h3>
-        <p>Convierte cualquier libro terminado en un audiolibro narrado. Cada parte se narra — capítulos, y los preliminares y finales — para que obtengas <strong>un archivo por parte</strong> y luego puedas <strong>combinar las partes que elijas en un solo archivo</strong>. Un clic también construye un <strong>paquete de distribución</strong>: cada parte como MP3 numerado a <strong>192 kbps CBR, 44.1 kHz</strong>, nivelado al volumen que los agregadores verifican al subir, más una <strong>portada de 3000&times;3000</strong>, una <strong>muestra minorista de cinco minutos</strong> y metadatos que revelan la narración de IA — los archivos que un agregador pide, en la forma en que los piden. Narradores masculinos y femeninos en diez idiomas en la voz estándar, o una natural premium en inglés y español, y escuchas una muestra antes de publicar. Tus listas, encabezados y abreviaturas se reescriben para el oído, para que suene como un narrador en lugar de un lector de pantalla. Vende directamente en Gumroad, Payhip, Shopify o tu propio sitio — o llega a Audible a través de un agregador que acepte narración de IA (<a href="help.html#audiobooks">qué saber primero</a>).</p>
-      </div>
-      <div class="feat-card">
-        <div class="feat-icon green"><svg viewBox="0 0 24 24"><path d="M2 12h20"/><path d="M12 2a15 15 0 010 20 15 15 0 010-20z"/><circle cx="12" cy="12" r="10"/></svg></div>
-        <h3>Doce idiomas</h3>
-        <p>Inglés, francés, español, portugués, alemán, italiano, neerlandés, ruso, coreano, árabe y chino en sus dos escrituras. Cada una se convierte en <strong>su propio libro</strong> — que es lo que Amazon necesita, ya que cada idioma es una lista separada. Tu arte de portada e ilustraciones se reutilizan y las palabras clave se investigan de nuevo para ese mercado, así que una segunda edición cuesta alrededor del 40% de la primera. <strong>Diez idiomas también se pueden narrar</strong>, con voz masculina o femenina, así que una edición traducida puede salir como audiolibro igual que el original. El ruso y el árabe aún no se pueden narrar.</p>
-      </div>
-      <div class="feat-card">
-        <div class="feat-icon blue"><svg viewBox="0 0 24 24"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0110 0v4"/></svg></div>
-        <h3>Seguro y privado</h3>
-        <p>Todos los archivos en buckets privados con ámbito de propietario. Seguridad a nivel de fila en cada tabla de la base de datos. Tu contenido es solo tuyo — siempre.</p>
-      </div>
-    </div>
   </div>
 </section>
 
 <!-- PRICING -->
-<section class="pricing" id="pricing" data-billing="monthly">
-  <div class="pricing-inner">
-    <div class="fade-in-up">
-      <span class="section-label">Precios</span>
-      <h2 class="section-title">Precios simples basados en créditos</h2>
-      <p class="section-sub" style="margin:0 auto;">Todos los planes funcionan con créditos — un lead magnet usa 30, un libro corto 60, un libro comercial completo 100, y cada fuente adicional más allá de la primera añade 8. La investigación de temas cuesta <strong>5 créditos</strong> por nicho, y reabrir el mismo nicho dentro de 14 días es gratis. Un lead magnet de 5 fuentes cuesta 30 + 4 &times; 8 = <strong>62 créditos</strong>. Todos los planes incluyen investigación de temas, libros de múltiples fuentes, modos de fidelidad, estilos de escritura, revisión y aprobación del esquema, y el kit de herramientas de metadatos de KDP. Los planes mensuales recargan créditos automáticamente.</p>
-      <div style="text-align:center;">
-        <div class="billing-switch" role="group" aria-label="Periodo de facturación">
-          <button type="button" data-set-billing="monthly" aria-pressed="true">Mensual</button>
-          <button type="button" data-set-billing="yearly" aria-pressed="false">Anual <span class="bs-save">2 meses gratis</span></button>
-        </div>
-      </div>
-    </div>
-    <div class="pricing-grid fade-in-up">
+<section id="pricing" data-billing="monthly">
+  <h2>Precios simples basados en créditos</h2>
+  <p class="lead">Un lead magnet cuesta 30 créditos, un libro corto 60 y un libro completo 100. Cada imagen suma 1 crédito y cada fuente después de la primera suma 8.</p>
+  <div class="billing-switch" role="group" aria-label="Periodo de facturación">
+    <button type="button" data-set-billing="monthly" aria-pressed="true">Mensual</button>
+    <button type="button" data-set-billing="yearly" aria-pressed="false">Anual <span class="bs-save">2 meses gratis</span></button>
+  </div>
+    <div class="pricing-grid">
       <div class="plan-card">
-        <div class="plan-name">Gratis</div>
+        <h3 class="plan-name">Gratis</h3>
         <div class="plan-price"><sup>$</sup>0</div>
         <div class="plan-target">50 créditos gratis para empezar</div>
         <p class="plan-desc">Prueba TubeBook con tu primer lead magnet ilustrado — sin tarjeta.</p>
-        <div class="plan-divider"></div>
         <ul class="plan-features">
-          <li><span class="chk">✓</span>50 créditos al registrarte (una sola vez)</li>
-          <li><span class="chk">✓</span>Lead magnets, y todos los tamaños con cualquier compra</li>
-          <li><span class="chk">✓</span>Un avance gratis de un libro más largo: esquema, comienzo y portada</li>
-          <li><span class="chk">✓</span>Tableros de temas en tendencia — gratis para explorar</li>
-          <li><span class="chk">✓</span>Hasta 25 fuentes por ebook</li>
-          <li><span class="chk">✓</span>Investigación de temas (5 créditos por nicho)</li>
-          <li><span class="chk">✓</span>Los 3 modos de fidelidad y 6 estilos de escritura</li>
-          <li><span class="chk">✓</span>Revisión y aprobación del esquema</li>
-          <li><span class="chk">✓</span>Exportación PDF, EPUB, DOCX &amp; PPTX, ilustraciones, herramientas de edición y calidad</li>
-          <li><span class="chk">✓</span>Una página pública para cada libro, con tu propia lista de lectores</li>
+          <li><span class="chk"></span>50 créditos al registrarte (una sola vez)</li>
+          <li><span class="chk"></span>Lead magnets, y todos los tamaños con cualquier compra</li>
+          <li><span class="chk"></span>Un avance gratis de un libro más largo: esquema, comienzo y portada</li>
+          <li><span class="chk"></span>Tableros de temas en tendencia — gratis para explorar</li>
+          <li><span class="chk"></span>Hasta 25 fuentes por ebook</li>
+          <li><span class="chk"></span>Investigación de temas (5 créditos por nicho)</li>
+          <li><span class="chk"></span>Los 3 modos de fidelidad y 6 estilos de escritura</li>
+          <li><span class="chk"></span>Revisión y aprobación del esquema</li>
+          <li><span class="chk"></span>Exportación PDF, EPUB, DOCX &amp; PPTX, ilustraciones, herramientas de edición y calidad</li>
+          <li><span class="chk"></span>Una página pública para cada libro, con tu propia lista de lectores</li>
         </ul>
         <a href="https://app.tubebook.org/signup" class="plan-btn outline">Empieza gratis</a>
       </div>
       <div class="plan-card">
-        <div class="plan-name">Starter</div>
+        <h3 class="plan-name">Starter</h3>
         <div class="plan-price" data-period="monthly"><sup>$</sup>9<span class="per">/mes</span></div>
         <div class="plan-price" data-period="yearly"><sup>$</sup>90<span class="per">/año</span></div>
         <div class="plan-yearly-note" data-period="yearly">$7.50/mes, facturado anualmente · 2 meses gratis</div>
         <div class="plan-target">250 créditos/mes</div>
         <p class="plan-desc">Para creadores que convierten contenido en lead magnets, guías rápidas y documentos técnicos de forma regular.</p>
-        <div class="plan-divider"></div>
         <ul class="plan-features">
-          <li><span class="chk">✓</span>250 créditos/mes (≈ 8 imanes de clientes potenciales o 2 libros electrónicos comerciales, o una combinación)</li>
-          <li><span class="chk">✓</span>Los créditos se renuevan mensualmente; los no utilizados no se acumulan</li>
-          <li><span class="chk">✓</span>Todos los tamaños de libro, archivos KDP, traducciones y audiolibros</li>
-          <li><span class="chk">✓</span>Hasta 25 fuentes por ebook</li>
-          <li><span class="chk">✓</span>Investigación de temas + fuentes sugeridas</li>
-          <li><span class="chk">✓</span>Los 3 modos de fidelidad y 6 estilos de escritura</li>
-          <li><span class="chk">✓</span>Revisión y aprobación del esquema</li>
-          <li><span class="chk">✓</span>Todas las exportaciones, arte, edición y herramientas de calidad</li>
+          <li><span class="chk"></span>250 créditos/mes (≈ 8 imanes de clientes potenciales o 2 libros electrónicos comerciales, o una combinación)</li>
+          <li><span class="chk"></span>Los créditos se renuevan mensualmente; los no utilizados no se acumulan</li>
+          <li><span class="chk"></span>Todos los tamaños de libro, archivos KDP, traducciones y audiolibros</li>
+          <li><span class="chk"></span>Hasta 25 fuentes por ebook</li>
+          <li><span class="chk"></span>Investigación de temas + fuentes sugeridas</li>
+          <li><span class="chk"></span>Los 3 modos de fidelidad y 6 estilos de escritura</li>
+          <li><span class="chk"></span>Revisión y aprobación del esquema</li>
+          <li><span class="chk"></span>Todas las exportaciones, arte, edición y herramientas de calidad</li>
         </ul>
         <a href="https://app.tubebook.org/signup?plan=starter" class="plan-btn outline">Empezar con Starter</a>
       </div>
       <div class="plan-card popular">
         <div class="popular-badge">Más popular</div>
-        <div class="plan-name">Pro</div>
+        <h3 class="plan-name">Pro</h3>
         <div class="plan-price" data-period="monthly"><sup>$</sup>29<span class="per">/mes</span></div>
         <div class="plan-price" data-period="yearly"><sup>$</sup>290<span class="per">/año</span></div>
         <div class="plan-yearly-note" data-period="yearly">$24.17/mes, facturado anualmente · 2 meses gratis</div>
         <div class="plan-target">1,000 créditos/mes</div>
         <p class="plan-desc">Para creadores serios que publican libros electrónicos completos para vender en KDP, Gumroad o su propio sitio.</p>
-        <div class="plan-divider"></div>
         <ul class="plan-features">
-          <li><span class="chk">✓</span>1,000 créditos/mes (≈ 33 imanes de clientes potenciales o 10 libros electrónicos comerciales, o una combinación)</li>
-          <li><span class="chk">✓</span>Los créditos se renuevan mensualmente; los no utilizados no se acumulan</li>
-          <li><span class="chk">✓</span>Todos los tamaños de libro, archivos KDP, traducciones y audiolibros</li>
-          <li><span class="chk">✓</span>Hasta 25 fuentes por ebook</li>
-          <li><span class="chk">✓</span>Investigación de temas + fuentes sugeridas</li>
-          <li><span class="chk">✓</span>Verificaciones de registro de marcas (1 crédito cada una)</li>
-          <li><span class="chk">✓</span>Datos y logo separados para 3 clientes o seudónimos</li>
-          <li><span class="chk">✓</span>Páginas de libro sin «Hecho con TubeBook»</li>
-          <li><span class="chk">✓</span>Los 3 modos de fidelidad y 6 estilos de escritura</li>
-          <li><span class="chk">✓</span>Revisión y aprobación del esquema</li>
-          <li><span class="chk">✓</span>Todas las exportaciones, arte, edición y herramientas de calidad</li>
+          <li><span class="chk"></span>1,000 créditos/mes (≈ 33 imanes de clientes potenciales o 10 libros electrónicos comerciales, o una combinación)</li>
+          <li><span class="chk"></span>Los créditos se renuevan mensualmente; los no utilizados no se acumulan</li>
+          <li><span class="chk"></span>Todos los tamaños de libro, archivos KDP, traducciones y audiolibros</li>
+          <li><span class="chk"></span>Hasta 25 fuentes por ebook</li>
+          <li><span class="chk"></span>Investigación de temas + fuentes sugeridas</li>
+          <li><span class="chk"></span>Verificaciones de registro de marcas (1 crédito cada una)</li>
+          <li><span class="chk"></span>Datos y logo separados para 3 clientes o seudónimos</li>
+          <li><span class="chk"></span>Páginas de libro sin «Hecho con TubeBook»</li>
+          <li><span class="chk"></span>Los 3 modos de fidelidad y 6 estilos de escritura</li>
+          <li><span class="chk"></span>Revisión y aprobación del esquema</li>
+          <li><span class="chk"></span>Todas las exportaciones, arte, edición y herramientas de calidad</li>
         </ul>
-        <a href="https://app.tubebook.org/signup?plan=pro" class="plan-btn filled">Empezar con Pro →</a>
+        <a href="https://app.tubebook.org/signup?plan=pro" class="plan-btn filled">Empezar con Pro</a>
       </div>
       <div class="plan-card">
-        <div class="plan-name">Pro Audio</div>
+        <h3 class="plan-name">Pro Audio</h3>
         <div class="plan-price" data-period="monthly"><sup>$</sup>49<span class="per">/mes</span></div>
         <div class="plan-price" data-period="yearly"><sup>$</sup>490<span class="per">/año</span></div>
         <div class="plan-yearly-note" data-period="yearly">$40.83/mes, facturado anualmente · 2 meses gratis</div>
         <div class="plan-target">1,000 créditos + 900 créditos de audio/mes</div>
         <p class="plan-desc">Para editores que publican el audiolibro junto con el libro. Un narrador cuesta $200&ndash;500 por hora finalizada; tres audiolibros comerciales al mes son aproximadamente ocho horas de narración. ¿Narras solo ocasionalmente? Compra un paquete de créditos de audio en su lugar &mdash; sin necesidad de suscripción.</p>
-        <div class="plan-divider"></div>
         <ul class="plan-features">
-          <li><span class="chk">✓</span>Todo lo de Pro, más:</li>
-          <li><span class="chk">✓</span>900 créditos de audio/mes — se renuevan mensualmente, los no utilizados no se acumulan</li>
-          <li><span class="chk">✓</span>≈ 3 audiolibros comerciales con la voz premium, o 7 con la estándar</li>
-          <li><span class="chk">✓</span>Narradores masculinos y femeninos en 10 idiomas</li>
-          <li><span class="chk">✓</span>Un archivo por parte, o combina las partes que elijas en un solo archivo</li>
-          <li><span class="chk">✓</span>Paquete de distribución &mdash; masters de 192 kbps, portada cuadrada, muestra para tiendas</li>
-          <li><span class="chk">✓</span>Masters WAV sin pérdida, descargables por capítulo</li>
+          <li><span class="chk"></span>Todo lo de Pro, más:</li>
+          <li><span class="chk"></span>900 créditos de audio/mes — se renuevan mensualmente, los no utilizados no se acumulan</li>
+          <li><span class="chk"></span>≈ 3 audiolibros comerciales con la voz premium, o 7 con la estándar</li>
+          <li><span class="chk"></span>Narradores masculinos y femeninos en 10 idiomas</li>
+          <li><span class="chk"></span>Un archivo por parte, o combina las partes que elijas en un solo archivo</li>
+          <li><span class="chk"></span>Paquete de distribución &mdash; masters de 192 kbps, portada cuadrada, muestra para tiendas</li>
+          <li><span class="chk"></span>Masters WAV sin pérdida, descargables por capítulo</li>
         </ul>
         <a href="https://app.tubebook.org/signup?plan=pro_audio" class="plan-btn outline">Empezar con Pro Audio</a>
       </div>
@@ -888,7 +662,7 @@ footer{background:var(--bg2);border-top:0.5mm solid var(--amber);padding:3.5rem 
     <!-- Shown by promo-banner.js once the app sells it -->
     <div class="plan-card plan-wide" id="agency" hidden>
       <div>
-        <div class="plan-name">Agency</div>
+        <h3 class="plan-name">Agency</h3>
         <div class="plan-price" data-period="monthly"><sup>$</sup>99<span class="per">/mes</span></div>
         <div class="plan-price" data-period="yearly"><sup>$</sup>990<span class="per">/año</span></div>
         <div class="plan-yearly-note" data-period="yearly">$82.50/mes, facturado anualmente · 2 meses gratis</div>
@@ -897,131 +671,86 @@ footer{background:var(--bg2);border-top:0.5mm solid var(--amber);padding:3.5rem 
         <a href="https://app.tubebook.org/signup?plan=agency" class="plan-btn outline">Empezar con Agency</a>
       </div>
       <ul class="plan-features">
-        <li><span class="chk">✓</span>Todo lo de Pro Audio, y además:</li>
-        <li><span class="chk">✓</span>25 clientes o seudónimos, cada uno con su propio nombre de autor, biografía, logo, página de contacto y oferta</li>
-        <li><span class="chk">✓</span>4,000 créditos/mes (≈ 133 imanes de clientes potenciales o 40 libros electrónicos comerciales, o una combinación)</li>
-        <li><span class="chk">✓</span>900 créditos de audio/mes (≈ 3 audiolibros comerciales con la voz premium, o 7 con la estándar)</li>
-        <li><span class="chk">✓</span>Los créditos se renuevan mensualmente; los no utilizados no se acumulan</li>
+        <li><span class="chk"></span>Todo lo de Pro Audio, y además:</li>
+        <li><span class="chk"></span>25 clientes o seudónimos, cada uno con su propio nombre de autor, biografía, logo, página de contacto y oferta</li>
+        <li><span class="chk"></span>4,000 créditos/mes (≈ 133 imanes de clientes potenciales o 40 libros electrónicos comerciales, o una combinación)</li>
+        <li><span class="chk"></span>900 créditos de audio/mes (≈ 3 audiolibros comerciales con la voz premium, o 7 con la estándar)</li>
+        <li><span class="chk"></span>Los créditos se renuevan mensualmente; los no utilizados no se acumulan</li>
       </ul>
     </div>
-    <p style="text-align:center;margin-top:2rem;font-size:0.84rem;color:var(--muted);">
-      Cancela cuando quieras · Los planes anuales cuestan 10 meses y dan 12 meses de créditos · Los créditos del plan se renuevan cada ciclo de facturación, también en el anual, y los no usados no se acumulan · Los packs de créditos no caducan · Pruébalo primero con 50 créditos gratis
-    </p>
+  <p class="fine">Cancela cuando quieras · Los planes anuales cuestan 10 meses y dan 12 meses de créditos · Los créditos del plan se renuevan cada ciclo de facturación, también en el anual, y los no usados no se acumulan · Los packs de créditos no caducan · Pruébalo primero con 50 créditos gratis</p>
 
-    <!-- BYOK -->
-    <div class="fade-in-up" id="byok" style="margin-top: 4rem;">
-      <span class="section-label">Usa tu propia clave</span>
-      <h3 style="font-size: 1.5rem; font-weight: 700; margin: 0.5rem 0 0.5rem;">¿Ya pagas un modelo de IA? Úsalo aquí.</h3>
-      <p style="font-size: 0.88rem; color: var(--muted2); margin-bottom: 2rem;">Los planes BYOK ejecutan todas las funciones de TubeBook con tu propia clave de Anthropic (Claude), OpenAI, DeepSeek o Google Gemini. Tu proveedor te cobra los tokens — unos céntimos por libro con DeepSeek — y TubeBook cobra una tarifa fija, nunca créditos.</p>
-      <div class="packs-grid" style="grid-template-columns:repeat(auto-fit,minmax(260px,1fr));max-width:760px;margin-left:auto;margin-right:auto;">
+  <div class="packs">
+    <div>
+      <h3>¿Necesitas más créditos?</h3>
+      <p>Los packs de créditos de pago único funcionan con cualquier plan y no caducan nunca. Además, cualquier compra elimina la línea «Made with TubeBook.org» que llevan los libros del plan gratuito.</p>
+      <ul class="box pack-list">
+            <li><span class="pack-price">$5</span><span><strong>100 créditos</strong><small>~3 lead magnets o 1 ebook comercial</small></span></li>
+            <li><span class="pack-price">$15</span><span><strong>400 créditos</strong><small>~13 lead magnets o 4 ebooks comerciales</small></span></li>
+            <li><span class="pack-price">$49</span><span><strong>1,500 créditos</strong><small>~50 lead magnets o 15 ebooks comerciales</small></span></li>
+      </ul>
+      <a href="https://app.tubebook.org/billing" class="btn-secondary">Comprar paquete</a>
+    </div>
+    <div>
+      <h3>¿Solo quieres un audiolibro?</h3>
+      <p>Los créditos de audio se pueden comprar por separado, en cualquier plan, incluido el gratuito, sin necesidad de suscripción. Nunca caducan y solo se gastan en narración, por lo que tus créditos de ebook quedan intactos. Si narras más de una vez al mes, Pro Audio es más barato.</p>
+      <ul class="box pack-list">
+            <li><span class="pack-price">$12</span><span><strong>120 créditos de audio</strong><small>1 audiolibro comercial, voz estándar</small></span></li>
+            <li><span class="pack-price">$27</span><span><strong>300 créditos de audio</strong><small>1 audiolibro comercial, voz premium</small></span></li>
+            <li><span class="pack-price">$69</span><span><strong>900 créditos de audio</strong><small>3 audiolibros comerciales en premium o 7 en estándar</small></span></li>
+      </ul>
+      <a href="https://app.tubebook.org/billing" class="btn-secondary">Comprar paquete</a>
+    </div>
+  </div>
+
+  <div id="byok">
+    <h3>¿Ya pagas un modelo de IA? Úsalo aquí.</h3>
+    <p>Los planes BYOK ejecutan todas las funciones de TubeBook con tu propia clave de Anthropic (Claude), OpenAI, DeepSeek o Google Gemini. Tu proveedor te cobra los tokens — unos céntimos por libro con DeepSeek — y TubeBook cobra una tarifa fija, nunca créditos.</p>
+    <div class="byok-grid">
         <div class="plan-card">
-          <div class="plan-name">BYOK Ebook</div>
+          <h3 class="plan-name">BYOK Ebook</h3>
           <div class="plan-price" data-period="monthly"><sup>$</sup>9<span class="per">/mes</span></div>
           <div class="plan-price" data-period="yearly"><sup>$</sup>79<span class="per">/año</span></div>
           <div class="plan-target" data-period="monthly">o 79 $/año · precio fundador 49 $/año para los 100 primeros</div>
           <div class="plan-target" data-period="yearly">Precio de fundador $49/año para los primeros 100</div>
-          <div class="plan-divider"></div>
           <ul class="plan-features">
-            <li><span class="chk">✓</span>Todas las funciones de ebook y formatos de exportación</li>
-            <li><span class="chk">✓</span>Imágenes con IA en tu clave de Gemini u OpenAI, más fotos de stock</li>
-            <li><span class="chk">✓</span>Hasta 30 libros al mes</li>
+            <li><span class="chk"></span>Todas las funciones de ebook y formatos de exportación</li>
+            <li><span class="chk"></span>Imágenes con IA en tu clave de Gemini u OpenAI, más fotos de stock</li>
+            <li><span class="chk"></span>Hasta 30 libros al mes</li>
           </ul>
           <a href="https://app.tubebook.org/billing" class="plan-btn outline">Elegir BYOK Ebook</a>
         </div>
         <div class="plan-card">
-          <div class="plan-name">BYOK Studio</div>
+          <h3 class="plan-name">BYOK Studio</h3>
           <div class="plan-price" data-period="monthly"><sup>$</sup>15<span class="per">/mes</span></div>
           <div class="plan-price" data-period="yearly"><sup>$</sup>129<span class="per">/año</span></div>
           <div class="plan-target" data-period="monthly">o 129 $/año · precio fundador 99 $/año para los 100 primeros</div>
           <div class="plan-target" data-period="yearly">Precio de fundador $99/año para los primeros 100</div>
-          <div class="plan-divider"></div>
           <ul class="plan-features">
-            <li><span class="chk">✓</span>Todo lo de BYOK Ebook</li>
-            <li><span class="chk">✓</span>Narración de audiolibros con tu clave de OpenAI, en 10 idiomas</li>
-            <li><span class="chk">✓</span>Hasta 30 libros al mes</li>
+            <li><span class="chk"></span>Todo lo de BYOK Ebook</li>
+            <li><span class="chk"></span>Narración de audiolibros con tu clave de OpenAI, en 10 idiomas</li>
+            <li><span class="chk"></span>Hasta 30 libros al mes</li>
           </ul>
           <a href="https://app.tubebook.org/billing" class="plan-btn outline">Elegir BYOK Studio</a>
         </div>
-      </div>
-      <p style="text-align:center;margin-top:1.5rem;font-size:0.84rem;color:var(--muted);">Los precios fundadores se mantienen mientras sigas suscrito. Las claves se cifran y no se vuelven a mostrar. <a href="terms.html#byok">Condiciones BYOK</a></p>
     </div>
-
-    <!-- CREDIT PACKS -->
-    <div class="fade-in-up" style="margin-top: 4rem;">
-      <span class="section-label">Complementos</span>
-      <h3 style="font-size: 1.5rem; font-weight: 700; margin: 0.5rem 0 0.5rem;">¿Necesitas más créditos?</h3>
-      <p style="font-size: 0.88rem; color: var(--muted2); margin-bottom: 2rem;">Los paquetes de créditos únicos se combinan con cualquier plan, nunca caducan y eliminan el crédito de pie de página del plan gratuito. Investigación de temas = 5 créditos por nicho (gratis para reabrir durante 14 días) · Imanes de clientes potenciales = 30 créditos · Libro corto = 60 · Libro comercial completo = 100 · Ilustraciones de capítulos generadas por IA +1 crédito por imagen · Cada fuente adicional +8 créditos · Verificación de registro de marcas = 1 crédito por libro. Los audiolibros se facturan desde un saldo separado de créditos de audio: voz estándar = 40 / 80 / 120 créditos de audio según la longitud del libro, premium = 100 / 200 / 300.</p>
-      <div class="packs-grid">
-        <div class="plan-card" style="padding: 1.5rem 1.4rem;">
-          <div class="plan-name">Paquete Starter</div>
-          <div class="plan-price" style="font-size: 2rem;"><sup>$</sup>5</div>
-          <p class="plan-desc" style="margin: 0.6rem 0 0.8rem;">100 créditos<br><span style="font-size: 0.8rem;">~3 imanes de clientes potenciales o 1 ebook comercial</span></p>
-          <a href="https://app.tubebook.org/billing" class="plan-btn outline" style="margin-top: 1rem;">Comprar pack</a>
-        </div>
-        <div class="plan-card popular" style="padding: 1.5rem 1.4rem;">
-          <div class="popular-badge">Mejor valor</div>
-          <div class="plan-name">Pack Boost</div>
-          <div class="plan-price" style="font-size: 2rem;"><sup>$</sup>15</div>
-          <p class="plan-desc" style="margin: 0.6rem 0 0.8rem;">400 créditos<br><span style="font-size: 0.8rem;">~13 imanes de clientes potenciales o 4 ebooks comerciales</span></p>
-          <a href="https://app.tubebook.org/billing" class="plan-btn filled" style="margin-top: 1rem;">Comprar pack →</a>
-        </div>
-        <div class="plan-card" style="padding: 1.5rem 1.4rem;">
-          <div class="plan-name">Pack Power</div>
-          <div class="plan-price" style="font-size: 2rem;"><sup>$</sup>49</div>
-          <p class="plan-desc" style="margin: 0.6rem 0 0.8rem;">1.500 créditos<br><span style="font-size: 0.8rem;">~50 imanes de clientes potenciales o 15 ebooks comerciales</span></p>
-          <a href="https://app.tubebook.org/billing" class="plan-btn outline" style="margin-top: 1rem;">Comprar pack</a>
-        </div>
-      </div>
-    </div>
-
-    <!-- AUDIO CREDIT PACKS -->
-    <div class="fade-in-up" style="margin-top: 3.5rem;">
-      <h3 style="font-size: 1.5rem; font-weight: 700; margin: 0.5rem 0 0.5rem;">¿Solo quieres un audiolibro?</h3>
-      <p style="font-size: 0.88rem; color: var(--muted2); margin-bottom: 2rem;">Los créditos de audio se pueden comprar por separado, en cualquier plan, incluido el gratuito, sin necesidad de suscripción. Nunca caducan y solo se gastan en narración, por lo que tus créditos de ebook quedan intactos. Si narras más de una vez al mes, Pro Audio es más barato.</p>
-      <div class="packs-grid">
-        <div class="plan-card" style="padding: 1.5rem 1.4rem;">
-          <div class="plan-name">Audiolibro individual</div>
-          <div class="plan-price" style="font-size: 2rem;"><sup>$</sup>12</div>
-          <p class="plan-desc" style="margin: 0.6rem 0 0.8rem;">120 créditos de audio<br><span style="font-size: 0.8rem;">1 audiolibro comercial, voz estándar</span></p>
-          <a href="https://app.tubebook.org/billing" class="plan-btn outline" style="margin-top: 1rem;">Comprar pack</a>
-        </div>
-        <div class="plan-card popular" style="padding: 1.5rem 1.4rem;">
-          <div class="plan-name">Pack Autor</div>
-          <div class="plan-price" style="font-size: 2rem;"><sup>$</sup>27</div>
-          <p class="plan-desc" style="margin: 0.6rem 0 0.8rem;">300 créditos de audio<br><span style="font-size: 0.8rem;">1 audiolibro comercial, voz premium</span></p>
-          <a href="https://app.tubebook.org/billing" class="plan-btn filled" style="margin-top: 1rem;">Comprar pack</a>
-        </div>
-        <div class="plan-card" style="padding: 1.5rem 1.4rem;">
-          <div class="plan-name">Pack Estudio</div>
-          <div class="plan-price" style="font-size: 2rem;"><sup>$</sup>69</div>
-          <p class="plan-desc" style="margin: 0.6rem 0 0.8rem;">900 créditos de audio<br><span style="font-size: 0.8rem;">3 audiolibros comerciales con voz premium, o 7 con estándar</span></p>
-          <a href="https://app.tubebook.org/billing" class="plan-btn outline" style="margin-top: 1rem;">Comprar pack</a>
-        </div>
-      </div>
-    </div>
+    <p class="fine">Los precios fundadores se mantienen mientras sigas suscrito. Las claves se cifran y no se vuelven a mostrar. <a href="/es/terms#byok">Condiciones BYOK</a></p>
   </div>
+</section>
+
+<!-- Filled and shown by reviews.js once the app has published reviews -->
+<section id="reviews" hidden>
+  <h2>Lo que dicen los autores</h2>
+  <p class="lead">Solo pueden escribir aquí quienes hayan terminado un libro con TubeBook, y no cambiamos sus palabras.</p>
+  <ul class="reviews-grid"></ul>
+  <a href="https://app.tubebook.org/feedback" class="btn-secondary">Léelas todas o escribe la tuya</a>
 </section>
 
 <!-- FAQ -->
-<!-- Filled and shown by reviews.js once the app has published reviews -->
-<section class="reviews" id="reviews" hidden>
-  <div class="reviews-inner">
-    <span class="section-label">Reseñas</span>
-    <h2 class="section-title">Lo que dicen los autores</h2>
-    <p class="section-sub">Solo pueden escribir aquí quienes hayan terminado un libro con TubeBook, y no cambiamos sus palabras.</p>
-    <ul class="reviews-grid"></ul>
-    <p class="reviews-more"><a href="https://app.tubebook.org/feedback">Léelas todas o escribe la tuya</a></p>
-  </div>
-</section>
-
-<section class="faq-section" id="faq">
-  <div class="faq-inner">
-    <div class="hiw-header fade-in-up">
-      <span class="section-label">Preguntas</span>
-      <h2 class="section-title">Respuestas antes de gastar un crédito</h2>
-      <p class="section-sub">Las preguntas más frecuentes, respondidas con claridad. Lo que falte está en el <a href="help.html">centro de ayuda</a>.</p>
-    </div>
-    <div class="faq-list fade-in-up">
+<section id="faq">
+  <h2>Preguntas y respuestas</h2>
+  <p class="lead">Las preguntas más frecuentes, respondidas con claridad. Lo que falte está en el <a href="/es/help">centro de ayuda</a>.</p>
+  <div class="box faq-list">
       <details class="faq-item">
         <summary>¿Necesito ser dueño del video del que parto?</summary>
         <div class="faq-a"><p>No, cualquier video público de YouTube sirve, pero lo que publiques es responsabilidad tuya. Para eso están los tres modos de fidelidad. <strong>Alta fidelidad</strong> sigue la estructura del video de cerca y es adecuado para contenido propio; <strong>Inteligente</strong> y <strong>Baja</strong> reconstruyen las ideas en un texto sustancialmente original, que es la opción más segura si el video es de otra persona. Las páginas web se recuperan solo cuando los términos del propietario lo permiten.</p></div>
@@ -1037,6 +766,10 @@ footer{background:var(--bg2);border-top:0.5mm solid var(--amber);padding:3.5rem 
       <details class="faq-item">
         <summary>¿Los créditos no utilizados se acumulan?</summary>
         <div class="faq-a"><p>Los créditos del plan se renuevan cada mes, también en la facturación anual, y los no utilizados no pasan al mes siguiente. Los créditos comprados como paquete funcionan al revés: nunca caducan mientras tu cuenta esté activa, y si tu saldo tiene ambos, los créditos del plan que caducan se gastan primero para que no se desperdicie nada.</p></div>
+      </details>
+      <details class="faq-item">
+        <summary>Ya tengo un plan. ¿Las ofertas se aplican a mí?</summary>
+        <div class="faq-a"><p>Sí, cuando pasas a un plan más caro mientras hay una oferta activa. En un plan mensual, el descuento dura tantos meses como para un nuevo suscriptor; en un plan anual, hasta la siguiente renovación. Las ofertas no se aplican al plan que ya tienes, a un plan inferior, a los precios de fundador ni a los packs de créditos.</p></div>
       </details>
       <details class="faq-item">
         <summary>¿Me cobran si algo falla?</summary>
@@ -1118,81 +851,58 @@ footer{background:var(--bg2);border-top:0.5mm solid var(--amber);padding:3.5rem 
         <summary>¿Están seguras mis claves API?</summary>
         <div class="faq-a"><p>Las claves se cifran en cuanto las guardas, se usan solo para los libros que pides y no se vuelven a mostrar — ni a ti ni a nosotros. En tu configuración solo aparecen los cuatro últimos caracteres. Puedes eliminar una clave en cualquier momento, y te recomendamos revocarla en el proveedor cuando dejes de usarla.</p></div>
       </details>
-    </div>
   </div>
 </section>
 
 <!-- CTA -->
-<section class="cta-section">
-  <div class="cta-orb"></div>
-  <div class="cta-inner fade-in-up">
-    <span class="section-label">Comenzar</span>
-    <h2 class="section-title">Tu próximo ebook está a<br>una URL de distancia</h2>
-    <p class="section-sub" style="margin:0 auto 2.5rem;">Añade una fuente o veinte. Elige tu modo de fidelidad, selecciona tu estilo de escritura, aprueba el esquema y deja que TubeBook escriba el libro.</p>
-    <a href="https://app.tubebook.org/signup" class="btn-primary" style="display:inline-flex;font-size:1.05rem;">Crea tu ebook gratis →</a>
-    <p style="margin-top:1.2rem;font-size:0.82rem;color:var(--muted);">Plan gratuito · 50 créditos para empezar · No se requiere tarjeta de crédito</p>
+<section>
+  <div class="box frame cta">
+    <h2>Tu próximo ebook está a una URL de distancia</h2>
+    <p class="lead">Añade una fuente o veinte. Elige tu modo de fidelidad, selecciona tu estilo de escritura, aprueba el esquema y deja que TubeBook escriba el libro.</p>
+    <a href="https://app.tubebook.org/signup" class="btn-primary">Empieza gratis</a>
+    <p class="fine">Plan gratuito · 50 créditos para empezar · No se requiere tarjeta de crédito</p>
   </div>
 </section>
 
-<!-- FOOTER -->
-<footer>
-  <div class="footer-brand">© 2026 TubeBook · <a href="https://tubebook.org">tubebook.org</a></div>
-  <div class="footer-links">
-    <a href="https://app.tubebook.org/samples">Libros de ejemplo</a>
-    <a href="https://app.tubebook.org/outline">Esquema gratis</a>
-    <a href="https://app.tubebook.org/convert">Conversor de archivos gratis</a>
-    <a href="https://app.tubebook.org/ideas">Ideas de libros</a>
-    <a href="/es/help">Ayuda y tutoriales</a>
-    <a href="https://tubebook.org/kdp-spine-calculator">Calculadora KDP</a>
-    <a href="/es/privacy">Política de privacidad</a>
-    <a href="/es/terms">Términos</a>
-    <a href="https://app.tubebook.org/feedback">Reseñas y comentarios</a>
-    <a href="/es/contact">Contacto</a>
+<!-- site:footer -->
+<footer class="site-foot">
+  <p class="footer-note">TubeBook (tubebook.org) es un producto independiente y <strong>no está afiliado con ninguna otra entidad ni aplicación de IA que opere con un nombre similar</strong>. TubeBook se vende exclusivamente a través de tubebook.org: no tenemos revendedores autorizados, ofertas de por vida ni planes ilimitados.</p>
+  <div class="footer-in">
+    <div class="footer-brand">© <span class="year">2026</span> TubeBook. Todos los derechos reservados.</div>
+    <div class="footer-links">
+      <a href="https://app.tubebook.org/outline">Esquema gratis</a>
+      <a href="https://app.tubebook.org/samples">Libros de muestra</a>
+      <a href="https://app.tubebook.org/feedback">Opiniones</a>
+      <a href="https://app.tubebook.org/ideas">Ideas de libros</a>
+      <a href="https://app.tubebook.org/convert">Conversor de archivos gratis</a>
+      <a href="https://tubebook.org/kdp-spine-calculator">Calculadora KDP</a>
+      <a href="/es/help">Ayuda y tutoriales</a>
+      <a href="/es/privacy">Privacidad</a>
+      <a href="/es/terms">Términos</a>
+      <a href="/es/contact">Contacto</a>
+    </div>
   </div>
-  <div class="footer-note">TubeBook (tubebook.org) es un producto independiente y <strong>no está afiliado con ninguna otra entidad ni aplicación de IA que opere con un nombre similar</strong>. TubeBook se vende exclusivamente a través de tubebook.org: no tenemos revendedores autorizados, ofertas de por vida ni planes ilimitados.</div>
 </footer>
-
+<script src="/promo-banner.js?v=3e5fb409" defer></script>
+<!-- /site:footer -->
 <script>
-// Typing URL
-const urls=['dQw4w9WgXcQ','jNQXAC9IVRw','hY7m5jF7iO4','kXYiU8k6t5E'];
-let uI=0,cI=0,del=false;
-const tEl=document.getElementById('typing-url');
-function typeUrl(){const c=urls[uI];if(!del){tEl.textContent=c.slice(0,++cI);if(cI===c.length){del=true;setTimeout(typeUrl,1800);return;}}else{tEl.textContent=c.slice(0,--cI);if(cI===0){del=false;uI=(uI+1)%urls.length;}}setTimeout(typeUrl,del?60:110);}
-typeUrl();
-
-// Demo steps
-const dSteps=document.querySelectorAll('.demo-step');
-let aC=1;
-setInterval(()=>{dSteps.forEach((s,i)=>s.classList.toggle('active',i<aC));aC=aC>=dSteps.length?1:aC+1;},900);
-
-// Demo controls cycle
-const fidels=[{dot:'green',label:'Low — Commercial Ready'},{dot:'yellow',label:'Smart — Check Rights'},{dot:'red',label:'High — Repurposing Only'}];
-const styls=['Professional','Conversational','Storytelling','Academic','Inspirational','Stoic'];
-let fI=0,sI=0;
-setInterval(()=>{fI=(fI+1)%fidels.length;const f=fidels[fI];document.getElementById('demo-fidelity').innerHTML=`<span class="chip-dot ${f.dot}"></span> ${f.label}`;},2200);
-setInterval(()=>{sI=(sI+1)%styls.length;document.getElementById('demo-style').textContent='✦ '+styls[sI];},1800);
-
-// Style tag preview
-document.querySelectorAll('.style-tag').forEach(tag=>{
-  tag.addEventListener('click',()=>{
-    document.querySelectorAll('.style-tag').forEach(t=>t.classList.remove('active'));
-    tag.classList.add('active');
-    document.getElementById('style-preview-text').innerHTML=tag.dataset.preview;
-    document.getElementById('style-chip').textContent='✦ '+tag.dataset.style;
+// A paragraph for each writing style. All six are in the page, so that all six
+// are translated; the buttons only choose which one shows.
+(function () {
+  var tags = document.querySelectorAll("#style-tags button");
+  var texts = document.querySelectorAll("#style-texts p");
+  tags.forEach(function (tag, i) {
+    tag.addEventListener("click", function () {
+      tags.forEach(function (t, j) { t.setAttribute("aria-pressed", String(i === j)); });
+      texts.forEach(function (t, j) { t.hidden = i !== j; });
+    });
   });
-});
-
-// Scroll fade-in
-const obs=new IntersectionObserver(e=>e.forEach(x=>{if(x.isIntersecting)x.target.classList.add('visible');}),{threshold:0.1});
-document.querySelectorAll('.fade-in-up').forEach(el=>obs.observe(el));
-</script>
-<script>
+})();
 // Monthly / Yearly switch on the pricing cards. Both prices are in the page
 // (so both are translated); this only chooses which one shows, and sends the
 // yearly choice to sign-up so the app opens the yearly checkout.
 (function () {
   var section = document.getElementById("pricing");
-  if (!section) return;
   var links = section.querySelectorAll('a[href*="/signup?plan="]');
   function set(period) {
     section.setAttribute("data-billing", period);
@@ -1211,7 +921,6 @@ document.querySelectorAll('.fade-in-up').forEach(el=>obs.observe(el));
   });
 })();
 </script>
-<script src="/promo-banner.js" defer></script>
 <script src="/reviews.js" defer></script>
 </body>
 </html>

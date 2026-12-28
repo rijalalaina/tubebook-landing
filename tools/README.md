@@ -6,7 +6,7 @@ language is written to its own directory â€” `/fr/index.html`, `/ar/help.html` â
 so every translation is a real URL Google can rank in its own market, rather
 than a variant hidden behind a cookie.
 
-Eight languages: `en fr es pt de ru zh ar`. Arabic is right-to-left.
+Nine languages, the same as the app: `en fr es pt de ru zh ko ar`. Arabic is right-to-left.
 
 ## The loop
 

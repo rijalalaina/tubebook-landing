@@ -24,6 +24,7 @@ export const LOCALES = [
   { code: "de", endonym: "Deutsch", dir: "ltr", hreflang: "de" },
   { code: "ru", endonym: "Русский", dir: "ltr", hreflang: "ru" },
   { code: "zh", endonym: "中文", dir: "ltr", hreflang: "zh-Hans" },
+  { code: "ko", endonym: "한국어", dir: "ltr", hreflang: "ko" },
   { code: "ar", endonym: "العربية", dir: "rtl", hreflang: "ar" },
 ];
 

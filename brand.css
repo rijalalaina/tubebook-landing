@@ -106,7 +106,8 @@ h1, h2, h3, h4 { font-family: 'Playfair Display', ui-serif, Georgia, serif; lett
 html[lang="ar"] :is(h1, h2, h3, h4) { letter-spacing: 0; line-height: 1.45; }
 h1 { font-size: clamp(2.2rem, 5.4vw, 3.4rem); font-weight: 900; line-height: 1.12; }
 h1 em { font-style: italic; color: var(--amber); display: block; }
-:lang(ar) em, :lang(zh) em { font-style: normal; }   /* neither script has an italic: the browser would only slant it */
+:lang(ar) em, :lang(zh) em, :lang(ko) em { font-style: normal; }   /* these scripts have no italic: the browser would only slant them */
+html[lang="ko"] body { word-break: keep-all; }   /* Korean breaks a line between words, not inside one */
 a { color: var(--amber); text-underline-offset: 3px; }
 strong { font-weight: 600; color: var(--text); }
 img { max-width: 100%; }
@@ -141,8 +142,10 @@ html.dark .logo-dark { display: block !important; }
 .lang.open .lang-menu { display: block; }
 .lang-menu a { display: flex; align-items: center; gap: 0.65rem; padding: 0.5rem 0.65rem; border-radius: 9px; color: var(--text); font-size: 0.92rem; text-decoration: none; }
 .lang-menu a:hover { background: var(--hover); }
-.lang-menu a[aria-current] { color: var(--amber); font-weight: 600; }
-.lang-menu svg { width: 20px; height: 14px; border-radius: 2px; flex-shrink: 0; box-shadow: 0 0 0 1px rgba(0, 0, 0, 0.12); }
+.lang-menu a[aria-current] { font-weight: 600; }
+.lang-menu p { margin: 0 0 0.3rem; padding: 0.35rem 0.65rem 0.55rem; border-bottom: 1px solid var(--border); color: var(--muted); font-size: 0.78rem; }
+.lang-menu a > svg:last-child { width: 16px; height: 16px; margin-inline-start: auto; flex-shrink: 0; color: var(--amber); }
+.lang-menu svg:first-child { width: 20px; height: 14px; border-radius: 2px; flex-shrink: 0; box-shadow: 0 0 0 1px rgba(0, 0, 0, 0.12); }
 
 /* Below 1240px the links do not fit in the longest languages: they, the
    languages and "Login" move into the menu. */
@@ -156,6 +159,7 @@ html.dark .logo-dark { display: block !important; }
   .nav-links .nav-login { display: block; font-weight: 600; border-radius: 0; }
   .nav-links .nav-login:hover { background: none; }
   .nav-links .icon-btn { display: none; }
+  .nav-links .lang-menu p { grid-column: 1 / -1; padding-inline: 0; }
   .nav-links .lang-menu { display: grid; grid-template-columns: repeat(auto-fill, minmax(8.5rem, 1fr)); position: static; width: auto; margin-top: 0.9rem; padding: 0; border: 0; box-shadow: none; background: none; }
 }
 @media (max-width: 640px) {

@@ -39,7 +39,7 @@ const visible = (t) => t.replace(/&[a-zA-Z]+;/g, "x").length;
 // paperback." in nine characters. The genuine Chinese failures sat far lower
 // (a 55-character sentence rendered as "文本", 0.04), so the line belongs
 // between them.
-const FLOOR = { zh: 0.14, ar: 0.34 };
+const FLOOR = { zh: 0.14, ko: 0.26, ar: 0.34 };
 const DEFAULT_FLOOR = 0.38;
 
 /** Short strings are noisy: a two-word label can halve legitimately. */

@@ -4,6 +4,11 @@
 //   node tools/translate.mjs
 //   node tools/translate.mjs --locale fr --page index
 //   node tools/translate.mjs --provider openai
+//   node tools/translate.mjs --app ../youtube-ebook-creator
+//
+// --app is the app's own repo. The help page tells people which button to
+// press, so a name in bold that is also a name in the app has to be the word
+// the app shows in that language. They are read from its catalogs.
 //
 // The key is read from the shell, or from the app repo's .env beside this one.
 // See tools/ai-provider.mjs — this repo deliberately stores no secrets.
@@ -17,9 +22,9 @@
 // It writes after every batch. Eighteen thousand words across seven languages
 // is a long job, and losing an hour of it to one network error at the end
 // would be the kind of failure that makes people not re-run it.
-import { readFileSync, writeFileSync, existsSync } from "node:fs";
-import { join, dirname } from "node:path";
-import { fileURLToPath } from "node:url";
+import { readFileSync, readdirSync, writeFileSync, existsSync } from "node:fs";
+import { join, dirname, resolve } from "node:path";
+import { fileURLToPath, pathToFileURL } from "node:url";
 import { LOCALES, DEFAULT_LOCALE, PAGES } from "./i18n.mjs";
 import { loadEnv, pickProvider, completeJson } from "./ai-provider.mjs";
 
@@ -47,7 +52,51 @@ const NAMES = {
   ru: "Russian", zh: "Simplified Chinese", ar: "Modern Standard Arabic",
 };
 
-function system(language) {
+/** How each language speaks to the reader. The model changes its mind between batches otherwise. */
+const ADDRESS = {
+  fr: "Address the reader as « vous », never « tu ».",
+  es: "Address the reader as «tú», never «usted».",
+  pt: "Address the reader as «você».",
+  de: "Address the reader as „Sie“, never „du“.",
+  ru: "Address the reader as «вы», in lower case.",
+  zh: "Address the reader as 您 or leave the pronoun out.",
+  ar: "Address the reader in the second person masculine singular, as software in Arabic does.",
+};
+
+/** English label → { key } for every short text the app shows. */
+async function appLabels(dir) {
+  const catalogs = join(dir, "src/lib/i18n/catalogs");
+  if (!existsSync(join(catalogs, "en"))) return null;
+  const keys = new Map();
+  for (const file of readdirSync(join(catalogs, "en"))) {
+    if (!file.endsWith(".ts") || file === "index.ts") continue;
+    const { default: texts } = await import(pathToFileURL(join(catalogs, "en", file)).href);
+    for (const [key, text] of Object.entries(texts ?? {})) {
+      if (typeof text !== "string" || text.length > 40) continue;
+      if (!keys.has(text)) keys.set(text, []);
+      keys.get(text).push(key);
+    }
+  }
+  return {
+    keys,
+    texts: (code) => JSON.parse(readFileSync(join(catalogs, `${code}.json`), "utf8")),
+  };
+}
+
+/** The names in bold that are also names in the app, with the app's word for them. */
+function labelsIn(entries, app, texts) {
+  const found = new Map();
+  if (!app) return found;
+  for (const [, source] of entries) {
+    for (const [, inner] of source.matchAll(/<strong>([^<]+)<\/strong>/g)) {
+      const words = new Set((app.keys.get(inner) ?? []).map((k) => texts[k]).filter(Boolean));
+      if (words.size) found.set(inner, [...words]);
+    }
+  }
+  return found;
+}
+
+function system(language, code, labels) {
   return `You are translating the interface and marketing copy of TubeBook, a web app that turns YouTube videos and articles into publishable ebooks. Produce the ${language} version.
 
 VOICE
@@ -69,7 +118,12 @@ WHAT MUST NOT CHANGE
 - Placeholders in braces like {count} keep their exact spelling. They are replaced with values at runtime.
 - Some strings contain inline HTML: <strong>, <em>, <code>. Reproduce every one of these tags exactly, in the same order, opener and closer both. They mark emphasis INSIDE the sentence — put them around the words that carry the emphasis in ${language}, which may not be the same position as in English. Do not add tags that were not there, and do not translate the tag names.
 
-FORM
+${labels.size ? `NAMES OF BUTTONS AND SCREENS
+Where one of these stands between <strong> and </strong>, it is the name of something in the app. Use exactly the app's own ${language} word for it. Where several are given, take the one that fits a button or a screen.
+${[...labels].map(([en, words]) => `- "${en}": ${words.map((w) => `"${w}"`).join(" or ")}`).join("\n")}
+
+` : ""}FORM
+- ${ADDRESS[code]}
 - A string that is a button or a nav label stays a label — no final period, no sentence.
 - Keep any leading or trailing spaces exactly as given.
 - Preserve capitalisation CONVENTION, not the letters: English title case becomes whatever that language uses for a heading.
@@ -141,10 +195,10 @@ function tagShape(text) {
   return (text.match(INLINE_TAG) ?? []).map(tagName).join(",");
 }
 
-async function translateBatch(provider, entries, language) {
+async function translateBatch(provider, entries, language, code, labels) {
   return completeJson(
     provider,
-    system(language),
+    system(language, code, labels),
     JSON.stringify(Object.fromEntries(entries), null, 1),
   );
 }
@@ -179,14 +233,18 @@ if (DRY) {
 const provider = pickProvider(flag("provider"));
 console.log(`translating with ${provider.name} (${provider.model})\n`);
 let rejected = 0;
+const app = await appLabels(resolve(flag("app") ?? join(ROOT, "../youtube-ebook-creator")));
+if (!app) console.log("the app's repo is not beside this one: pass --app, or names of buttons are guessed\n");
 
 for (const { code, endonym, page, outPath, have, missing } of plan) {
   const language = NAMES[code] ?? endonym;
+  const texts = app ? app.texts(code) : {};
   for (let i = 0; i < missing.length; i += BATCH) {
     const slice = missing.slice(i, i + BATCH);
     const label = `${code}/${page} ${i + 1}-${i + slice.length}/${missing.length}`;
     try {
-      const got = await translateBatch(provider, slice, language);
+      const labels = labelsIn(slice, app, texts);
+      const got = await translateBatch(provider, slice, language, code, labels);
       let kept = 0;
       for (const [k, source] of slice) {
         const v = got[k];
@@ -195,6 +253,12 @@ for (const { code, endonym, page, outPath, have, missing } of plan) {
         if (holes(source) !== holes(clean) || tagShape(source) !== tagShape(clean)) {
           rejected++;
           continue;
+        }
+        for (const [, inner] of source.matchAll(/<strong>([^<]+)<\/strong>/g)) {
+          const words = labels.get(inner);
+          if (words && !words.some((w) => clean.includes(`<strong>${w}</strong>`))) {
+            console.log(`  look at ${code}/${page} ${k}: "${inner}" is ${words.join(" / ")} in the app`);
+          }
         }
         have[k] = clean;
         kept++;

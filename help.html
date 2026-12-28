@@ -118,6 +118,7 @@ footer { background: var(--bg2); border-top: 0.5mm solid var(--amber); padding: 
     .footer-note { max-width: 780px; margin: 1.25rem auto 0; font-size: 0.78rem; line-height: 1.6; color: var(--muted); text-align: center; }
     .footer-note strong { color: var(--muted2); font-weight: 600; }
 
+html{scroll-padding-top:6.5rem;}
 </style>
 <!-- i18n:begin -->
 <link rel="alternate" hreflang="en" href="https://tubebook.org/help" />
@@ -174,6 +175,8 @@ footer { background: var(--bg2); border-top: 0.5mm solid var(--amber); padding: 
     <a href="#byok">Bring your own key</a>
     <a href="#ai-agents">Claude, ChatGPT &amp; AI agents</a>
     <a href="#exports">Exports &amp; formats</a>
+    <a href="#selling">Selling and finding readers</a>
+    <a href="#clients">Clients and invitations</a>
     <a href="#publishing-risk">Publishing-risk check</a>
     <a href="#troubleshooting">Troubleshooting</a>
     <a href="#account">Account &amp; billing</a>
@@ -193,7 +196,7 @@ footer { background: var(--bg2); border-top: 0.5mm solid var(--amber); padding: 
       </div>
       <div class="step-row">
         <div class="step-n">3</div>
-        <div class="step-body">Open <strong>Generate</strong>, paste a YouTube URL or a transcript, pick a fidelity mode and writing style, then submit.</div>
+        <div class="step-body">Press <strong>New ebook</strong>, paste the link of a video, check the title and choose a size. You see the price before you press <strong>Create my book</strong>.</div>
       </div>
       <div class="step-row">
         <div class="step-n">4</div>
@@ -207,8 +210,8 @@ footer { background: var(--bg2); border-top: 0.5mm solid var(--amber); padding: 
     <h2>Generating an ebook</h2>
     <h3>Choosing a length</h3>
     <ul>
-      <li><strong>Short lead magnet</strong> — roughly 10-25 printed pages (~6,000 words, 5 chapters). Great for newsletter freebies and opt-ins. <strong>30 credits.</strong></li>
-      <li><strong>Short book</strong> — roughly 25-50 pages (~13,000 words, 9 chapters). Long enough to clear Amazon KDP's 24-page paperback minimum, so you can sell it in print. <strong>60 credits.</strong></li>
+      <li><strong>Short lead magnet</strong> — roughly 14-36 printed pages (~6,000 words, 5 chapters). Great for newsletter freebies and opt-ins. <strong>30 credits.</strong></li>
+      <li><strong>Short book</strong> — roughly 36-72 pages (~13,000 words, 9 chapters). Long enough to clear Amazon KDP's 24-page paperback minimum, so you can sell it in print. <strong>60 credits.</strong></li>
       <li><strong>Full commercial book</strong> — long-form, 10-14 chapters, 25,000+ words. Deepest structure and styling. <strong>100 credits.</strong></li>
     </ul>
     <p>The free plan makes lead magnets. Any purchase — a $5 credit pack is enough — unlocks the short book and the full commercial book; after that, length is limited only by your credit balance.</p>
@@ -222,9 +225,9 @@ footer { background: var(--bg2); border-top: 0.5mm solid var(--amber); padding: 
     <h3>Writing styles</h3>
     <p>Choose from Professional, Conversational, Storytelling, Academic, Inspirational, or Stoic before generation begins.</p>
     <h3>Sources</h3>
-    <p>On the generate page you first choose <strong>One source</strong> or <strong>Many sources</strong>.</p>
-    <p><strong>One source</strong> is the classic flow — a single YouTube URL, or a transcript you paste in.</p>
-    <p><strong>Many sources</strong> lets you combine a whole research set into one book. Add as many entries as your plan allows, in any mix:</p>
+    <p>First say what the book is made from: <strong>YouTube video</strong>, <strong>Pasted text</strong> or <strong>Several sources</strong>.</p>
+    <p>The link of a playlist or a channel works too. TubeBook lists its videos, and you tick the ones you want in the book.</p>
+    <p><strong>Several sources</strong> combines a whole research set into one book, up to 25 entries in any mix:</p>
     <ul>
       <li><strong>YouTube URL</strong> — TubeBook ingests the video directly and pulls its transcript.</li>
       <li><strong>Web page</strong> — paste an article or blog post URL and TubeBook extracts the readable text. Paywalled and JavaScript-only pages can't be read; paste the text instead.</li>
@@ -235,6 +238,8 @@ footer { background: var(--bg2); border-top: 0.5mm solid var(--amber); padding: 
     <div class="alert-tip">💡 A <strong>scanned</strong> PDF — pages that are photographs of text, with nothing selectable — is refused with a clear reason rather than ingested as an empty source. Export a fresh PDF from the original file, or paste the text.</div>
     <p>A document costs exactly what a web page costs: no YouTube transcript credit, no search call. Parsing happens inside TubeBook.</p>
     <p>Give each source an optional label so you can recognise it later. Sources are numbered <strong>S1, S2, S3…</strong> in the order you add them.</p>
+    <h3>Is it you in the video?</h3>
+    <p>TubeBook asks whether you are the person speaking. If you are, the book says “I” about what happened to you. If it is somebody else, their life stories are told about them, under their name, and never as yours.</p>
     <h3>How multi-source books are written</h3>
     <ol>
       <li>TubeBook reads every source in turn and summarises each one. You'll see "Reading source 2 of 6" on the dashboard.</li>
@@ -281,12 +286,12 @@ footer { background: var(--bg2); border-top: 0.5mm solid var(--amber); padding: 
   <!-- ARTWORK -->
   <div class="card" id="artwork">
     <h2>Cover &amp; illustrations</h2>
-    <p>Everything here lives under <strong>Edit this book</strong> on a finished ebook, and all of it follows one rule: <strong>drawing pictures rebuilds nothing.</strong> You draw, you compare, you choose — and only then are the files rebuilt, once.</p>
+    <p>Everything here is in the <strong>Cover</strong> step of a finished book, and all of it follows one rule: <strong>drawing pictures rebuilds nothing.</strong> You draw, you compare, you choose — and only then are the files rebuilt, once.</p>
 
     <h3>Choosing a cover</h3>
     <p><strong>Draw 3 options</strong> gives you three covers side by side. They stay on a shortlist, so the one you liked four attempts ago is still there. When you press <strong>Use this cover</strong>, TubeBook redraws the cover page, the Kindle cover and the paperback wrap and rebuilds your files — your chapters and illustrations are untouched.</p>
     <p>Three options per press, one per <em>idea</em> rather than three renderings of one idea. If you press again you get three fresh ideas, not the same three redrawn.</p>
-    <div class="alert-tip">💡 The old <strong>Regenerate cover</strong> button still exists and still works. It draws one picture and rebuilds everything immediately — quicker if you just want a reroll, slower if you want a choice.</div>
+    <div class="alert-tip">💡 <strong>Draw a new cover</strong> is the quick way: it draws one picture and rebuilds your files straight away. Draw options instead if you want to compare first.</div>
 
     <h3>Uploading your own cover</h3>
     <p>Have a designer's artwork, or a photograph you own? <strong>Upload your own</strong> puts it straight into the shortlist alongside the drawn options.</p>
@@ -299,13 +304,14 @@ footer { background: var(--bg2); border-top: 0.5mm solid var(--amber); padding: 
     <div class="alert-tip">💡 The brief cannot ask for lettering. Artwork is deliberately wordless — your real title is composed on top afterwards — so a request for a title or a caption in the picture is expressed through imagery instead. It saves you a cover with the title on it twice, once in garbled AI text.</div>
 
     <h3>Reviewing chapter illustrations</h3>
-    <p><strong>Review chapter illustrations</strong> shows every chapter with its pictures. For each one you can:</p>
+    <p><strong>Chapter pictures</strong>, in the same step, shows every chapter with its pictures. For each one you can:</p>
     <ul>
       <li><strong>Untick any that miss.</strong> A chapter can have none at all if you prefer.</li>
       <li><strong>Draw 3 options with AI</strong> for that chapter alone — the other chapters are untouched.</li>
       <li><strong>Stock photos</strong> searches Unsplash, Pexels and Pixabay using the chapter subject, while avoiding duplicate suggestions. Required photographer attribution and links are carried into the exported book in the book's language.</li>
       <li><strong>Upload your own</strong> adds artwork you have the right to use.</li>
       <li><strong>Choose placement</strong> to let TubeBook place the image automatically, put it after a particular section, or put it after a particular paragraph in that section.</li>
+      <li><strong>Change the caption.</strong> It is written from what the picture shows, and you can put your own words there.</li>
     </ul>
     <p>A redraw keeps the same subject and moves the camera — wider, closer, lower, tighter on the hands — because you objected to the picture, not to what the chapter is about.</p>
     <p>Selections save as you make them. Nothing reaches your files until you press <strong>Save &amp; rebuild files</strong>, so one rebuild covers a whole review pass however many chapters you adjusted.</p>
@@ -325,12 +331,16 @@ footer { background: var(--bg2); border-top: 0.5mm solid var(--amber); padding: 
     <p><strong>TubeBook never searches the web while writing your book.</strong> There is no retrieval step, no live lookup, nothing added from the internet once generation starts. But that is not the same promise as "only your sources": a large AI model carries an enormous amount of subject knowledge, and left unconstrained it will happily supply a statistic, a date or a piece of background you never provided. So you choose:</p>
     <ul>
       <li><strong>My sources only</strong> <em>(default)</em> — every fact, figure, name and quotation must come from the material you supplied, and any made-up example says so by starting with “Imagine…”. If the model knows something relevant that your sources do not contain, it is left out. Depth comes from working your material harder, not from importing new material.</li>
-      <li><strong>Sources + AI knowledge</strong> — your sources stay the backbone, and the AI may add well-established background where it genuinely helps. Books built this way are badged on your dashboard so you can spot them later.</li>
+      <li><strong>My sources and AI knowledge</strong> — your sources stay the backbone, and the AI may add well-established background where it genuinely helps. Books built this way are badged on your dashboard so you can spot them later.</li>
     </ul>
-    <p><strong>Neither setting may invent evidence.</strong> On both, the model is forbidden from inventing statistics, studies, citations or quotations, and from attributing anything to a named person or organisation that your sources do not. "Sources + AI knowledge" means <em>add background</em>, never <em>add evidence</em>.</p>
+    <p><strong>Neither setting may invent evidence.</strong> On both, the model is forbidden from inventing statistics, studies, citations or quotations, and from attributing anything to a named person or organisation that your sources do not. "My sources and AI knowledge" means <em>add background</em>, never <em>add evidence</em>.</p>
     <div class="alert-tip">💡 Why <em>My sources only</em> is the default: it is the only setting you can truly vouch for. Every fact in the book traces back to something you chose. If you switch to the other one, fact-check anything you cannot trace to a source before you publish.</div>
     <p>Combine <strong>My sources only</strong> with <strong>High Fidelity</strong> and you have a genuine "restructure my own manuscript" mode — your material is the only thing allowed in.</p>
     <p>One nuance worth stating, because the two settings look like they collide: on <strong>Low Fidelity</strong> with <em>My sources only</em>, the AI writes original prose and original illustrations of your points, but it may not invent facts to fill them. An invented number is invented whether or not it replaced a real one.</p>
+
+    <h3>Check where each fact comes from <span class="pill">New</span></h3>
+    <p>In the <strong>Quality check</strong> step of your book, press <strong>Open the source report</strong>. For each fact, number and piece of advice it shows the words in your sources that say it, with the minute of the video. Click the minute and the video plays from there.</p>
+    <p>What your sources do not say is marked, so you can check it or take it out before you publish. Print the report, or press <strong>Add to the book</strong> to end the book with a page of its sources. All of this is free.</p>
   </div>
 
   <!-- BOOK PARTS -->
@@ -349,7 +359,7 @@ footer { background: var(--bg2); border-top: 0.5mm solid var(--amber); padding: 
     <div class="alert-tip">💡 If you ever saw a chapter with a "Key Takeaways" heading and nothing under it, that is fixed: any heading with no content beneath it is now dropped from the files, whatever it says.</div>
 
     <h3>Changing your mind later</h3>
-    <p>On any finished book, use <strong>Change what's in this book</strong> to adjust the selection and rebuild the files. This is <strong>free and costs no credits</strong> — these parts are assembled when the files are built, so nothing is rewritten.</p>
+    <p>On any finished book, open <strong>Pages to include</strong> in the <strong>Cover</strong> step to adjust the selection and rebuild the files. This is <strong>free and costs no credits</strong> — these parts are assembled when the files are built, so nothing is rewritten.</p>
 
     <h3>The copyright page</h3>
     <p>Fill in as much or as little as you want: pen name, publisher or imprint, city and country, edition, cover designer, interior designer, and country of printing. <strong>Anything left blank is omitted entirely</strong> — no "[Publisher Name]" ever prints in your book.</p>
@@ -372,7 +382,7 @@ footer { background: var(--bg2); border-top: 0.5mm solid var(--amber); padding: 
     <p>KDP allows <strong>200 characters for the title and subtitle combined</strong>, spaces and punctuation included. Go over and Amazon rejects the listing. TubeBook counts them for you wherever they can be edited, and warns before you are over rather than after.</p>
 
     <h3>Editing them after the book is built</h3>
-    <p>Under <strong>Edit this book</strong> you can rewrite the title, subtitle and author name on a finished ebook and rebuild. This is <strong>free</strong>. The cover artwork is kept — only the lettering over it is redrawn — and the Amazon description and keywords are rewritten to match the new title.</p>
+    <p>Open <strong>Title and author</strong> in the <strong>Cover</strong> step to rewrite the title, subtitle and author name on a finished ebook and rebuild. This is <strong>free</strong>. The cover artwork is kept — only the lettering over it is redrawn — and the Amazon description and keywords are rewritten to match the new title.</p>
 
     <h3>AI title suggestions</h3>
     <p><strong>Suggest SEO titles</strong> proposes alternatives written against your book's actual chapters and, if the book came from <em>Find a topic</em>, the phrases readers really searched for. Each suggestion shows its character count against the 200 limit. Clicking one fills the fields; nothing is saved until you press save, so trying them costs nothing.</p>
@@ -416,24 +426,25 @@ footer { background: var(--bg2); border-top: 0.5mm solid var(--amber); padding: 
 
   <div class="card" id="editing">
     <h2>Editing &amp; proofreading</h2>
-    <p>On any finished book, <strong>Edit the writing</strong> opens the editor: your chapters down the left, the text of one of them beside it. A finished book is not a frozen one.</p>
+    <p>Press <strong>Edit the text</strong> in the <strong>Draft</strong> step to open the editor: your chapters on the left, the text in the middle and the tools beside it. A finished book is not a frozen one.</p>
 
     <h3>Change anything yourself</h3>
-    <p>Edit a chapter and press Save. That is free and unlimited — typing is not a service we charge for.</p>
+    <p>Click into a chapter and type. It saves by itself, and <strong>Preview</strong> shows the result next to the text. That is free and unlimited — typing is not a service we charge for.</p>
+    <p><strong>Versions</strong> keeps the text from before each change, the last 30 for every chapter. To go back, open one and press <strong>Bring this text back</strong>. What it replaces is kept too.</p>
     <div class="alert-info">📄 <strong>Your files keep working while you edit.</strong> The PDF, EPUB, DOCX and PPTX you already have stay downloadable and keep the <em>previous</em> wording until you press <strong>Rebuild files</strong>. We could have deleted them the moment you changed a word, but taking your downloads away because you fixed a typo is worse than telling you plainly that they are a version behind.</div>
 
     <h3>Have a section rewritten</h3>
-    <p>Under the text is a list of the chapter&rsquo;s sections. Pick one, optionally say what should change (&ldquo;tighten it&rdquo;, &ldquo;add a concrete example&rdquo;), and it comes back rewritten — in <strong>the same style, fidelity, grounding and language as the rest of your book</strong>, having read the sections either side so it joins up. That last part is why it does not read as a foreign paragraph dropped into your chapter.</p>
+    <p>Open <strong>Rewrite</strong> and pick one of the chapter&rsquo;s sections, optionally say what should change (&ldquo;tighten it&rdquo;, &ldquo;add a concrete example&rdquo;), and it comes back rewritten — in <strong>the same style, fidelity, grounding and language as the rest of your book</strong>, having read the sections either side so it joins up. That last part is why it does not read as a foreign paragraph dropped into your chapter.</p>
     <p><strong>1 credit</strong> per full-section rewrite. It is charged before the model runs and refunded automatically if anything fails, so you never pay for prose you did not receive.</p>
 
     <h3>Proofread the manuscript</h3>
-    <p><strong>Check</strong> reads the chapter you are on. <strong>Check the whole book</strong> reads every chapter and then looks for the problems no single chapter can show you: the same idea given two different names, a term used before it is introduced, a promise made and never kept, two chapters covering the same ground.</p>
-    <p>Findings are listed worst first. Each one quotes the exact words it objects to and includes a concrete proposed replacement. <strong>Apply suggestion</strong> makes the focused AI correction for <strong>0.1 credit</strong>; <strong>Correct manually</strong> opens the matching chapter or section so you can change it yourself for free.</p>
+    <p><strong>Check this chapter</strong> reads the chapter you are on. <strong>Check the whole book</strong> reads every chapter and then looks for the problems no single chapter can show you: the same idea given two different names, a term used before it is introduced, a promise made and never kept, two chapters covering the same ground.</p>
+    <p>Findings are listed worst first. Each one quotes the exact words it objects to and includes a concrete proposed replacement. <strong>Use this</strong> makes the focused AI correction for <strong>0.1 credit</strong>, or change the words yourself for free.</p>
     <div class="alert-tip">💡 <strong>Why some real problems are not reported.</strong> Every finding has to quote your text exactly, and we search for that quote in the chapter before showing it. Anything we cannot find is thrown away — including, occasionally, a genuine problem the model quoted slightly wrong. That is deliberate. A list where every item can be trusted is more useful than a longer list you have to verify yourself, which was the job the check was supposed to do.</div>
     <p>Checking is <strong>free</strong>, however many times you run it. Findings are not saved: a check describes your text at that moment, and your next edit would leave it pointing at sentences that no longer exist.</p>
 
     <h3>Ask for a second opinion</h3>
-    <p>Under the chapter is <strong>Ask about this chapter</strong>. It has read your outline and the chapter you are on, so it can answer questions about direction, pacing, whether a chapter earns its length, or what a weak opening is missing. It will tell you when something is already fine, and it will disagree with you once if it thinks a change would weaken the book.</p>
+    <p>Open <strong>Ask</strong>. It has read your outline and the chapter you are on, so it can answer questions about direction, pacing, whether a chapter earns its length, or what a weak opening is missing. It will tell you when something is already fine, and it will disagree with you once if it thinks a change would weaken the book.</p>
     <p>Ask it for a change to the wording and it comes back as a <strong>proposal</strong>: the full replacement text, which section it would replace, and Accept or Discard. It <strong>never edits your book on its own</strong> — accepting is the same action as saving your own typing, so everything that follows an edit (files marked out of date, narration marked out of step) happens exactly the same way.</p>
     <p>Free, and the conversation is not saved — it belongs to the sitting you are in.</p>
 
@@ -454,7 +465,7 @@ footer { background: var(--bg2); border-top: 0.5mm solid var(--amber); padding: 
 
   <div class="card" id="languages">
     <h2>Publishing in another language</h2>
-    <p>On any finished book, <strong>Edit this book → Publish in another language</strong> creates a full edition in English, French, Spanish, Portuguese, German, Italian, Dutch, Russian, Korean, Arabic, or Simplified or Traditional Chinese. <strong>All of them except Russian and Arabic can also be narrated</strong>, with a male or female voice, so a translated edition can ship as an audiobook like the original — see <a href="#audiobooks">Audiobooks</a>.</p>
+    <p>On any finished book, the <strong>Translation</strong> step creates a full edition in English, French, Spanish, Portuguese, German, Italian, Dutch, Russian, Korean, Arabic, or Simplified or Traditional Chinese. <strong>All of them except Russian and Arabic can also be narrated</strong>, with a male or female voice, so a translated edition can ship as an audiobook like the original — see <a href="#audiobooks">Audiobooks</a>.</p>
 
     <h3>It becomes a separate book</h3>
     <p>Not extra files on the original — <strong>its own book on your dashboard</strong>, because that is what Amazon needs. Every language is its own KDP listing with its own ASIN and its own keywords, so the French edition gets its own cover lettering, its own Amazon description, its own files and its own edit controls. The original is untouched and the two are linked, so you can find one from the other.</p>
@@ -474,14 +485,14 @@ footer { background: var(--bg2); border-top: 0.5mm solid var(--amber); padding: 
   <!-- AUDIOBOOKS -->
   <div class="card" id="audiobooks">
     <h2>Audiobooks</h2>
-    <p><strong>Edit this book → Make an audiobook</strong> narrates a finished book. It runs <em>after</em> your files exist, so the book stays downloadable throughout and a narration problem never affects the ebook you already paid for.</p>
+    <p>The <strong>Audiobook</strong> step narrates a finished book. It runs <em>after</em> your files exist, so the book stays downloadable throughout and a narration problem never affects the ebook you already paid for.</p>
 
     <h3>The voices</h3>
     <ul>
       <li><strong>Standard — male</strong> and <strong>Standard — female</strong> — clear and consistent, and audibly synthetic. English, French, Spanish, Portuguese, German, Italian, Dutch, Chinese, Japanese and Korean. 40 / 80 / 120 audio credits by book length.</li>
       <li><strong>Premium</strong> — natural, expressive narration, with Thalia, Apollo (English) and Celeste (Spanish). <strong>English and Spanish only</strong> — the premium engine publishes no model for the other eight, so a German or Japanese book uses a standard voice. 100 / 200 / 300 audio credits.</li>
     </ul>
-    <p>Both standard voices cover all ten narration languages — English, French, Spanish, Portuguese, German, Italian, Dutch, Chinese, Japanese and Korean — and each one keeps the same narrator sex across every language, so a book published in several languages does not change narrator between editions. <strong>Every language you can publish in can also be narrated</strong>; Chinese, Japanese and Korean are narration-only, for books already written in them.</p>
+    <p>Both standard voices cover all ten narration languages — English, French, Spanish, Portuguese, German, Italian, Dutch, Chinese, Japanese and Korean — and each one keeps the same narrator sex across every language, so a book published in several languages does not change narrator between editions. <strong>Every language you can publish in can also be narrated, except Russian and Arabic.</strong> Japanese is narration only, for books already written in it.</p>
     <div class="alert-info">🎧 Audiobooks are billed from a separate <strong>audio-credit</strong> balance, not from your ebook credits. Writing a book and narrating one cost us wildly different amounts, so keeping the two apart is what lets ebook credits stay cheap. Audio credits come with the <strong>Pro Audio</strong> plan, or can be <strong>bought outright on any plan</strong> — see below.</div>
     <p>Only voices that can actually speak your book's language are offered, and the panel says so rather than quietly showing a shorter list.</p>
     <div class="alert-tip">💡 Premium costs more than the ebook it narrates, and that is not a markup — narrating a commercial book with the premium engine genuinely costs us more than the book earns. Standard costs us a few pence, which is why it is cheap. Try Standard first; if you are selling the audiobook, Premium is worth it.</div>
@@ -578,11 +589,15 @@ footer { background: var(--bg2); border-top: 0.5mm solid var(--amber); padding: 
       <thead><tr><th>Item</th><th>Credits</th></tr></thead>
       <tbody>
         <tr><td>Topic research (per niche, cached free for 14 days)</td><td><strong>5</strong></td></tr>
-        <tr><td>Short lead magnet (~6,000 words, 10-25 pages)</td><td><strong>30</strong></td></tr>
-        <tr><td>Short book (~13,000 words, 25-50 pages)</td><td><strong>60</strong></td></tr>
+        <tr><td>Short lead magnet (~6,000 words, 14-36 pages)</td><td><strong>30</strong></td></tr>
+        <tr><td>Short book (~13,000 words, 36-72 pages)</td><td><strong>60</strong></td></tr>
         <tr><td>Full commercial book (25,000+ words)</td><td><strong>100</strong></td></tr>
         <tr><td>Chapter illustration (per image, optional)</td><td><strong>+1</strong></td></tr>
         <tr><td>Each source beyond the first (multi-source books)</td><td><strong>+8</strong></td></tr>
+        <tr><td>Translation (lead magnet / short book / full book)</td><td><strong>12 / 24 / 40</strong></td></tr>
+        <tr><td>A section rewritten in the editor</td><td><strong>1</strong></td></tr>
+        <tr><td>A proofreading correction</td><td><strong>0.1</strong></td></tr>
+        <tr><td>Quality check, source report, book page and shop listings</td><td><strong>0</strong></td></tr>
       </tbody>
     </table>
     <h3>Plans</h3>
@@ -680,6 +695,31 @@ footer { background: var(--bg2); border-top: 0.5mm solid var(--amber); padding: 
     <div class="alert-info">📦 Before deleting an ebook, TubeBook offers a ZIP archive of all formats plus the cover image.</div>
   </div>
 
+  <!-- SELLING -->
+  <div class="card" id="selling">
+    <h2>Selling and finding readers <span class="pill">New</span></h2>
+    <h3>A page for your book</h3>
+    <p>Open <strong>Book page</strong> in a finished book. You get one public page to share, with the cover, what is inside and a button for every place that sells it. Look at the preview first: nobody else sees the page until you publish it.</p>
+    <p>Choose what readers get for their email address: <strong>the first chapter</strong>, for a book you sell, or <strong>the whole book</strong>, for a free guide. We send them the link by email, so an address counts as confirmed only once its owner has opened that link.</p>
+    <p>Download your list of readers whenever you like, or connect Mailchimp, Kit or Brevo and confirmed readers go there by themselves. Book pages come with every plan. Pro, Pro Audio and BYOK plans can hide “Made with TubeBook”.</p>
+    <div class="alert-tip">💡 The page shows a contact address, because readers give you theirs. In many countries you also need a privacy page once you collect email addresses: add its link in the same form.</div>
+    <h3>Before you publish on Amazon</h3>
+    <p>The <strong>Amazon KDP</strong> step has the files and the texts to upload, and a short checklist filled in for your book: whether the title fits, which print settings match the file, and how to answer Amazon’s question about AI.</p>
+    <h3>What one copy earns you</h3>
+    <p>In the same step, enter a price and see what Amazon pays you for each ebook and each paperback, after delivery, printing and the tax in the price. It covers the Amazon stores of the US, the UK, Germany, France, Spain, Italy and Canada, and tells you when a price is too low for Amazon to accept. The figures follow Amazon’s published rates; Amazon’s own calculator has the last word.</p>
+    <h3>Etsy, Gumroad and Shopify</h3>
+    <p><strong>Other shops</strong> writes a listing for each of them, with the title, the description and the tags or search texts that shop asks for. It also shows the files to upload and how to put them there.</p>
+  </div>
+
+  <!-- CLIENTS -->
+  <div class="card" id="clients">
+    <h2>Clients and invitations <span class="pill">New</span></h2>
+    <h3>Clients and pen names</h3>
+    <p>Open <strong>Clients and pen names</strong> in the account menu to make books for somebody else, or under another name. Each entry has its own author name, biography, logo, contact page and offer, and yours stay out of those books. When you create a book, you say whose it is. Pro, Pro Audio and BYOK plans hold 3 entries.</p>
+    <h3>Inviting someone</h3>
+    <p><strong>Invite someone</strong>, in the same menu, gives you a link of your own. When a person who came through it pays for the first time, you get <strong>50 credits</strong> and they get <strong>20 on top</strong>. It works for accounts created within 30 days of opening the link in the same browser, once for each person. These credits never expire.</p>
+  </div>
+
   <!-- PUBLISHING RISK -->
   <div class="card" id="publishing-risk">
     <h2>The publishing-risk check</h2>
@@ -716,12 +756,12 @@ footer { background: var(--bg2); border-top: 0.5mm solid var(--amber); padding: 
     <p>YouTube transcripts come from a shared monthly allowance. When there is not enough left for the videos in your book, TubeBook <strong>refuses before charging you</strong> and tells you how many remain and when the allowance resets — rather than building the book from whichever sources happened to fit and billing you for it. Non-YouTube sources are unaffected, so a book from documents, articles or pasted text still runs.</p>
 
     <h3>My chapter illustrations don't suit the book</h3>
-    <p>Open <strong>Edit this book → Review chapter illustrations</strong>: untick any that miss, or draw new options for that one chapter. Write an <a href="#artwork">art brief</a> first if you want a particular style, then draw. Nothing is rebuilt until you save.</p>
+    <p>Open <strong>Chapter pictures</strong> in the <strong>Cover</strong> step: untick any that miss, or draw new options for that one chapter. Write an <a href="#artwork">art brief</a> first if you want a particular style, then draw. Nothing is rebuilt until you save.</p>
 
     <h3>Generation seems stuck</h3>
     <p>Generations resume automatically if a step is interrupted — no action needed. Most ebooks complete within a few minutes; long commercial ebooks with images can take longer.</p>
     <h3>YouTube URL won't ingest</h3>
-    <p>Make sure the video is public and has captions (auto or manual). Private, age-restricted, or live videos cannot be processed.</p>
+    <p>The video has to be public, and not live. If it has no captions, TubeBook listens to the video itself, which takes longer. Unlisted videos need captions. Private and age-restricted videos cannot be read: paste the transcript as text instead.</p>
     <h3>I don't see my ebook</h3>
     <p>Open <strong>Dashboard</strong>. Your ebooks stay there <strong>until you delete them</strong>, with every file and any audiobook narration. Come back whenever you like to download them again. Deleting a book also deletes its files for good, so save a copy first. If an older book says its files were deleted, press <strong>Restore files</strong> to rebuild them for free.</p>
     <h3>Download link expired</h3>

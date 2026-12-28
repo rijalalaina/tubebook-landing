@@ -118,6 +118,7 @@ footer { background: var(--bg2); border-top: 0.5mm solid var(--amber); padding: 
     .footer-note { max-width: 780px; margin: 1.25rem auto 0; font-size: 0.78rem; line-height: 1.6; color: var(--muted); text-align: center; }
     .footer-note strong { color: var(--muted2); font-weight: 600; }
 
+html{scroll-padding-top:6.5rem;}
 </style>
 <!-- i18n:begin -->
 <link rel="alternate" hreflang="en" href="https://tubebook.org/help" />
@@ -174,6 +175,8 @@ footer { background: var(--bg2); border-top: 0.5mm solid var(--amber); padding: 
     <a href="#byok">Utilisez votre propre clé</a>
     <a href="#ai-agents">Claude, ChatGPT &amp; agents IA</a>
     <a href="#exports">Exports &amp; formats</a>
+    <a href="#selling">Vendre et trouver des lecteurs</a>
+    <a href="#clients">Clients et invitations</a>
     <a href="#publishing-risk">Vérification des risques d'édition</a>
     <a href="#troubleshooting">Vérification des risques de publication</a>
     <a href="#account">Compte &amp; facturation</a>
@@ -193,7 +196,7 @@ footer { background: var(--bg2); border-top: 0.5mm solid var(--amber); padding: 
       </div>
       <div class="step-row">
         <div class="step-n">3</div>
-        <div class="step-body">Ouvrez <strong>Générer</strong>, collez une URL YouTube ou une transcription, choisissez un mode de fidélité et un style d'écriture, puis soumettez.</div>
+        <div class="step-body">Appuyez sur <strong>Nouvel ebook</strong>, collez le lien d'une vidéo, vérifiez le titre et choisissez un format. Vous voyez le prix avant d'appuyer sur <strong>Créer mon livre</strong>.</div>
       </div>
       <div class="step-row">
         <div class="step-n">4</div>
@@ -207,8 +210,8 @@ footer { background: var(--bg2); border-top: 0.5mm solid var(--amber); padding: 
     <h2>Générer un ebook</h2>
     <h3>Choisir une longueur</h3>
     <ul>
-      <li><strong>Lead magnet court</strong> — environ 10 à 25 pages imprimées (~6 000 mots, 5 chapitres). Idéal pour les cadeaux de newsletter et les opt-ins. <strong>30 crédits.</strong></li>
-      <li><strong>Livre court</strong> — environ 25 à 50 pages (~13 000 mots, 9 chapitres). Assez long pour atteindre le minimum de 24 pages de KDP, donc vous pouvez le vendre en version imprimée. <strong>60 crédits.</strong></li>
+      <li><strong>Lead magnet court</strong> — environ 14-36 pages imprimées (~6,000 mots, 5 chapitres). Idéal pour les cadeaux de newsletter et les inscriptions. <strong>30 crédits.</strong></li>
+      <li><strong>Livre court</strong> — environ 36-72 pages (~13,000 mots, 9 chapitres). Assez long pour dépasser le minimum de 24 pages d'Amazon KDP en broché, vous pouvez donc le vendre en version imprimée. <strong>60 crédits.</strong></li>
       <li><strong>Livre commercial complet</strong> — long format, 10 à 14 chapitres, plus de 25 000 mots. Structure et style les plus approfondis. <strong>100 crédits.</strong></li>
     </ul>
     <p>La formule gratuite crée des lead magnets. N'importe quel achat — un pack de crédits à 5 $ suffit — débloque le livre court et le livre commercial complet ; ensuite, la longueur n'est limitée que par votre solde de crédits.</p>
@@ -222,9 +225,9 @@ footer { background: var(--bg2); border-top: 0.5mm solid var(--amber); padding: 
     <h3>Styles d'écriture</h3>
     <p>Choisissez parmi Professionnel, Conversationnel, Narratif, Académique, Inspirant ou Stoïque avant de lancer la génération.</p>
     <h3>Sources</h3>
-    <p>Sur la page de génération, vous choisissez d'abord <strong>Une source</strong> ou <strong>Plusieurs sources</strong>.</p>
-    <p><strong>Une source</strong> est le flux classique — une seule URL YouTube, ou une transcription que vous collez.</p>
-    <p><strong>Plusieurs sources</strong> vous permet de combiner tout un ensemble de recherche en un seul livre. Ajoutez autant d'entrées que votre plan le permet, dans n'importe quelle combinaison :</p>
+    <p>Dites d'abord de quoi le livre est fait : <strong>Vidéo YouTube</strong>, <strong>Texte collé</strong> ou <strong>Plusieurs sources</strong>.</p>
+    <p>Le lien d'une playlist ou d'une chaîne fonctionne aussi. TubeBook liste ses vidéos, et vous cochez celles que vous voulez dans le livre.</p>
+    <p><strong>Plusieurs sources</strong> réunit tout un ensemble de recherches en un seul livre, jusqu'à 25 entrées dans n'importe quelle combinaison :</p>
     <ul>
       <li><strong>URL YouTube</strong> — TubeBook ingère la vidéo directement et en extrait la transcription.</li>
       <li><strong>Page web</strong> — collez l'URL d'un article ou d'un billet de blog et TubeBook extrait le texte lisible. Les pages payantes et celles qui dépendent de JavaScript ne peuvent pas être lues ; collez plutôt le texte.</li>
@@ -235,6 +238,8 @@ footer { background: var(--bg2); border-top: 0.5mm solid var(--amber); padding: 
     <div class="alert-tip">💡 Un PDF <strong>scanné</strong> — des pages qui sont des photographies de texte, sans rien de sélectionnable — est refusé avec une raison claire plutôt que d'être ingéré comme source vide. Exportez un nouveau PDF à partir du fichier original, ou collez le texte.</div>
     <p>Un document coûte exactement ce que coûte une page web : aucun crédit de transcription YouTube, aucun appel de recherche. L'analyse se fait à l'intérieur de TubeBook.</p>
     <p>Donnez à chaque source une étiquette facultative pour la reconnaître plus tard. Les sources sont numérotées <strong>S1, S2, S3…</strong> dans l'ordre où vous les ajoutez.</p>
+    <h3>C'est vous, dans la vidéo ?</h3>
+    <p>TubeBook vous demande si vous êtes la personne qui parle. Si c'est vous, le livre dit « je » pour ce qui vous est arrivé. Si c'est quelqu'un d'autre, son histoire est racontée à la troisième personne, sous son nom, et jamais comme la vôtre.</p>
     <h3>Comment les livres multi-sources sont écrits</h3>
     <ol>
       <li>TubeBook lit chaque source à tour de rôle et la résume. Vous verrez « Lecture de la source 2 sur 6 » sur le tableau de bord.</li>
@@ -281,12 +286,12 @@ footer { background: var(--bg2); border-top: 0.5mm solid var(--amber); padding: 
   <!-- ARTWORK -->
   <div class="card" id="artwork">
     <h2>Couverture &amp; illustrations</h2>
-    <p>Tout ceci se trouve sous <strong>Modifier ce livre</strong> sur un ebook terminé, et tout suit une règle : <strong>dessiner des images ne reconstruit rien.</strong> Vous dessinez, vous comparez, vous choisissez — et ce n'est qu'ensuite que les fichiers sont reconstruits, une seule fois.</p>
+    <p>Tout se passe à l'étape <strong>Couverture</strong> d'un livre terminé, et tout suit une seule règle : <strong>dessiner des images ne reconstruit rien.</strong> Vous dessinez, vous comparez, vous choisissez — et seulement ensuite les fichiers sont reconstruits, une fois.</p>
 
     <h3>Choisir une couverture</h3>
     <p><strong>Dessiner 3 options</strong> vous donne trois couvertures côte à côte. Elles restent dans une liste de sélection, donc celle que vous aimiez il y a quatre essais est toujours là. Lorsque vous appuyez sur <strong>Utiliser cette couverture</strong>, TubeBook redessine la page de couverture, la couverture Kindle et la couverture souple, puis reconstruit vos fichiers — vos chapitres et illustrations sont intacts.</p>
     <p>Trois options par pression, une par <em>idée</em> plutôt que trois rendus d'une même idée. Si vous appuyez à nouveau, vous obtenez trois nouvelles idées, pas les trois mêmes redessinées.</p>
-    <div class="alert-tip">💡 L'ancien bouton <strong>Régénérer la couverture</strong> existe toujours et fonctionne toujours. Il dessine une image et reconstruit tout immédiatement — plus rapide si vous voulez juste relancer, plus lent si vous voulez un choix.</div>
+    <div class="alert-tip">💡 <strong>Dessiner une nouvelle couverture</strong> est la voie rapide : elle dessine une image et reconstruit vos fichiers tout de suite. Dessinez plutôt des options si vous voulez comparer d'abord.</div>
 
     <h3>Importer votre propre couverture</h3>
     <p>Vous avez une œuvre d'artiste ou une photo qui vous appartient ? <strong>Téléverser la vôtre</strong> l'ajoute directement à la liste de sélection, à côté des options dessinées.</p>
@@ -299,13 +304,14 @@ footer { background: var(--bg2); border-top: 0.5mm solid var(--amber); padding: 
     <div class="alert-tip">💡 Le brief ne peut pas demander de lettrage. L'œuvre est délibérément sans mots — votre vrai titre est composé par-dessus ensuite — donc une demande de titre ou de légende dans l'image s'exprime par l'imagerie à la place. Cela vous évite une couverture avec le titre deux fois, une fois en texte IA brouillon.</div>
 
     <h3>Examen des illustrations de chapitres</h3>
-    <p><strong>Examiner les illustrations des chapitres</strong> affiche chaque chapitre avec ses images. Pour chacune, vous pouvez :</p>
+    <p><strong>Images des chapitres</strong>, dans la même étape, montre chaque chapitre avec ses images. Pour chacune, vous pouvez :</p>
     <ul>
       <li><strong>Décocher celles qui manquent.</strong> Un chapitre peut n'en avoir aucune si vous préférez.</li>
       <li><strong>Dessiner 3 options avec l'IA</strong> pour ce chapitre uniquement — les autres chapitres ne sont pas touchés.</li>
       <li><strong>Photos de stock</strong> recherche sur Unsplash, Pexels et Pixabay en utilisant le sujet du chapitre, tout en évitant les suggestions en double. Les attributions de photographe requises et les liens sont inclus dans le livre exporté, dans la langue du livre.</li>
       <li><strong>Téléverser la vôtre</strong> ajoute une œuvre que vous avez le droit d'utiliser.</li>
       <li><strong>Choisir l'emplacement</strong> pour laisser TubeBook placer l'image automatiquement, la placer après une section particulière, ou après un paragraphe particulier de cette section.</li>
+      <li><strong>Changer la légende.</strong> Elle est écrite à partir de ce que montre l'image, et vous pouvez y mettre vos propres mots.</li>
     </ul>
     <p>Un redessin conserve le même sujet et déplace la caméra — plus large, plus proche, plus bas, plus serré sur les mains — parce que vous avez contesté l'image, pas le sujet du chapitre.</p>
     <p>Les sélections sont enregistrées au fur et à mesure. Rien n'atteint vos fichiers tant que vous n'appuyez pas sur <strong>Enregistrer et reconstruire les fichiers</strong>, donc une seule reconstruction couvre toute une passe de révision, quel que soit le nombre de chapitres ajustés.</p>
@@ -325,12 +331,16 @@ footer { background: var(--bg2); border-top: 0.5mm solid var(--amber); padding: 
     <p><strong>TubeBook ne cherche jamais sur le web pendant la rédaction de votre livre.</strong> Il n'y a pas d'étape de récupération, pas de recherche en direct, rien ajouté depuis Internet une fois la génération commencée. Mais ce n'est pas la même promesse que « uniquement vos sources » : un grand modèle d'IA possède une énorme quantité de connaissances sur le sujet, et s'il n'est pas contraint, il fournira volontiers une statistique, une date ou un contexte que vous n'avez jamais fournis. Vous choisissez donc :</p>
     <ul>
       <li><strong>Mes sources uniquement</strong> <em>(par défaut)</em> — chaque fait, chiffre, nom et citation doit provenir du matériel que vous avez fourni, et tout exemple inventé le dit d'emblée en commençant par « Imaginez… ». Si le modèle connaît quelque chose de pertinent que vos sources ne contiennent pas, il est omis. La profondeur vient d'un travail plus poussé sur votre matériel, pas de l'importation de nouveau matériel.</li>
-      <li><strong>Sources + connaissances de l'IA</strong> — vos sources restent la colonne vertébrale, et l'IA peut ajouter des connaissances bien établies là où cela aide vraiment. Les livres construits ainsi sont signalés sur votre tableau de bord pour que vous puissiez les repérer plus tard.</li>
+      <li><strong>Mes sources et les connaissances de l'IA</strong> — vos sources restent la colonne vertébrale, et l'IA peut ajouter un contexte bien établi là où cela aide vraiment. Les livres construits ainsi portent un badge sur votre tableau de bord pour que vous les repériez plus tard.</li>
     </ul>
-    <p><strong>Aucun réglage ne peut inventer de preuves.</strong> Dans les deux cas, il est interdit au modèle d'inventer des statistiques, des études, des citations ou des citations, et d'attribuer quoi que ce soit à une personne ou une organisation nommée que vos sources ne mentionnent pas. « Sources + connaissances de l'IA » signifie <em>ajouter du contexte</em>, jamais <em>ajouter des preuves</em>.</p>
+    <p><strong>Aucun des deux réglages ne peut inventer de preuve.</strong> Dans les deux cas, le modèle a interdiction d'inventer des statistiques, des études, des citations ou des propos, et d'attribuer quoi que ce soit à une personne ou une organisation nommée que vos sources ne mentionnent pas. « Mes sources et les connaissances de l'IA » veut dire <em>ajouter du contexte</em>, jamais <em>ajouter des preuves</em>.</p>
     <div class="alert-tip">💡 Pourquoi <em>Mes sources uniquement</em> est le réglage par défaut : c'est le seul que vous pouvez vraiment garantir. Chaque fait du livre remonte à quelque chose que vous avez choisi. Si vous passez à l'autre, vérifiez tout ce que vous ne pouvez pas retracer à une source avant de publier.</div>
     <p>Combinez <strong>Mes sources uniquement</strong> avec <strong>Haute fidélité</strong> et vous obtenez un véritable mode « restructurer mon propre manuscrit » — votre matériel est la seule chose autorisée.</p>
     <p>Une nuance qui vaut la peine d'être mentionnée, car les deux réglages semblent se heurter : en <strong>Basse fidélité</strong> avec <em>Mes sources uniquement</em>, l'IA écrit une prose originale et des illustrations originales de vos points, mais elle ne peut pas inventer de faits pour les remplir. Un chiffre inventé est inventé, qu'il ait remplacé un vrai ou non.</p>
+
+    <h3>Vérifiez d'où vient chaque fait <span class="pill">Nouveau</span></h3>
+    <p>À l'étape <strong>Contrôle qualité</strong> de votre livre, appuyez sur <strong>Ouvrir le rapport des sources</strong>. Pour chaque fait, chiffre et conseil, il montre les mots de vos sources qui le disent, avec la minute de la vidéo. Cliquez sur la minute et la vidéo reprend à cet endroit.</p>
+    <p>Ce que vos sources ne disent pas est signalé, pour que vous puissiez le vérifier ou le retirer avant de publier. Imprimez le rapport, ou appuyez sur <strong>Ajouter au livre</strong> pour terminer le livre par une page de ses sources. Tout cela est gratuit.</p>
   </div>
 
   <!-- BOOK PARTS -->
@@ -349,7 +359,7 @@ footer { background: var(--bg2); border-top: 0.5mm solid var(--amber); padding: 
     <div class="alert-tip">💡 Si vous avez déjà vu un chapitre avec un titre « Points clés » et rien en dessous, c'est corrigé : tout titre sans contenu est désormais supprimé des fichiers, quel que soit son libellé.</div>
 
     <h3>Changer d'avis plus tard</h3>
-    <p>Sur tout livre terminé, utilisez <strong>Modifier le contenu de ce livre</strong> pour ajuster la sélection et régénérer les fichiers. C'est <strong>gratuit et ne coûte aucun crédit</strong> — ces parties sont assemblées lors de la génération des fichiers, donc rien n'est réécrit.</p>
+    <p>Sur n'importe quel livre terminé, ouvrez <strong>Pages à inclure</strong> à l'étape <strong>Couverture</strong> pour ajuster la sélection et reconstruire les fichiers. C'est <strong>gratuit et ne coûte aucun crédit</strong> — ces parties sont assemblées au moment de la construction des fichiers, rien n'est donc réécrit.</p>
 
     <h3>La page de copyright</h3>
     <p>Remplissez autant ou aussi peu que vous voulez : nom de plume, éditeur ou maison d'édition, ville et pays, édition, designer de couverture, designer d'intérieur, et pays d'impression. <strong>Tout champ laissé vide est entièrement omis</strong> — aucun « [Nom de l'éditeur] » ne s'imprimera jamais dans votre livre.</p>
@@ -362,7 +372,7 @@ footer { background: var(--bg2); border-top: 0.5mm solid var(--amber); padding: 
 
     <h3>Codes QR</h3>
     <p>Vous pouvez ajouter un code QR à la page À propos de l'auteur, pointant vers votre site web, votre page livre Amazon, ou ailleurs. Il est imprimé <strong>uniquement dans le livre broché</strong> — dans une édition Kindle ou EPUB, le lecteur tape sur un lien à la place, donc il ne ferait que prendre de la place.</p>
-    <p><strong>Une chose à savoir sur Amazon.</strong> KDP's <a href="https://kdp.amazon.com/en_US/help/topic/GQ6JQ7FM6C72HE4X" target="_blank" rel="noopener">directives sur les hyperliens</a> de KDP interdisent les « liens vers des formulaires web qui demandent des informations aux clients » dans un livre — ce qui est exactement ce qu'est une page d'opt-in par e-mail ou une page de destination d'aimant à prospects. Les liens vers Amazon lui-même sont autorisés, et les liens vers d'autres livres de votre série sont explicitement permis. Un code QR est une image plutôt qu'un lien, donc il n'est pas couvert par cette règle en tant que telle, mais Amazon se réserve le droit de supprimer les liens à sa discrétion. TubeBook vous avertit lorsqu'une cible de QR ressemble à une page d'inscription, et l'imprime quand même si vous la gardez — c'est votre livre.</p>
+    <p><strong>Une chose à savoir sur Amazon.</strong> KDP's <a href="https://kdp.amazon.com/en_US/help/topic/GQ6JQ7FM6C72HE4X" target="_blank" rel="noopener">directives sur les hyperliens</a> de KDP interdisent les « liens vers des formulaires web qui demandent des informations aux clients » dans un livre — ce qui est exactement ce qu'est une page d'opt-in par e-mail ou une page de destination d'lead magnet. Les liens vers Amazon lui-même sont autorisés, et les liens vers d'autres livres de votre série sont explicitement permis. Un code QR est une image plutôt qu'un lien, donc il n'est pas couvert par cette règle en tant que telle, mais Amazon se réserve le droit de supprimer les liens à sa discrétion. TubeBook vous avertit lorsqu'une cible de QR ressemble à une page d'inscription, et l'imprime quand même si vous la gardez — c'est votre livre.</p>
   </div>
 
   <!-- TITLE -->
@@ -372,7 +382,7 @@ footer { background: var(--bg2); border-top: 0.5mm solid var(--amber); padding: 
     <p>KDP autorise <strong>200 caractères pour le titre et le sous-titre combinés</strong>, espaces et ponctuation inclus. Au-delà, Amazon rejette la fiche. TubeBook les compte pour vous partout où ils peuvent être modifiés, et vous avertit avant d'être au-dessus plutôt qu'après.</p>
 
     <h3>Les modifier après la construction du livre</h3>
-    <p>Sous <strong>Modifier ce livre</strong>, vous pouvez réécrire le titre, le sous-titre et le nom de l'auteur sur un ebook terminé et régénérer. C'est <strong>gratuit</strong>. L'illustration de couverture est conservée — seul le lettrage par-dessus est redessiné — et la description Amazon et les mots-clés sont réécrits pour correspondre au nouveau titre.</p>
+    <p>Ouvrez <strong>Titre et auteur</strong> à l'étape <strong>Couverture</strong> pour réécrire le titre, le sous-titre et le nom de l'auteur sur un ebook terminé, puis reconstruire. C'est <strong>gratuit</strong>. L'illustration de la couverture est conservée — seul le texte par-dessus est redessiné — et la description et les mots-clés Amazon sont réécrits pour correspondre au nouveau titre.</p>
 
     <h3>Suggestions de titres par IA</h3>
     <p><strong>Suggérer des titres SEO</strong> propose des alternatives rédigées en fonction des chapitres réels de votre livre et, si le livre provient de <em>Trouver un sujet</em>, des expressions réellement recherchées par les lecteurs. Chaque suggestion affiche son nombre de caractères par rapport à la limite de 200. Cliquer sur l'une remplit les champs ; rien n'est enregistré tant que vous n'appuyez pas sur Enregistrer, donc les essayer ne coûte rien.</p>
@@ -416,24 +426,25 @@ footer { background: var(--bg2); border-top: 0.5mm solid var(--amber); padding: 
 
   <div class="card" id="editing">
     <h2>Édition &amp; relecture</h2>
-    <p>Sur tout livre terminé, <strong>Modifier le texte</strong> ouvre l'éditeur : vos chapitres à gauche, le texte de l'un d'eux à côté. Un livre terminé n'est pas un livre figé.</p>
+    <p>Appuyez sur <strong>Modifier le texte</strong> à l'étape <strong>Brouillon</strong> pour ouvrir l'éditeur : vos chapitres à gauche, le texte au milieu et les outils à côté. Un livre terminé n'est pas un livre figé.</p>
 
     <h3>Modifiez vous-même n'importe quoi</h3>
-    <p>Modifiez un chapitre et appuyez sur Enregistrer. C'est gratuit et illimité — taper n'est pas un service que nous facturons.</p>
+    <p>Cliquez dans un chapitre et tapez. L'enregistrement est automatique, et <strong>Aperçu</strong> montre le résultat à côté du texte. C'est gratuit et illimité — taper n'est pas un service que nous facturons.</p>
+    <p><strong>Versions</strong> garde le texte d'avant chaque modification, les 30 dernières pour chaque chapitre. Pour revenir en arrière, ouvrez-en une et appuyez sur <strong>Reprendre ce texte</strong>. Ce qu'elle remplace est conservé aussi.</p>
     <div class="alert-info">📄 <strong>Vos fichiers continuent de fonctionner pendant que vous modifiez.</strong> Les PDF, EPUB, DOCX et PPTX que vous avez déjà restent téléchargeables et conservent la formulation <em>précédente</em> jusqu'à ce que vous cliquiez sur <strong>Régénérer les fichiers</strong>. Nous aurions pu les supprimer dès que vous changiez un mot, mais vous priver de vos téléchargements parce que vous avez corrigé une coquille est pire que de vous dire clairement qu'ils sont en retard d'une version.</div>
 
     <h3>Faire réécrire une section</h3>
-    <p>Sous le texte se trouve une liste des sections du chapitre. Choisissez-en une, dites éventuellement ce qui devrait changer (« resserrer », « ajouter un exemple concret »), et elle revient réécrite — dans <strong>le même style, la même fidélité, le même ancrage et la même langue que le reste de votre livre</strong>, après avoir lu les sections adjacentes pour assurer la continuité. C'est pour cela que cela ne ressemble pas à un paragraphe étranger inséré dans votre chapitre.</p>
+    <p>Ouvrez <strong>Réécrire</strong> et choisissez une section du chapitre, dites éventuellement ce qui doit changer (« resserre », « ajoute un exemple concret »), et elle revient réécrite — <strong>dans le même style, avec la même fidélité, le même ancrage et la même langue que le reste de votre livre</strong>, après avoir lu les sections voisines pour que l'ensemble s'enchaîne. C'est pour cela qu'elle ne donne pas l'impression d'un paragraphe étranger lâché dans votre chapitre.</p>
     <p><strong>1 crédit</strong> par réécriture complète de section. Il est débité avant que le modèle ne s'exécute et remboursé automatiquement en cas d'échec, afin que vous ne payiez jamais pour une prose que vous n'avez pas reçue.</p>
 
     <h3>Relire le manuscrit</h3>
-    <p><strong>Vérifier</strong> lit le chapitre en cours. <strong>Vérifier tout le livre</strong> lit chaque chapitre puis recherche les problèmes qu'aucun chapitre seul ne peut révéler : la même idée désignée par deux noms différents, un terme utilisé avant d'être introduit, une promesse faite et jamais tenue, deux chapitres couvrant le même terrain.</p>
-    <p>Les résultats sont classés du plus grave au moins grave. Chacun cite les mots exacts auxquels il s'oppose et inclut une proposition de remplacement concrète. <strong>Appliquer la suggestion</strong> effectue la correction IA ciblée pour <strong>0,1 crédit</strong> ; <strong>Corriger manuellement</strong> ouvre le chapitre ou la section correspondant pour que vous puissiez le modifier vous-même gratuitement.</p>
+    <p><strong>Vérifier ce chapitre</strong> lit le chapitre en cours. <strong>Vérifier tout le livre</strong> lit chaque chapitre, puis cherche les problèmes qu'aucun chapitre seul ne peut montrer : la même idée appelée de deux noms différents, un terme employé avant d'être introduit, une promesse faite et jamais tenue, deux chapitres qui couvrent le même terrain.</p>
+    <p>Les remarques sont classées de la plus grave à la moins grave. Chacune cite les mots exacts qu'elle conteste et propose un remplacement concret. <strong>Appliquer</strong> lance la correction ciblée par IA pour <strong>0.1 crédit</strong>, ou modifiez les mots vous-même gratuitement.</p>
     <div class="alert-tip">💡 <strong>Pourquoi certains problèmes réels ne sont pas signalés.</strong> Chaque constat doit citer votre texte exactement, et nous recherchons cette citation dans le chapitre avant de l'afficher. Tout ce que nous ne trouvons pas est jeté — y compris, parfois, un vrai problème que le modèle a cité légèrement de travers. C'est délibéré. Une liste où chaque élément est fiable est plus utile qu'une liste plus longue que vous devez vérifier vous-même, ce qui était le travail de la vérification.</div>
     <p>La vérification est <strong>gratuite</strong>, quel que soit le nombre de fois où vous l'exécutez. Les constats ne sont pas enregistrés : une vérification décrit votre texte à un moment donné, et votre prochaine modification les laisserait pointer vers des phrases qui n'existent plus.</p>
 
     <h3>Demander un second avis</h3>
-    <p>Sous le chapitre se trouve <strong>Interroger ce chapitre</strong>. Il a lu votre plan et le chapitre en cours, il peut donc répondre à des questions sur la direction, le rythme, si un chapitre mérite sa longueur, ou ce qui manque à une ouverture faible. Il vous dira quand quelque chose est déjà bien, et il vous contredira une fois s'il pense qu'un changement affaiblirait le livre.</p>
+    <p>Ouvrez <strong>Demander</strong>. Il a lu votre plan et le chapitre en cours, il peut donc répondre à vos questions sur la direction, le rythme, la longueur justifiée d'un chapitre ou ce qui manque à une ouverture faible. Il vous dira quand quelque chose va déjà bien, et il vous contredira une fois s'il pense qu'un changement affaiblirait le livre.</p>
     <p>Demandez-lui une modification de formulation et il revient avec une <strong>proposition</strong> : le texte de remplacement complet, la section qu'il remplacerait, et Accepter ou Refuser. Il <strong>ne modifie jamais votre livre de lui-même</strong> — accepter est la même action que d'enregistrer votre propre saisie, donc tout ce qui suit une modification (fichiers marqués comme obsolètes, narration marquée comme désynchronisée) se produit exactement de la même manière.</p>
     <p>Gratuit, et la conversation n'est pas enregistrée — elle appartient à la session en cours.</p>
 
@@ -454,7 +465,7 @@ footer { background: var(--bg2); border-top: 0.5mm solid var(--amber); padding: 
 
   <div class="card" id="languages">
     <h2>Publier dans une autre langue</h2>
-    <p>Sur tout livre terminé, <strong>Modifier ce livre → Publier dans une autre langue</strong> crée une édition complète en anglais, français, espagnol, portugais, allemand, italien, néerlandais, russe, coréen, arabe, chinois simplifié ou chinois traditionnel. <strong>Toutes sauf le russe et l'arabe peuvent aussi être narrées</strong>, avec une voix masculine ou féminine, de sorte qu'une édition traduite peut être publiée comme livre audio comme l'original — voir <a href="#audiobooks">Livres audio</a>.</p>
+    <p>Sur n'importe quel livre terminé, l'étape <strong>Traduction</strong> crée une édition complète en anglais, français, espagnol, portugais, allemand, italien, néerlandais, russe, coréen, arabe, ou chinois simplifié ou traditionnel. <strong>Toutes, sauf le russe et l'arabe, peuvent aussi être narrées</strong>, avec une voix masculine ou féminine, pour qu'une édition traduite sorte en livre audio comme l'original — voir <a href="#audiobooks">Livres audio</a>.</p>
 
     <h3>Cela devient un livre séparé</h3>
     <p>Pas des fichiers supplémentaires sur l'original — <strong>son propre livre sur votre tableau de bord</strong>, car c'est ce dont Amazon a besoin. Chaque langue est sa propre fiche KDP avec son propre ASIN et ses propres mots-clés, donc l'édition française a son propre lettrage de couverture, sa propre description Amazon, ses propres fichiers et ses propres contrôles de modification. L'original n'est pas touché et les deux sont liés, afin que vous puissiez trouver l'un à partir de l'autre.</p>
@@ -474,14 +485,14 @@ footer { background: var(--bg2); border-top: 0.5mm solid var(--amber); padding: 
   <!-- AUDIOBOOKS -->
   <div class="card" id="audiobooks">
     <h2>Livres audio</h2>
-    <p><strong>Modifier ce livre → Créer un livre audio</strong> narre un livre terminé. Il s'exécute <em>après</em> que vos fichiers existent, donc le livre reste téléchargeable tout au long et un problème de narration n'affecte jamais l'ebook que vous avez déjà payé.</p>
+    <p>L'étape <strong>Livre audio</strong> narre un livre terminé. Elle intervient <em>après</em> la création de vos fichiers, le livre reste donc téléchargeable tout du long et un problème de narration n'affecte jamais l'ebook que vous avez déjà payé.</p>
 
     <h3>Les voix</h3>
     <ul>
       <li><strong>Standard — masculin</strong> et <strong>Standard — féminin</strong> — clairs et cohérents, et audiblement synthétiques. Anglais, français, espagnol, portugais, allemand, italien, néerlandais, chinois, japonais et coréen. 40 / 80 / 120 crédits audio selon la longueur du livre.</li>
       <li><strong>Premium</strong> — narration naturelle et expressive, avec Thalia, Apollo (anglais) et Celeste (espagnol). <strong>Anglais et espagnol uniquement</strong> — le moteur premium ne publie aucun modèle pour les huit autres, donc un livre allemand ou japonais utilise une voix standard. 100 / 200 / 300 crédits audio.</li>
     </ul>
-    <p>Les deux voix standard couvrent les dix langues de narration — anglais, français, espagnol, portugais, allemand, italien, néerlandais, chinois, japonais et coréen — et chacune garde le même sexe de narrateur dans toutes les langues, de sorte qu'un livre publié dans plusieurs langues ne change pas de narrateur entre les éditions. <strong>Chaque langue dans laquelle vous pouvez publier peut également être narrée</strong> ; le chinois, le japonais et le coréen sont réservés à la narration, pour les livres déjà écrits dans ces langues.</p>
+    <p>Les deux voix standard couvrent les dix langues de narration — anglais, français, espagnol, portugais, allemand, italien, néerlandais, chinois, japonais et coréen — et chacune garde le même sexe de narrateur dans toutes les langues : un livre publié en plusieurs langues ne change donc pas de narrateur d'une édition à l'autre. <strong>Toute langue dans laquelle vous pouvez publier peut aussi être narrée, sauf le russe et l'arabe.</strong> Le japonais sert uniquement à la narration, pour les livres déjà écrits dans cette langue.</p>
     <div class="alert-info">🎧 Les livres audio sont facturés sur un solde séparé de <strong>crédits audio</strong>, et non sur vos crédits ebook. Écrire un livre et le narrer nous coûtent des montants très différents, donc les séparer permet de garder les crédits ebook bon marché. Les crédits audio sont inclus dans le plan <strong>Pro Audio</strong>, ou peuvent être <strong>achetés directement sur n'importe quel plan</strong> — voir ci-dessous.</div>
     <p>Seules les voix capables de parler la langue de votre livre sont proposées, et le panneau le dit au lieu de simplement afficher une liste plus courte.</p>
     <div class="alert-tip">💡 Premium coûte plus cher que l'ebook qu'il narre, et ce n'est pas une majoration — narrer un livre commercial avec le moteur premium nous coûte réellement plus que ce que le livre rapporte. Standard nous coûte quelques centimes, c'est pourquoi c'est bon marché. Essayez Standard d'abord ; si vous vendez l'audiobook, Premium en vaut la peine.</div>
@@ -578,11 +589,15 @@ footer { background: var(--bg2); border-top: 0.5mm solid var(--amber); padding: 
       <thead><tr><th>Élément</th><th>Crédits</th></tr></thead>
       <tbody>
         <tr><td>Recherche de sujet (par niche, mis en cache gratuitement pendant 14 jours)</td><td><strong>5</strong></td></tr>
-        <tr><td>Aimant à prospects court (~6 000 mots, 10-25 pages)</td><td><strong>30</strong></td></tr>
-        <tr><td>Livre court (~13 000 mots, 25-50 pages)</td><td><strong>60</strong></td></tr>
+        <tr><td>Lead magnet court (~6,000 mots, 14-36 pages)</td><td><strong>30</strong></td></tr>
+        <tr><td>Livre court (~13,000 mots, 36-72 pages)</td><td><strong>60</strong></td></tr>
         <tr><td>Livre commercial complet (25 000+ mots)</td><td><strong>100</strong></td></tr>
         <tr><td>Illustration de chapitre (par image, facultatif)</td><td><strong>+1</strong></td></tr>
         <tr><td>Chaque source au-delà de la première (livres multi-sources)</td><td><strong>+8</strong></td></tr>
+        <tr><td>Traduction (lead magnet / livre court / livre complet)</td><td><strong>12 / 24 / 40</strong></td></tr>
+        <tr><td>Une section réécrite dans l'éditeur</td><td><strong>1</strong></td></tr>
+        <tr><td>Une correction de relecture</td><td><strong>0.1</strong></td></tr>
+        <tr><td>Contrôle qualité, rapport des sources, page du livre et fiches boutique</td><td><strong>0</strong></td></tr>
       </tbody>
     </table>
     <h3>Forfaits</h3>
@@ -680,6 +695,31 @@ footer { background: var(--bg2); border-top: 0.5mm solid var(--amber); padding: 
     <div class="alert-info">📦 Avant de supprimer un ebook, TubeBook propose une archive ZIP de tous les formats plus l'image de couverture.</div>
   </div>
 
+  <!-- SELLING -->
+  <div class="card" id="selling">
+    <h2>Vendre et trouver des lecteurs <span class="pill">Nouveau</span></h2>
+    <h3>Une page pour votre livre</h3>
+    <p>Ouvrez <strong>Page du livre</strong> dans un livre terminé. Vous obtenez une page publique à partager, avec la couverture, le contenu et un bouton pour chaque point de vente. Regardez d'abord l'aperçu : personne d'autre ne voit la page tant que vous ne l'avez pas publiée.</p>
+    <p>Choisissez ce que les lecteurs reçoivent en échange de leur adresse e-mail : <strong>le premier chapitre</strong>, pour un livre que vous vendez, ou <strong>le livre entier</strong>, pour un guide gratuit. Nous leur envoyons le lien par e-mail : une adresse n'est donc confirmée qu'une fois que son propriétaire a ouvert ce lien.</p>
+    <p>Téléchargez votre liste de lecteurs quand vous voulez, ou connectez Mailchimp, Kit ou Brevo pour que les lecteurs confirmés y arrivent tout seuls. Les pages du livre sont incluses dans toutes les formules. Les formules Pro, Pro Audio et BYOK permettent de masquer « Créé avec TubeBook ».</p>
+    <div class="alert-tip">💡 La page affiche une adresse de contact, puisque les lecteurs vous donnent la leur. Dans de nombreux pays, il vous faut aussi une page de confidentialité dès que vous collectez des adresses e-mail : ajoutez son lien dans le même formulaire.</div>
+    <h3>Avant de publier sur Amazon</h3>
+    <p>L'étape <strong>Amazon KDP</strong> contient les fichiers et les textes à téléverser, ainsi qu'une courte liste de contrôle remplie pour votre livre : si le titre passe, quels réglages d'impression correspondent au fichier et comment répondre à la question d'Amazon sur l'IA.</p>
+    <h3>Ce que vous rapporte un exemplaire</h3>
+    <p>Dans la même étape, saisissez un prix et voyez ce qu'Amazon vous verse pour chaque ebook et chaque broché, une fois déduites la livraison, l'impression et la taxe comprise dans le prix. Cela couvre les boutiques Amazon des États-Unis, du Royaume-Uni, d'Allemagne, de France, d'Espagne, d'Italie et du Canada, et vous prévient quand un prix est trop bas pour qu'Amazon l'accepte. Les chiffres suivent les tarifs publiés par Amazon ; son propre calculateur a le dernier mot.</p>
+    <h3>Etsy, Gumroad et Shopify</h3>
+    <p><strong>Autres boutiques</strong> rédige une fiche pour chacune, avec le titre, la description et les tags ou textes de recherche que la boutique demande. Elle indique aussi les fichiers à téléverser et comment les mettre en ligne.</p>
+  </div>
+
+  <!-- CLIENTS -->
+  <div class="card" id="clients">
+    <h2>Clients et invitations <span class="pill">Nouveau</span></h2>
+    <h3>Clients et noms de plume</h3>
+    <p>Ouvrez <strong>Clients et noms de plume</strong> dans le menu du compte pour créer des livres pour quelqu'un d'autre, ou sous un autre nom. Chaque entrée a son propre nom d'auteur, sa biographie, son logo, sa page de contact et son offre, et les vôtres restent hors de ces livres. Quand vous créez un livre, vous indiquez à qui il appartient. Les formules Pro, Pro Audio et BYOK en comptent 3.</p>
+    <h3>Inviter quelqu'un</h3>
+    <p><strong>Inviter quelqu'un</strong>, dans le même menu, vous donne un lien personnel. Quand une personne arrivée par ce lien paie pour la première fois, vous recevez <strong>50 crédits</strong> et elle en reçoit <strong>20 de plus</strong>. Cela vaut pour les comptes créés dans les 30 jours suivant l'ouverture du lien dans le même navigateur, une fois par personne. Ces crédits n'expirent jamais.</p>
+  </div>
+
   <!-- PUBLISHING RISK -->
   <div class="card" id="publishing-risk">
     <h2>Le contrôle des risques de publication</h2>
@@ -716,12 +756,12 @@ footer { background: var(--bg2); border-top: 0.5mm solid var(--amber); padding: 
     <p>Les transcriptions YouTube proviennent d'une allocation mensuelle partagée. Lorsqu'il n'en reste pas assez pour les vidéos de votre livre, TubeBook <strong>refuse avant de vous facturer</strong> et vous indique combien il en reste et quand l'allocation est réinitialisée — plutôt que de construire le livre à partir des sources qui ont pu tenir et de vous le facturer. Les sources non-YouTube ne sont pas affectées, donc un livre à partir de documents, d'articles ou de texte collé fonctionne toujours.</p>
 
     <h3>Mes illustrations de chapitre ne conviennent pas au livre</h3>
-    <p>Ouvrez <strong>Modifier ce livre → Réviser les illustrations des chapitres</strong> : décochez celles qui manquent, ou générez de nouvelles options pour ce chapitre. Écrivez un <a href="#artwork">brief artistique</a> d'abord si vous voulez un style particulier, puis générez. Rien n'est reconstruit tant que vous n'avez pas enregistré.</p>
+    <p>Ouvrez <strong>Images des chapitres</strong> à l'étape <strong>Couverture</strong> : décochez celles qui ne conviennent pas, ou générez de nouvelles options pour ce chapitre. Rédigez un <a href="#artwork">brief artistique</a> d'abord si vous voulez un style particulier, puis générez. Rien n'est reconstruit tant que vous n'avez pas enregistré.</p>
 
     <h3>La génération semble bloquée</h3>
     <p>Les générations reprennent automatiquement si une étape est interrompue — aucune action requise. La plupart des ebooks se terminent en quelques minutes ; les longs ebooks commerciaux avec images peuvent prendre plus de temps.</p>
     <h3>L'URL YouTube ne s'ingère pas</h3>
-    <p>Assurez-vous que la vidéo est publique et qu'elle a des sous-titres (auto ou manuels). Les vidéos privées, restreintes par âge ou en direct ne peuvent pas être traitées.</p>
+    <p>La vidéo doit être publique et ne pas être en direct. Si elle n'a pas de sous-titres, TubeBook écoute la vidéo elle-même, ce qui prend plus de temps. Les vidéos non répertoriées ont besoin de sous-titres. Les vidéos privées et à accès restreint ne peuvent pas être lues : collez plutôt la transcription en texte.</p>
     <h3>Je ne vois pas mon ebook</h3>
     <p>Ouvrez le <strong>Tableau de bord</strong>. Vos ebooks y restent <strong>jusqu'à ce que vous les supprimiez</strong>, avec tous leurs fichiers et leur narration audio s'il y en a une. Revenez quand vous voulez pour les télécharger à nouveau. Supprimer un livre supprime aussi ses fichiers définitivement : enregistrez d'abord une copie. Si un ancien livre indique que ses fichiers ont été supprimés, appuyez sur <strong>Restaurer les fichiers</strong> pour les reconstruire gratuitement.</p>
     <h3>Lien de téléchargement expiré</h3>

@@ -47,22 +47,28 @@ var PROMO_ENDPOINT = 'https://app.tubebook.org/api/public/promo';
   // discount at checkout; this only announces it, with the same rules:
   // founding prices are never discounted. The last sentence is for people who
   // already subscribe: the offer also counts when they move to a higher plan.
+  //
+  // An offer that needs a code comes as `offer` instead of `sale`, and only when
+  // Admin allows it here ("Show on tubebook.org"). The code is then named next
+  // to every price, and the plan buttons carry it to the checkout.
   var SALE_TEXT = {
-    en: ['{name}: {p}% off all plans', 'Monthly plans: first {m} months. Yearly plans: first year. Until {d}.', 'See prices', '{p}% off your first {m} months', '{p}% off your first year', 'Also when you move to a higher plan.'],
-    fr: ['{name} : -{p} % sur toutes les formules', 'Mensuel : vos {m} premiers mois. Annuel : votre première année. Jusqu’au {d}.', 'Voir les prix', '-{p} % sur vos {m} premiers mois', '-{p} % sur votre première année', 'Aussi en passant à une formule supérieure.'],
-    es: ['{name}: {p} % de descuento en todos los planes', 'Mensual: primeros {m} meses. Anual: primer año. Hasta el {d}.', 'Ver precios', '{p} % de descuento en tus primeros {m} meses', '{p} % de descuento en tu primer año', 'También al pasar a un plan superior.'],
-    pt: ['{name}: {p}% de desconto em todos os planos', 'Mensal: primeiros {m} meses. Anual: primeiro ano. Até {d}.', 'Ver preços', '{p}% de desconto nos primeiros {m} meses', '{p}% de desconto no primeiro ano', 'Também ao mudar para um plano superior.'],
-    de: ['{name}: {p} % Rabatt auf alle Pläne', 'Monatlich: erste {m} Monate. Jährlich: erstes Jahr. Bis {d}.', 'Preise ansehen', '{p} % Rabatt auf Ihre ersten {m} Monate', '{p} % Rabatt auf Ihr erstes Jahr', 'Auch beim Wechsel zu einem höheren Plan.'],
-    ru: ['{name}: скидка {p}% на все планы', 'Ежемесячно: первые {m} мес. Ежегодно: первый год. До {d}.', 'Смотреть цены', 'Скидка {p}% на первые {m} мес.', 'Скидка {p}% на первый год', 'Также при переходе на более высокий план.'],
-    zh: ['{name}：全部方案减 {p}%', '月付：前 {m} 个月。年付：首年。截止 {d}。', '查看价格', '前 {m} 个月减 {p}%', '首年减 {p}%', '升级到更高方案同样适用。'],
-    ar: ['{name}: خصم {p}% على جميع الخطط', 'الشهري: أول {m} أشهر. السنوي: السنة الأولى. حتى {d}.', 'عرض الأسعار', 'خصم {p}% على أول {m} أشهر', 'خصم {p}% على السنة الأولى', 'يسري أيضًا عند الانتقال إلى خطة أعلى.'],
+    en: ['{name}: {p}% off all plans', 'Monthly plans: first {m} months. Yearly plans: first year. Until {d}.', 'See prices', '{p}% off your first {m} months', '{p}% off your first year', 'Also when you move to a higher plan.', ' with the code {c}'],
+    fr: ['{name} : -{p} % sur toutes les formules', 'Mensuel : vos {m} premiers mois. Annuel : votre première année. Jusqu’au {d}.', 'Voir les prix', '-{p} % sur vos {m} premiers mois', '-{p} % sur votre première année', 'Aussi en passant à une formule supérieure.', ' avec le code {c}'],
+    es: ['{name}: {p} % de descuento en todos los planes', 'Mensual: primeros {m} meses. Anual: primer año. Hasta el {d}.', 'Ver precios', '{p} % de descuento en tus primeros {m} meses', '{p} % de descuento en tu primer año', 'También al pasar a un plan superior.', ' con el código {c}'],
+    pt: ['{name}: {p}% de desconto em todos os planos', 'Mensal: primeiros {m} meses. Anual: primeiro ano. Até {d}.', 'Ver preços', '{p}% de desconto nos primeiros {m} meses', '{p}% de desconto no primeiro ano', 'Também ao mudar para um plano superior.', ' com o código {c}'],
+    de: ['{name}: {p} % Rabatt auf alle Pläne', 'Monatlich: erste {m} Monate. Jährlich: erstes Jahr. Bis {d}.', 'Preise ansehen', '{p} % Rabatt auf Ihre ersten {m} Monate', '{p} % Rabatt auf Ihr erstes Jahr', 'Auch beim Wechsel zu einem höheren Plan.', ' mit dem Code {c}'],
+    ru: ['{name}: скидка {p}% на все планы', 'Ежемесячно: первые {m} мес. Ежегодно: первый год. До {d}.', 'Смотреть цены', 'Скидка {p}% на первые {m} мес.', 'Скидка {p}% на первый год', 'Также при переходе на более высокий план.', ' по коду {c}'],
+    zh: ['{name}：全部方案减 {p}%', '月付：前 {m} 个月。年付：首年。截止 {d}。', '查看价格', '前 {m} 个月减 {p}%', '首年减 {p}%', '升级到更高方案同样适用。', '，优惠码 {c}'],
+    ar: ['{name}: خصم {p}% على جميع الخطط', 'الشهري: أول {m} أشهر. السنوي: السنة الأولى. حتى {d}.', 'عرض الأسعار', 'خصم {p}% على أول {m} أشهر', 'خصم {p}% على السنة الأولى', 'يسري أيضًا عند الانتقال إلى خطة أعلى.', ' بالرمز {c}'],
   };
 
   function saleText(i, sale) {
     var lang = (document.documentElement.lang || 'en').slice(0, 2);
     var tpl = (SALE_TEXT[lang] || SALE_TEXT.en)[i];
+    // The code follows "all plans" and the note under each price.
+    if (sale.code && (i === 0 || i === 3 || i === 4)) tpl += (SALE_TEXT[lang] || SALE_TEXT.en)[6];
     var d = new Date(sale.endsAt).toLocaleString(lang, { timeZone: 'UTC', day: 'numeric', month: 'long', hour: '2-digit', minute: '2-digit' }) + ' GMT';
-    return tpl.replace('{name}', sale.name).replace('{p}', sale.percentOff).replace('{m}', sale.monthlyMonths).replace('{d}', d);
+    return tpl.replace('{name}', sale.name).replace('{p}', sale.percentOff).replace('{m}', sale.monthlyMonths).replace('{d}', d).replace('{c}', sale.code || '');
   }
 
   // The pricing section of the page in the visitor's language.
@@ -106,6 +112,15 @@ var PROMO_ENDPOINT = 'https://app.tubebook.org/api/public/promo';
       note.textContent = saleText(yearly ? 4 : 3, sale);
       el.parentNode.insertBefore(note, el.nextSibling);
     }
+    // The app reads ?promo= on the sign-up page and on the billing page.
+    if (sale.code) {
+      var plans = document.querySelectorAll('#pricing a[href*="/signup?plan="]' + (sale.appliesByok ? ', #byok a[href*="/billing"]' : ''));
+      for (var k = 0; k < plans.length; k++) {
+        var url = new URL(plans[k].href);
+        url.searchParams.set('promo', sale.code);
+        plans[k].href = url.href;
+      }
+    }
     var style = document.createElement('style');
     style.textContent =
       '.tb-was{font-family:Outfit,sans-serif;font-size:1rem;font-weight:400;color:var(--muted);margin-inline-start:0.5rem;}' +
@@ -126,18 +141,19 @@ var PROMO_ENDPOINT = 'https://app.tubebook.org/api/public/promo';
     // The plan is on the page from the day the app can sell it.
     var agency = document.getElementById('agency');
     if (agency && promo && promo.agency) agency.hidden = false;
-    if (promo && promo.sale) {
+    var sale = promo && (promo.offer || promo.sale);
+    if (sale) {
       hideStaticPromoCopy();
-      applySaleToCards(promo.sale);
-      var saleVersion = 'sale-' + promo.sale.name + '-' + promo.sale.endsAt;
+      applySaleToCards(sale);
+      var saleVersion = 'sale-' + sale.name + '-' + sale.endsAt;
       try {
         if (localStorage.getItem(KEY) === saleVersion) return;
       } catch (e) {}
       VERSION = saleVersion;
       showBar(
-        '<span><strong>' + escapeHtml(saleText(0, promo.sale)) + '</strong> — ' + escapeHtml(saleText(1, promo.sale)) + '</span>' +
-          '<a class="tb-promo-cta" href="' + pricingHref() + '">' + escapeHtml(saleText(2, promo.sale)) + '</a>',
-        promo.sale.name,
+        '<span><strong>' + escapeHtml(saleText(0, sale)) + '</strong> — ' + escapeHtml(saleText(1, sale)) + '</span>' +
+          '<a class="tb-promo-cta" href="' + pricingHref() + '">' + escapeHtml(saleText(2, sale)) + '</a>',
+        sale.name,
       );
       return;
     }

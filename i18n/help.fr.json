@@ -405,7 +405,6 @@
   "033957da13": "Le lien d'une playlist ou d'une chaîne fonctionne aussi. TubeBook liste ses vidéos, et vous cochez celles que vous voulez dans le livre.",
   "29358d16db": "<strong>Plusieurs sources</strong> réunit tout un ensemble de recherches en un seul livre, jusqu'à 25 entrées dans n'importe quelle combinaison :",
   "037ce92554": "C'est vous, dans la vidéo ?",
-  "86e4f1efa1": "TubeBook vous demande si vous êtes la personne qui parle. Si c'est vous, le livre dit « je » pour ce qui vous est arrivé. Si c'est quelqu'un d'autre, son histoire est racontée à la troisième personne, sous son nom, et jamais comme la vôtre.",
   "6a247537c0": "Tout se passe à l'étape <strong>Couverture</strong> d'un livre terminé, et tout suit une seule règle : <strong>dessiner des images ne reconstruit rien.</strong> Vous dessinez, vous comparez, vous choisissez — et seulement ensuite les fichiers sont reconstruits, une fois.",
   "17ee8293f7": "💡 <strong>Dessiner une nouvelle couverture</strong> est la voie rapide : elle dessine une image et reconstruit vos fichiers tout de suite. Dessinez plutôt des options si vous voulez comparer d'abord.",
   "b4d3f7069f": "<strong>Images des chapitres</strong>, dans la même étape, montre chaque chapitre avec ses images. Pour chacune, vous pouvez :",
@@ -453,5 +452,11 @@
   "4b596a059c": "Inviter quelqu'un",
   "0b37beb305": "<strong>Inviter quelqu'un</strong>, dans le même menu, vous donne un lien personnel. Quand une personne arrivée par ce lien paie pour la première fois, vous recevez <strong>50 crédits</strong> et elle en reçoit <strong>20 de plus</strong>. Cela vaut pour les comptes créés dans les 30 jours suivant l'ouverture du lien dans le même navigateur, une fois par personne. Ces crédits n'expirent jamais.",
   "8b53c70899": "Ouvrez <strong>Images des chapitres</strong> à l'étape <strong>Couverture</strong> : décochez celles qui ne conviennent pas, ou générez de nouvelles options pour ce chapitre. Rédigez un",
-  "88ae69007e": "La vidéo doit être publique et ne pas être en direct. Si elle n'a pas de sous-titres, TubeBook écoute la vidéo elle-même, ce qui prend plus de temps. Les vidéos non répertoriées ont besoin de sous-titres. Les vidéos privées et à accès restreint ne peuvent pas être lues : collez plutôt la transcription en texte."
+  "88ae69007e": "La vidéo doit être publique et ne pas être en direct. Si elle n'a pas de sous-titres, TubeBook écoute la vidéo elle-même, ce qui prend plus de temps. Les vidéos non répertoriées ont besoin de sous-titres. Les vidéos privées et à accès restreint ne peuvent pas être lues : collez plutôt la transcription en texte.",
+  "4019694c98": "Les livres s'écrivent en 12 langues. Une vidéo dans une autre langue, en hindi par exemple, donne un livre en anglais, sauf si vous en choisissez une autre. Le formulaire vous le signale dès que le lien est dans le champ.",
+  "5f19f47be8": "TubeBook vous demande si c'est vous qui parlez ou écrivez dans vos sources. Si c'est le cas, le livre dit « je » pour ce qui vous est arrivé. S'il s'agit de quelqu'un d'autre, son histoire est racontée à la troisième personne, sous son nom, et jamais comme la vôtre. Avec plusieurs sources, cochez celles qui sont les vôtres : une vidéo, une page web, un document ou un texte collé.",
+  "27a6b70ef2": "Votre réponse s'affiche de nouveau à côté du plan. Vous pouvez la modifier jusqu'au début de la rédaction.",
+  "88f86a574c": "Les sous-titres automatiques écorchent souvent les noms. TubeBook lit le titre et la description de la vidéo pour les orthographier correctement.",
+  "e21ad1c19f": "Vidéos que vous pouvez réutiliser",
+  "659b8ccca8": "Certains créateurs partagent leurs vidéos sous licence Creative Commons, qui autorise leur réutilisation à condition de créditer l'auteur. Quand votre livre est tiré d'une telle vidéo réalisée par quelqu'un d'autre, TubeBook ajoute une page qui nomme le créateur, la vidéo et la licence. Vous n'avez rien à faire."
 }

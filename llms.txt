@@ -1,0 +1,28 @@
+# TubeBook
+
+> TubeBook turns YouTube videos, web pages, documents and pasted text into finished ebooks: PDF, EPUB, Word and slides, with a cover, pictures and files for Amazon KDP.
+
+This is the website. The app is at https://app.tubebook.org, and its own page for assistants, with prices, limits and the connector for AI agents, is https://app.tubebook.org/llms.txt.
+
+## Pages
+
+- [Home](https://tubebook.org/): What TubeBook does, sample books, prices and common questions.
+- [Help](https://tubebook.org/help): How to choose a length, combine sources, edit, illustrate, publish and sell a book.
+- [KDP spine calculator](https://tubebook.org/kdp-spine-calculator): Free. The spine and cover size of a paperback for Amazon KDP, from its page count and paper.
+- [Support](https://tubebook.org/support): Common questions and how to reach us.
+- [Contact](https://tubebook.org/contact)
+
+## In the app, without an account
+
+- [Free outline](https://app.tubebook.org/outline): Paste a video link and see the title and every chapter of the book it would make.
+- [Sample books](https://app.tubebook.org/samples): Finished books to read, each made from a real video.
+- [Free file converter](https://app.tubebook.org/convert): PDF to EPUB, EPUB to PDF, JPG to SVG and SVG to JPG.
+
+## Languages
+
+The website is in English, French, Spanish, Portuguese, German, Russian, Chinese and Arabic.
+
+## Terms
+
+- [Privacy](https://tubebook.org/privacy)
+- [Terms](https://tubebook.org/terms)

@@ -405,7 +405,6 @@
   "033957da13": "O link de uma playlist ou de um canal também funciona. O TubeBook lista os vídeos e você marca os que quer no livro.",
   "29358d16db": "<strong>Várias fontes</strong> junta um conjunto inteiro de pesquisa em um só livro, com até 25 entradas em qualquer combinação:",
   "037ce92554": "É você no vídeo?",
-  "86e4f1efa1": "O TubeBook pergunta se você é quem fala. Se for, o livro diz “eu” sobre o que aconteceu com você. Se for outra pessoa, as histórias de vida dela são contadas sobre ela, em nome dela, e nunca como suas.",
   "6a247537c0": "Tudo aqui fica na etapa <strong>Capa</strong> de um livro pronto, e tudo segue uma regra: <strong>desenhar imagens não reconstrói nada.</strong> Você desenha, compara, escolhe — e só então os arquivos são reconstruídos, uma vez.",
   "17ee8293f7": "💡 <strong>Desenhar uma nova capa</strong> é o caminho rápido: desenha uma imagem e reconstrói seus arquivos na hora. Desenhe opções se quiser comparar antes.",
   "b4d3f7069f": "<strong>Imagens dos capítulos</strong>, na mesma etapa, mostra cada capítulo com suas imagens. Para cada uma, você pode:",
@@ -453,5 +452,11 @@
   "4b596a059c": "Convidar alguém",
   "0b37beb305": "<strong>Convidar alguém</strong>, no mesmo menu, dá a você um link próprio. Quando uma pessoa que chegou por ele paga pela primeira vez, você ganha <strong>50 créditos</strong> e ela ganha <strong>20 a mais</strong>. Vale para contas criadas em até 30 dias depois de abrir o link no mesmo navegador, uma vez por pessoa. Esses créditos nunca expiram.",
   "8b53c70899": "Abra <strong>Imagens dos capítulos</strong> na etapa <strong>Capa</strong>: desmarque as que não deram certo, ou gere novas opções para aquele capítulo. Escreva um",
-  "88ae69007e": "O vídeo precisa ser público, e não ao vivo. Se não tiver legendas, o TubeBook escuta o próprio vídeo, o que demora mais. Vídeos não listados precisam de legendas. Vídeos privados e com restrição de idade não podem ser lidos: cole a transcrição como texto."
+  "88ae69007e": "O vídeo precisa ser público, e não ao vivo. Se não tiver legendas, o TubeBook escuta o próprio vídeo, o que demora mais. Vídeos não listados precisam de legendas. Vídeos privados e com restrição de idade não podem ser lidos: cole a transcrição como texto.",
+  "4019694c98": "Os livros são escritos em 12 idiomas. Um vídeo em outro idioma, hindi por exemplo, gera um livro em inglês, a menos que você escolha outro. O formulário avisa assim que o link entra no campo.",
+  "5f19f47be8": "O TubeBook pergunta se você é a pessoa que fala ou escreve nas suas fontes. Se for, o livro diz “eu” sobre o que aconteceu com você. Se for outra pessoa, as histórias de vida dela são contadas sobre ela, em nome dela, e nunca como suas. Com várias fontes, você marca as que são suas: um vídeo, uma página da web, um documento ou um texto colado.",
+  "27a6b70ef2": "Sua resposta aparece de novo ao lado do esboço. Você pode mudá-la até a escrita começar.",
+  "88f86a574c": "As legendas automáticas costumam errar a grafia de nomes. O TubeBook lê o título e a descrição do vídeo para escrevê-los corretamente.",
+  "e21ad1c19f": "Vídeos que você pode reutilizar",
+  "659b8ccca8": "Alguns criadores compartilham seus vídeos sob uma licença Creative Commons, que permite que outras pessoas os reutilizem desde que deem crédito. Quando seu livro é feito a partir de um vídeo assim de outra pessoa, o TubeBook adiciona uma página que cita o criador, o vídeo e a licença. Você não precisa fazer nada."
 }

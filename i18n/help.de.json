@@ -404,7 +404,6 @@
   "033957da13": "Auch der Link einer Playlist oder eines Kanals funktioniert. TubeBook listet die Videos auf, und Sie haken die an, die ins Buch sollen.",
   "29358d16db": "<strong>Mehrere Quellen</strong> fasst ein ganzes Recherchepaket zu einem Buch zusammen, mit bis zu 25 Einträgen in beliebiger Mischung:",
   "037ce92554": "Sind Sie das im Video?",
-  "86e4f1efa1": "TubeBook fragt, ob Sie die Person sind, die spricht. Wenn ja, erzählt das Buch in der Ich-Form, was Ihnen passiert ist. Wenn es jemand anderes ist, wird dessen Lebensgeschichte über ihn erzählt, unter seinem Namen und nie als Ihre.",
   "6a247537c0": "Alles hier liegt im Schritt <strong>Cover</strong> eines fertigen Buchs, und alles folgt einer Regel: <strong>Bilder zeichnen baut nichts neu.</strong> Sie zeichnen, vergleichen, wählen — und erst dann werden die Dateien neu gebaut, einmal.",
   "17ee8293f7": "💡 <strong>Neues Cover zeichnen</strong> ist der schnelle Weg: Es zeichnet ein Bild und baut Ihre Dateien sofort neu. Zeichnen Sie stattdessen Optionen, wenn Sie erst vergleichen möchten.",
   "b4d3f7069f": "<strong>Kapitelbilder</strong> zeigt im selben Schritt jedes Kapitel mit seinen Bildern. Für jedes können Sie:",
@@ -453,5 +452,11 @@
   "0b37beb305": "<strong>Jemanden einladen</strong> im selben Menü gibt Ihnen einen eigenen Link. Zahlt eine Person, die über ihn gekommen ist, zum ersten Mal, erhalten Sie <strong>50 Credits</strong> und sie <strong>20 obendrauf</strong>. Das gilt für Konten, die innerhalb von 30 Tagen nach dem Öffnen des Links im selben Browser erstellt wurden, einmal pro Person. Diese Credits verfallen nie.",
   "8b53c70899": "Öffnen Sie <strong>Kapitelbilder</strong> im Schritt <strong>Cover</strong>: Entfernen Sie das Häkchen bei allen, die nicht passen, oder lassen Sie für dieses eine Kapitel neue Vorschläge zeichnen. Schreiben Sie ein",
   "88ae69007e": "Das Video muss öffentlich und darf nicht live sein. Hat es keine Untertitel, hört TubeBook sich das Video selbst an, was länger dauert. Nicht gelistete Videos brauchen Untertitel. Private und altersbeschränkte Videos lassen sich nicht auslesen: Fügen Sie stattdessen das Transkript als Text ein.",
-  "1d27adfe5d": "Was eine Vorlage wirklich ändert"
+  "1d27adfe5d": "Was eine Vorlage wirklich ändert",
+  "4019694c98": "Bücher entstehen in 12 Sprachen. Ein Video in einer anderen Sprache, etwa Hindi, ergibt ein Buch auf Englisch, sofern Sie keine andere wählen. Das Formular sagt es Ihnen, sobald der Link im Feld steht.",
+  "5f19f47be8": "TubeBook fragt, ob Sie selbst die Person sind, die in Ihren Quellen spricht oder schreibt. Wenn ja, erzählt das Buch mit „Ich“ von dem, was Ihnen passiert ist. Ist es jemand anderes, wird dessen Lebensgeschichte über diese Person erzählt, unter ihrem Namen und nie als Ihre. Bei mehreren Quellen haken Sie die an, die Ihre sind: ein Video, eine Webseite, ein Dokument oder ein eingefügter Text.",
+  "27a6b70ef2": "Ihre Antwort erscheint erneut neben der Gliederung. Sie können sie ändern, bis das Schreiben beginnt.",
+  "88f86a574c": "Automatische Untertitel schreiben Namen oft falsch. TubeBook liest Titel und Beschreibung des Videos, um sie richtig zu schreiben.",
+  "e21ad1c19f": "Videos, die Sie wiederverwenden dürfen",
+  "659b8ccca8": "Manche Creator teilen ihre Videos unter einer Creative-Commons-Lizenz, die anderen die Wiederverwendung erlaubt, wenn sie den Urheber nennen. Entsteht Ihr Buch aus einem solchen Video von jemand anderem, fügt TubeBook eine Seite hinzu, die Creator, Video und Lizenz nennt. Sie müssen nichts tun."
 }

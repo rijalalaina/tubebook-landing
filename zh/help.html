@@ -3,122 +3,23 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<link rel="icon" type="image/png" sizes="32x32" href="/favicon-tubebook_32x32.png" />
 <title>帮助与教程 — TubeBook</title>
 <meta name="description" content="了解如何使用 TubeBook 将 YouTube 视频、网页文章和文字记录转换为精美的电子书——支持单一来源或多来源。包含分步教程、积分使用、导出和故障排除。" />
+<!-- site:head -->
+<meta name="theme-color" content="#ffffff" />
+<script>(function(){var t,d=document.documentElement;try{t=(document.cookie.match(/(?:^|; )tubebook_theme=(light|dark)/)||[])[1]||localStorage.getItem("tubebook-theme")}catch(e){}var k=t?t==="dark":!matchMedia("(prefers-color-scheme: light)").matches;d.classList.toggle("dark",k);document.querySelector('meta[name="theme-color"]').content=k?"#08090d":"#ffffff"})()</script>
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-tubebook_32x32.png" />
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400;1,700&family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;0,900;1,700&family=Outfit:wght@400;500;600;700&display=swap" />
+<link rel="stylesheet" href="/brand.css?v=7cfbea99" />
+<script src="/header.js?v=e7c6e585" defer></script>
+<!-- /site:head -->
 <style>
-/* ─── TUBEBOOK INNER PAGE — SHARED CSS ─── */
-*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
-:root {
-  --bg: #08090d; --bg2: #0f1118; --bg3: #14171f; --card: #131620;
-  --border: rgba(255,255,255,0.07); --border2: rgba(255,255,255,0.12);
-  --amber:#ff6b00; --amber2:#ff9542; --amber-dim: rgba(255,107,0,0.12);
-  --red: #ff3b3b; --red-dim: rgba(255,59,59,0.12);
-  --green: #2ecc71; --green-dim: rgba(46,204,113,0.11);
-  --text: #f0eee8; --muted: #7b7d8a; --muted2: #a0a3b1;
-  --radius: 14px; --radius-lg: 20px;
-}
-html { scroll-behavior: smooth; }
-body { font-family: 'Outfit', sans-serif; background: var(--bg); color: var(--text); line-height: 1.65; overflow-x: hidden; }
-a { color: var(--amber); text-decoration: none; transition: color 0.2s; }
-a:hover { color: var(--amber2); text-decoration: underline; }
-strong { color: var(--text); font-weight: 600; }
-code, kbd { background: var(--bg3); border: 1px solid var(--border); padding: 2px 7px; border-radius: 5px; font-size: .85em; font-family: 'DM Mono', 'Fira Code', monospace; color: var(--amber2); }
-
-/* NAV */
-nav { position: sticky; top: 0; z-index: 100; display: flex; align-items: center; justify-content: space-between; padding: 1rem 4rem; background: rgba(8,9,13,0.88); backdrop-filter: blur(18px); border-bottom: 1px solid var(--border); }
-.nav-logo { display: flex; align-items: center; gap: 10px; font-size: 1.2rem; font-weight: 700; color: var(--text); text-decoration: none; }
-.nav-logo:hover { text-decoration: none; }
-.logo-icon { width: 30px; height: 30px; border-radius: 8px; background: linear-gradient(135deg, #ff6b00 0%, #cc5700 100%); display: flex; align-items: center; justify-content: center; font-size: 12px; font-weight: 700; color: #fff; flex-shrink: 0; }
-.logo-text span { color: var(--amber); }
-.nav-links { display: flex; align-items: center; gap: 2rem; }
-.nav-links a { color: var(--muted2); font-size: 0.875rem; text-decoration: none; transition: color 0.2s; }
-.nav-links a:hover, .nav-links a.active { color: var(--amber); text-decoration: none; }
-.nav-cta { background: var(--amber); color: #1a1200 !important; font-size: 0.85rem; font-weight: 600; padding: 0.5rem 1.2rem; border-radius: 8px; text-decoration: none !important; transition: background 0.2s; }
-.nav-cta:hover { background: var(--amber2); }
-
-/* LAYOUT */
-.page-wrap { max-width: 860px; margin: 0 auto; padding: 0 2rem 6rem; }
-.page-header { padding: 4rem 0 2.5rem; border-bottom: 1px solid var(--border); margin-bottom: 3rem; position: relative; overflow: hidden; }
-.page-header::after { content: ''; position: absolute; top: 0; inset-inline-end: -40px; width: 340px; height: 220px; background: radial-gradient(ellipse, rgba(255,107,0,0.06) 0%, transparent 70%); pointer-events: none; }
-.breadcrumb { font-size: 0.78rem; color: var(--muted); margin-bottom: 1rem; display: flex; align-items: center; gap: 6px; }
-.breadcrumb a { color: var(--muted); text-decoration: none; }
-.breadcrumb a:hover { color: var(--amber); }
-.breadcrumb span { opacity: 0.4; }
-h1 { font-family: 'Playfair Display', serif; font-size: clamp(2rem, 5vw, 2.8rem); font-weight: 900; line-height: 1.15; letter-spacing: -0.02em; color: var(--text); }
-.page-lead { font-size: 1.05rem; color: var(--muted2); margin-top: 0.8rem; max-width: 580px; line-height: 1.7; }
-.page-meta { font-size: 0.8rem; color: var(--muted); margin-top: 0.6rem; }
-
-/* TYPOGRAPHY */
-h2 { font-family: 'Playfair Display', serif; font-size: 1.45rem; font-weight: 700; color: var(--text); margin: 3rem 0 1rem; letter-spacing: -0.01em; padding-bottom: 0.6rem; border-bottom: 1px solid var(--border); display: flex; align-items: center; gap: 10px; }
-.sec-num { font-family: 'Outfit', sans-serif; font-size: 0.7rem; font-weight: 600; color: var(--amber); background: var(--amber-dim); border: 1px solid rgba(255,107,0,0.22); padding: 0.15rem 0.55rem; border-radius: 100px; letter-spacing: 0.05em; flex-shrink: 0; }
-h3 { font-size: 0.97rem; font-weight: 600; color: var(--text); margin: 1.5rem 0 0.5rem; }
-p { color: var(--muted2); line-height: 1.75; margin-bottom: 0.8rem; }
-ul, ol { color: var(--muted2); padding-inline-start: 1.4rem; line-height: 1.75; }
-li { margin-bottom: 0.45rem; }
-
-/* CARDS */
-.card { background: var(--card); border: 1px solid var(--border); border-radius: var(--radius); padding: 1.6rem 1.8rem; margin: 1rem 0; position: relative; overflow: hidden; }
-.card::before { content: ''; position: absolute; top: 0; inset-inline-start: 0; inset-inline-end: 0; height: 1px; background: linear-gradient(90deg, transparent, rgba(255,107,0,0.18), transparent); }
-
-/* TOC */
-.toc-box { background: var(--bg2); border: 1px solid var(--border); border-radius: var(--radius); padding: 1.4rem 1.8rem; margin-bottom: 2.5rem; }
-.toc-box-title { font-size: 0.72rem; font-weight: 600; color: var(--muted); letter-spacing: 0.1em; text-transform: uppercase; margin-bottom: 0.8rem; }
-.toc-box ol { padding-inline-start: 1.2rem; }
-.toc-box li { margin-bottom: 0.3rem; }
-.toc-box a { font-size: 0.88rem; color: var(--muted2); text-decoration: none; }
-.toc-box a:hover { color: var(--amber); }
-
-/* TABLES */
-table { width: 100%; border-collapse: collapse; margin: 1rem 0; font-size: 0.9rem; }
-th { text-align:start; padding: 0.7rem 0.9rem; font-size: 0.75rem; font-weight: 600; color: var(--muted); letter-spacing: 0.06em; text-transform: uppercase; border-bottom: 1px solid var(--border2); }
-td { padding: 0.7rem 0.9rem; color: var(--muted2); border-bottom: 1px solid var(--border); }
-tr:last-child td { border-bottom: none; }
-td strong { color: var(--text); }
-
-/* PILLS */
-.pill { display: inline-block; background: var(--amber-dim); border: 1px solid rgba(255,107,0,0.25); color: var(--amber2); font-size: 0.72rem; font-weight: 600; padding: 0.2rem 0.65rem; border-radius: 100px; letter-spacing: 0.04em; margin-inline-end: 6px; vertical-align: middle; }
-
-/* ALERT BOXES */
-.alert-warn { background: rgba(255,59,59,0.07); border: 1px solid rgba(255,59,59,0.2); border-radius: var(--radius); padding: 1rem 1.2rem; margin: 1rem 0; font-size: 0.88rem; color: #ff9a9a; }
-.alert-tip { background: var(--green-dim); border: 1px solid rgba(46,204,113,0.2); border-radius: var(--radius); padding: 1rem 1.2rem; margin: 1rem 0; font-size: 0.88rem; color: #7be8a8; }
-.alert-info { background: var(--amber-dim); border: 1px solid rgba(255,107,0,0.2); border-radius: var(--radius); padding: 1rem 1.2rem; margin: 1rem 0; font-size: 0.88rem; color: var(--amber2); }
-
-/* FOOTER */
-footer { background: var(--bg2); border-top: 0.5mm solid var(--amber); padding: 2.5rem 4rem; }
-.footer-inner { max-width: 860px; margin: 0 auto; display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 1rem; }
-.footer-brand { font-size: 0.82rem; color: var(--muted); }
-.footer-brand a { color: var(--amber); text-decoration: none; }
-.footer-links { display: flex; gap: 1.8rem; flex-wrap: wrap; }
-.footer-links a { font-size: 1rem; font-weight: 600; color: var(--text); text-decoration: none; transition: color 0.2s; }
-.footer-links a:hover { color: var(--amber); }
-
-@media (max-width: 760px) {
-  nav { padding: 0.9rem 1.2rem; }
-  .nav-links { display: none; }
-  .page-wrap { padding: 0 1.2rem 4rem; }
-  footer { padding: 2rem 1.2rem; }
-}
-
-
-/* PAGE-SPECIFIC */
-.toc-nav { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 10px; margin: 1.5rem 0 2.5rem; }
-.toc-nav a { display: block; padding: 0.9rem 1.1rem; background: var(--card); border: 1px solid var(--border); border-radius: var(--radius); color: var(--muted2); font-size: 0.875rem; font-weight: 600; text-decoration: none; transition: border-color 0.2s, color 0.2s; }
-.toc-nav a:hover { border-color: rgba(255,107,0,0.4); color: var(--amber); text-decoration: none; }
-.step-list { display: flex; flex-direction: column; gap: 1rem; }
+.step-list { display: grid; gap: 1rem; margin: 1rem 0; }
 .step-row { display: flex; gap: 1rem; align-items: flex-start; }
-.step-n { flex-shrink: 0; width: 30px; height: 30px; border-radius: 50%; background: var(--amber-dim); border: 1px solid rgba(255,107,0,0.3); color: var(--amber); font-size: 0.8rem; font-weight: 700; display: flex; align-items: center; justify-content: center; margin-top: 2px; }
-.step-body { color: var(--muted2); font-size: 0.92rem; line-height: 1.65; }
-.step-body strong { color: var(--text); }
-
-
-    .footer-note { max-width: 780px; margin: 1.25rem auto 0; font-size: 0.78rem; line-height: 1.6; color: var(--muted); text-align: center; }
-    .footer-note strong { color: var(--muted2); font-weight: 600; }
-
-html{scroll-padding-top:6.5rem;}
+.step-n { flex-shrink: 0; width: 32px; height: 32px; border-radius: 50%; background: var(--amber); color: var(--on-amber); font-weight: 700; display: flex; align-items: center; justify-content: center; }
+.step-body { color: var(--muted2); }
 </style>
 <!-- i18n:begin -->
 <link rel="alternate" hreflang="en" href="https://tubebook.org/help" />
@@ -131,23 +32,27 @@ html{scroll-padding-top:6.5rem;}
 <link rel="alternate" hreflang="ar" href="https://tubebook.org/ar/help" />
 <link rel="alternate" hreflang="x-default" href="https://tubebook.org/help" />
 <link rel="canonical" href="https://tubebook.org/zh/help" />
-<script src="/lang-switcher.js" defer></script>
 <!-- i18n:end -->
 </head>
 <body>
 
-<nav>
-  <a href="/zh/" class="nav-logo" style="padding:0;">
-    <img src="/logo-tubebook-1500x450.png" alt="TubeBook" style="height:48px;width:auto;display:block;" />
-  </a>
-  <div class="nav-links">
-    <a href="/zh/help" class="active">帮助</a>
-    <a href="/zh/privacy">隐私</a>
-    <a href="/zh/terms">条款</a>
-    <a href="/zh/contact">联系</a>
+<!-- site:header -->
+<nav class="site-nav">
+  <div class="nav-in">
+    <a href="/zh/" class="nav-logo"><img class="logo-light" src="/assets/logo-light.png" width="152" height="40" alt="TubeBook" /><img class="logo-dark" src="/assets/logo-dark.png" width="152" height="40" alt="TubeBook" /></a>
+    <div class="nav-links">
+      <a href="/zh/#features">功能</a>
+      <a href="https://app.tubebook.org/outline">免费大纲</a>
+      <a href="https://app.tubebook.org/samples">样书</a>
+      <a href="https://app.tubebook.org/convert">转换</a>
+      <a href="/zh/#pricing">价格</a>
+      <a href="/zh/help" class="active" aria-current="page">帮助</a>
+    </div>
+    <div class="nav-tools"><a href="https://app.tubebook.org/login" class="nav-login">登录</a></div>
+    <a href="https://app.tubebook.org/signup" class="nav-cta">免费开始</a>
   </div>
-  <a href="https://app.tubebook.org" class="nav-cta">打开应用 →</a>
 </nav>
+<!-- /site:header -->
 
 <div class="page-wrap">
   <div class="page-header">
@@ -215,7 +120,7 @@ html{scroll-padding-top:6.5rem;}
       <li><strong>完整商业书籍</strong>——长篇，10-14章，25000字以上。结构和样式最为深入。<strong>100积分。</strong></li>
     </ul>
     <p>免费套餐可制作 lead magnet。任意一次购买（一个 $5 的积分包即可）即可解锁短篇书和完整商业书籍；此后篇幅只受你的积分余额限制。</p>
-    <div class="alert-tip">💡 页数是根据字数和开本估算的，因此同一本书在较大开本下显示的页数较少。如果你计划销售平装书，请注意生成页面上的页数估算：亚马逊不会印刷少于 24 页的书。6″ × 9″ 开本的短篇书籍可以轻松达标；8.5″ × 11″ 开本则可能不足。</div>
+    <div class="alert-tip">页数是根据字数和开本估算的，因此同一本书在较大开本下显示的页数较少。如果你计划销售平装书，请注意生成页面上的页数估算：亚马逊不会印刷少于 24 页的书。6″ × 9″ 开本的短篇书籍可以轻松达标；8.5″ × 11″ 开本则可能不足。</div>
     <h3>保真模式</h3>
     <ul>
       <li><strong>高保真</strong>——严格遵循原始素材的结构、名称和观点。仅用于重新利用您自己的内容。</li>
@@ -235,7 +140,7 @@ html{scroll-padding-top:6.5rem;}
       <li><strong>文档</strong>——<strong>.docx</strong>、<strong>.pptx</strong>或<strong>.pdf</strong>，可从电脑上传（最大25 MB）或通过链接提供。Word手稿、幻灯片、研究论文、报告和课程笔记均可。</li>
     </ul>
     <p>您选择<em>文档</em>且仅此一项——TubeBook从文件本身识别格式，而非文件名，因此一个实际上是PDF的<code>.docx</code>会按PDF读取，而不是稍后失败。</p>
-    <div class="alert-tip">💡 <strong>扫描版</strong>PDF——页面是文本的照片，没有可选内容——会被拒绝并给出明确原因，而不是作为空素材摄取。请从原始文件导出新PDF，或粘贴文本。</div>
+    <div class="alert-tip"><strong>扫描版</strong>PDF——页面是文本的照片，没有可选内容——会被拒绝并给出明确原因，而不是作为空素材摄取。请从原始文件导出新PDF，或粘贴文本。</div>
     <p>文档的成本与网页完全相同：不消耗 YouTube 转录积分，不调用搜索。解析在 TubeBook 内部完成。</p>
     <p>为每个素材添加可选标签，以便稍后识别。素材按添加顺序编号为<strong>S1、S2、S3…</strong>。</p>
     <p>书籍可用 12 种语言撰写。其他语言的视频（比如印地语）默认生成英文书，除非您另选语言。链接一放进输入框，表单就会立刻提示您。</p>
@@ -252,7 +157,7 @@ html{scroll-padding-top:6.5rem;}
       <li>每章都会标记其引用的素材——在提纲审阅中，您会看到类似<strong>S1</strong>、<strong>S4</strong>的标签。</li>
       <li>写作时，每章只会获得其自身来源的完整文本，因此它基于真实细节而非共享总结来创作。</li>
     </ol>
-    <div class="alert-tip">💡 素材尽力而为。如果某个链接失效或付费，则跳过，书籍仍由其余素材构建——您会在仪表板上看到“6个素材中有1个无法读取”。只有当<em>所有</em>素材都无法读取时，您的ebook才会失败，此时积分会自动退还。</div>
+    <div class="alert-tip">素材尽力而为。如果某个链接失效或付费，则跳过，书籍仍由其余素材构建——您会在仪表板上看到“6个素材中有1个无法读取”。只有当<em>所有</em>素材都无法读取时，您的ebook才会失败，此时积分会自动退还。</div>
     <p><strong>我可以使用多少素材？</strong>每个套餐每本ebook最多可组合25个素材。第一个素材包含在书价中，每增加一个素材需8积分。</p>
 
     <h3>粘贴整份手稿</h3>
@@ -266,7 +171,7 @@ html{scroll-padding-top:6.5rem;}
     <h3>图片</h3>
     <p>所有套餐均包含封面和章节插图。每个位置都可以用AI绘制选项、搜索库存照片或上传自己的图片。AI生成的章节插图每张消耗1个积分；库存照片搜索和上传不消耗图片生成积分。</p>
     <p>你不必接受生成的结果——参见 <a href="#artwork">封面与插图</a> 了解如何在选项间选择、上传自己的封面、向艺术家说明需求，以及自动放置或精确到章节和段落后放置每张章节图片。</p>
-    <div class="alert-tip">💡 为获得最佳质量，请在批准前审阅并编辑AI起草的大纲——章节范围决定整本书，只有你批准后才会开始写作。</div>
+    <div class="alert-tip">为获得最佳质量，请在批准前审阅并编辑AI起草的大纲——章节范围决定整本书，只有你批准后才会开始写作。</div>
   </div>
 
   <!-- DESIGN -->
@@ -281,7 +186,7 @@ html{scroll-padding-top:6.5rem;}
       <li><strong>自定义——从11磅到20磅均可。</strong></li>
     </ul>
     <p>在大字号书籍中，前置部分保持自己的比例：版权声明和详细目录保持12磅，因为16磅的版权页看起来像错误而非善意。</p>
-    <div class="alert-warn">⚠️ <strong>字号会影响页数</strong>，而页数决定平装本封面的书脊宽度。如果已在 KDP 上架的书修改字号，则必须重新上传<strong>内页和封面</strong>——旧封面将不再匹配。</div>
+    <div class="alert-warn"><strong>字号会影响页数</strong>，而页数决定平装本封面的书脊宽度。如果已在 KDP 上架的书修改字号，则必须重新上传<strong>内页和封面</strong>——旧封面将不再匹配。</div>
 
     <h3>字体和开本</h3>
     <p>从十二种字体家族中为标题、副标题和正文选择不同字体，八种KDP开本尺寸从5″ × 8″到8.5″ × 11″，横版或竖版，白色或米色纸张。米色纸张稍厚，会影响书脊。</p>
@@ -296,7 +201,7 @@ html{scroll-padding-top:6.5rem;}
     <h3>选择封面</h3>
     <p><strong>绘制3个选项</strong>会并排显示三个封面。它们会保留在候选列表中，因此您四次尝试前喜欢的那个仍然存在。当您按下<strong>使用此封面</strong>时，TubeBook会重新绘制封面页、Kindle封面和平装本封面，并重建您的文件——您的章节和插图不会受到影响。</p>
     <p>每次按下生成三个选项，每个选项对应一个<em>创意</em>，而不是一个创意的三个渲染版本。如果您再次按下，您会得到三个全新的创意，而不是重新绘制的相同三个。</p>
-    <div class="alert-tip">💡 <strong>绘制新封面</strong>是快捷方式：它绘制一张图片并立即重建您的文件。如果您想先比较，请改为绘制多个选项。</div>
+    <div class="alert-tip"><strong>绘制新封面</strong>是快捷方式：它绘制一张图片并立即重建您的文件。如果您想先比较，请改为绘制多个选项。</div>
 
     <h3>上传你自己的封面</h3>
     <p>有设计师的作品或您拥有的照片？<strong>上传您自己的</strong>会将其直接放入候选列表，与绘制的选项并列。</p>
@@ -306,7 +211,7 @@ html{scroll-padding-top:6.5rem;}
     <p>TubeBook会根据您的标题、主题和章节列表编写自己的艺术指导。这是一个合理的猜测，但也仅仅是猜测——您可能想要墨水线条画、特定时期、特定调色板，或者完全不要人物。<strong>艺术简报</strong>是您用自己语言说明这些的地方：</p>
     <p><em>"精细的墨水线条画，暖色调的棕褐色，不要照片。展示日常场景中的真实人物。"</em></p>
     <p>一份简报同时涵盖<strong>封面</strong>和章节插图，这是有意为之——封面是木刻而章节是水彩的书，看起来比两者一致的选择更糟糕。它适用于您接下来绘制的封面或插图，所以请先保存，再绘制。</p>
-    <div class="alert-tip">💡 简报不能要求文字。艺术作品刻意无字——你的真实标题会在之后合成在上面——所以对标题或说明文字的要求应通过图像来表达。这样可以避免封面出现两次标题，其中一次是乱码的AI文字。</div>
+    <div class="alert-tip">简报不能要求文字。艺术作品刻意无字——你的真实标题会在之后合成在上面——所以对标题或说明文字的要求应通过图像来表达。这样可以避免封面出现两次标题，其中一次是乱码的AI文字。</div>
 
     <h3>查看章节插图</h3>
     <p>同一步骤中的<strong>章节图片</strong>会显示每一章及其图片。对每张图片，您可以：</p>
@@ -339,7 +244,7 @@ html{scroll-padding-top:6.5rem;}
       <li><strong>我的来源加 AI 知识</strong> — 您的来源仍是主干，AI 可以在确实有帮助的地方补充公认的背景知识。这样制作的书会在您的仪表板上带有标记，方便日后识别。</li>
     </ul>
     <p><strong>两种设置都不得编造证据。</strong>在两种设置下，模型都被禁止编造统计数据、研究、引用或引文，也禁止把您的来源中没有的内容归于具名的人或组织。“我的来源加 AI 知识”意味着<em>补充背景</em>，绝不是<em>补充证据</em>。</p>
-    <div class="alert-tip">💡 为什么<em>仅限我的来源</em>是默认设置：这是您唯一可以真正担保的设置。书中的每个事实都可以追溯到您选择的内容。如果您切换到另一个设置，请在发布前核实任何您无法追溯到来源的内容。</div>
+    <div class="alert-tip">为什么<em>仅限我的来源</em>是默认设置：这是您唯一可以真正担保的设置。书中的每个事实都可以追溯到您选择的内容。如果您切换到另一个设置，请在发布前核实任何您无法追溯到来源的内容。</div>
     <p>将<strong>仅限我的来源</strong>与<strong>高保真度</strong>结合，您就拥有了真正的"重组我的手稿"模式——您的材料是唯一允许进入的内容。</p>
     <p>值得说明的一个细微差别，因为这两种设置看起来会冲突：在<strong>低保真度</strong>且<em>仅限我的来源</em>的情况下，AI会撰写原创散文和原创插图来说明您的观点，但它不得捏造事实来填充。无论是否替换了真实数字，捏造的数字都是捏造的。</p>
 
@@ -357,11 +262,11 @@ html{scroll-padding-top:6.5rem;}
       <li><strong>引言</strong>和<strong>结论</strong></li>
       <li><strong>行动号召</strong>、<strong>作者简介</strong>、<strong>联系/封底</strong></li>
     </ul>
-    <div class="alert-tip">💡 在<em>大纲阶段</em>取消勾选引言或结论，它们就不会被撰写，因此您无需支付生成费用。稍后取消勾选，它们只会从文件中省略。</div>
+    <div class="alert-tip">在<em>大纲阶段</em>取消勾选引言或结论，它们就不会被撰写，因此您无需支付生成费用。稍后取消勾选，它们只会从文件中省略。</div>
     <h3>每章如何结尾</h3>
     <p>默认情况下，每章结尾都有<strong>要点总结</strong>列表和简短的<strong>反思</strong>提示。现在您可以选择单独关闭它们，让书籍读起来纯粹是散文。</p>
     <p>与上述部分不同，这些可以从<em>已经写好的</em>书中移除：它们在构建文件时被剔除，因此取消勾选并重新构建是<strong>免费的，且不会重写任何内容</strong>。重新勾选即可恢复。</p>
-    <div class="alert-tip">💡 如果你曾看到章节带有“关键要点”标题但下面没有内容，这个问题已修复：任何没有内容的标题现在都会从文件中移除，无论它是什么。</div>
+    <div class="alert-tip">如果你曾看到章节带有“关键要点”标题但下面没有内容，这个问题已修复：任何没有内容的标题现在都会从文件中移除，无论它是什么。</div>
 
     <h3>之后改变主意</h3>
     <p>在任何已完成的图书上，打开<strong>封面</strong>步骤中的<strong>包含的页面</strong>来调整选择并重建文件。这是<strong>免费的，不消耗积分</strong>——这些部分是在构建文件时组装的，因此不会重写任何内容。</p>
@@ -373,7 +278,7 @@ html{scroll-padding-top:6.5rem;}
 
     <h3>前言</h3>
     <p>前言由他人撰写——同行、导师或你所在领域的知名人士。提供他们的姓名、资历、地点和日期，然后要么自己撰写文本，要么让TubeBook根据你书籍的真实主题和章节起草。</p>
-    <div class="alert-tip">💡 如果你使用草稿版本，请让署名者在出版前阅读并批准。因为上面署的是他们的名字，不是你的。</div>
+    <div class="alert-tip">如果你使用草稿版本，请让署名者在出版前阅读并批准。因为上面署的是他们的名字，不是你的。</div>
 
     <h3>二维码</h3>
     <p>您可以在作者简介页面添加二维码，指向您的网站、亚马逊图书页面或其他地方。它仅印在<strong>平装版</strong>中——在Kindle或EPUB版本中，读者点击链接即可，二维码只会占用空间。</p>
@@ -408,7 +313,7 @@ html{scroll-padding-top:6.5rem;}
     <h3>模板实际改变什么</h3>
     <p>它决定了篇幅、写作风格、插图数量以及每章结尾的模块——并且改变了<strong>章节的构建方式</strong>。实地指南每次都以相同顺序使用相同的三个节拍，因此您可以预测下一章的结构并跳到所需部分。每日阅读从不交叉引用其他条目，因此随机翻开总是有效。练习册给读者练习的空间多于您的解释。</p>
 
-    <div class="alert-tip">💡 <strong>模板填充设置——但不会锁定它们。</strong>选择一个模板，下面的篇幅、语气和章节模块会相应改变；之后更改任何设置，您的选择优先。如果您想要十二章节模板的九章节版本，没有任何阻碍。</div>
+    <div class="alert-tip"><strong>模板填充设置——但不会锁定它们。</strong>选择一个模板，下面的篇幅、语气和章节模块会相应改变；之后更改任何设置，您的选择优先。如果您想要十二章节模板的九章节版本，没有任何阻碍。</div>
 
     <p>选择模板是可选的。跳过它，书籍生成方式与以往完全相同——而且你在模板出现之前制作的书籍不受影响，包括重新生成文件时。</p>
   </div>
@@ -421,12 +326,12 @@ html{scroll-padding-top:6.5rem;}
     <p>您的样本会被读取一次，并从中分析出<strong>您的写作风格描述</strong>：句子长度及其变化程度、是否直接称呼读者、如何开头和结尾、标点习惯、您从不使用的写法。该描述会展示给您，并附上几条简短观察，以便您判断它是否准确捕捉了您的风格。</p>
     <p>之后你生成的每本书的每一章都会在写作时参考该描述。它取代了通用的语气设置，而后者之前只是一个句子——这就是它产生明显差异的全部原因。</p>
 
-    <div class="alert-info">🔒 <strong>这不是模型训练，您的写作内容归您所有。</strong> 不会对模型进行微调，您上传的任何内容都不会用于他人的书籍，您的文件在<strong>读取后立即删除</strong>。仅保留描述和简短摘录——摘录是为了在您添加新样本时重新生成描述。教我们您的写作风格，不应让我们永久保留您的手稿副本。</div>
+    <div class="alert-info"><strong>这不是模型训练，您的写作内容归您所有。</strong> 不会对模型进行微调，您上传的任何内容都不会用于他人的书籍，您的文件在<strong>读取后立即删除</strong>。仅保留描述和简短摘录——摘录是为了在您添加新样本时重新生成描述。教我们您的写作风格，不应让我们永久保留您的手稿副本。</div>
 
     <h3>它能做什么和不能做什么</h3>
     <p>它会改变语域、节奏和词汇，并且是影响生成书籍阅读体验的最大杠杆。它不会让写作与你的完全无法区分，我们宁愿直说也不愿让你发现。几页的效果远好于几段：一段是偶然，几页是风格。</p>
 
-    <div class="alert-tip">💡 您的风格会在<strong>创建每本书时复制到书中</strong>。之后完善您的个人资料会影响未来的书籍，但不会重写已出版的书籍。在<strong>高保真</strong>模式下，该设置会被忽略，正如每本书的音调设置一样——该模式会重现演讲者从源材料中发出的声音，叠加个人写作风格会适得其反。</div>
+    <div class="alert-tip">您的风格会在<strong>创建每本书时复制到书中</strong>。之后完善您的个人资料会影响未来的书籍，但不会重写已出版的书籍。在<strong>高保真</strong>模式下，该设置会被忽略，正如每本书的音调设置一样——该模式会重现演讲者从源材料中发出的声音，叠加个人写作风格会适得其反。</div>
   </div>
 
   <div class="card" id="editing">
@@ -436,7 +341,7 @@ html{scroll-padding-top:6.5rem;}
     <h3>自行更改任何内容</h3>
     <p>点击章节并输入。它会自动保存，<strong>预览</strong>会在正文旁显示结果。这是免费且不限量的——打字不是我们收费的服务。</p>
     <p><strong>版本</strong>会保留每次修改前的文字，每章保留最近 30 个版本。要回退，打开一个版本并点击<strong>恢复这份文字</strong>。被替换掉的内容也会保留。</p>
-    <div class="alert-info">📄 <strong>编辑时您的文件仍然有效。</strong> 您已有的PDF、EPUB、DOCX和PPTX仍可下载，并保留<em>之前</em>的措辞，直到您点击<strong>重建文件</strong>。我们本可以在您更改一个词时立即删除它们，但仅仅因为您修正了一个错别字就剥夺您的下载权限，不如明确告知您这些文件版本落后。</div>
+    <div class="alert-info"><strong>编辑时您的文件仍然有效。</strong> 您已有的PDF、EPUB、DOCX和PPTX仍可下载，并保留<em>之前</em>的措辞，直到您点击<strong>重建文件</strong>。我们本可以在您更改一个词时立即删除它们，但仅仅因为您修正了一个错别字就剥夺您的下载权限，不如明确告知您这些文件版本落后。</div>
 
     <h3>重写某个章节</h3>
     <p>打开<strong>改写</strong>，选择本章的某一节，可选地说明要改什么（“更紧凑”“加一个具体例子”），它就会返回改写后的内容——<strong>风格、忠实度、依据和语言都与书中其余部分一致</strong>，并且读过前后两节以便衔接。正因如此，它读起来不会像一段外来文字硬塞进您的章节。</p>
@@ -445,7 +350,7 @@ html{scroll-padding-top:6.5rem;}
     <h3>校对书稿</h3>
     <p><strong>检查本章</strong>会阅读您当前所在的章节。<strong>检查全书</strong>会阅读每一章，然后找出单章无法发现的问题：同一个想法用了两个不同名称、术语在介绍之前就被使用、许下承诺却从未兑现、两章内容重复。</p>
     <p>问题按严重程度从高到低列出。每条都会引用它反对的确切文字，并给出具体的替换建议。<strong>采用</strong>会执行针对性的 AI 修正，花费 <strong>0.1 积分</strong>；或者您也可以免费自行修改。</p>
-    <div class="alert-tip">💡 <strong>为什么有些真实问题未被报告。</strong> 每个发现都必须准确引用您的文本，我们在显示之前会在章节中搜索该引用。任何找不到的内容都会被丢弃——包括偶尔模型引用略有偏差的真实问题。这是有意为之。一个每项都可信赖的列表比一个需要您自行验证的更长列表更有用，而验证正是检查本应完成的工作。</div>
+    <div class="alert-tip"><strong>为什么有些真实问题未被报告。</strong> 每个发现都必须准确引用您的文本，我们在显示之前会在章节中搜索该引用。任何找不到的内容都会被丢弃——包括偶尔模型引用略有偏差的真实问题。这是有意为之。一个每项都可信赖的列表比一个需要您自行验证的更长列表更有用，而验证正是检查本应完成的工作。</div>
     <p>检查是<strong>免费</strong>的，无论运行多少次。发现不会被保存：检查描述的是您文本当时的状态，您的下一次编辑会使它们指向不再存在的句子。</p>
 
     <h3>寻求第二意见</h3>
@@ -465,7 +370,7 @@ html{scroll-padding-top:6.5rem;}
     <h2>参考文献</h2>
     <p>在书籍部件中勾选<strong>参考文献</strong>，您的书籍末尾将增加一个来源列表，按使用各来源的章节分组。重建后即可看到——包括您几周前完成的书籍。</p>
     <p>它基于<strong>实际提供给写作者的材料</strong>构建：您提供的视频、文章和文档，以及哪些章节由哪些材料写成的记录。它不是通过询问模型它认为自己读了什么来生成的，那样会产生看似合理但可能不对应任何实际内容的引用。对于研究型书籍，这比没有参考书目更糟糕。</p>
-    <div class="alert-info">📚 默认关闭，这是有意为之。在此功能存在之前制作的每本书，在下次重新构建文件时都会自动添加参考书目——包括已经上架的书。如果您勾选后没有列出任何内容，说明您的书是由单个粘贴的转录文本写成的，没有可引用的内容，我们会省略该部分，而不是打印一个空标题。</div>
+    <div class="alert-info">默认关闭，这是有意为之。在此功能存在之前制作的每本书，在下次重新构建文件时都会自动添加参考书目——包括已经上架的书。如果您勾选后没有列出任何内容，说明您的书是由单个粘贴的转录文本写成的，没有可引用的内容，我们会省略该部分，而不是打印一个空标题。</div>
   </div>
 
   <div class="card" id="languages">
@@ -484,7 +389,7 @@ html{scroll-padding-top:6.5rem;}
       <li><strong>重写，而非翻译</strong>——亚马逊描述和7个KDP关键词，为该市场全新生成。德国读者不会搜索翻译过来的英文短语，而关键词正是该包的全部意义所在。</li>
       <li><strong>重新绘制</strong>——封面文字，使用新语言，覆盖在相同的设计上。</li>
     </ul>
-    <div class="alert-tip">💡 只提供这十二种语言，原因值得了解：版权页、目录和章节标题都针对这些语言进行了完整的本地化。如果一本书的章节是一种语言，而前置部分却是英语，那看起来就是半翻译的，这比不提供更糟。随着这些内容的本地化，会添加更多语言。</div>
+    <div class="alert-tip">只提供这十二种语言，原因值得了解：版权页、目录和章节标题都针对这些语言进行了完整的本地化。如果一本书的章节是一种语言，而前置部分却是英语，那看起来就是半翻译的，这比不提供更糟。随着这些内容的本地化，会添加更多语言。</div>
   </div>
 
   <!-- AUDIOBOOKS -->
@@ -498,9 +403,9 @@ html{scroll-padding-top:6.5rem;}
       <li><strong>高级</strong>——自然、富有表现力的配音，由Thalia、Apollo（英语）和Celeste（西班牙语）提供。<strong>仅限英语和西班牙语</strong>——高级引擎未发布其他八种语言的模型，因此德语或日语书籍使用标准声音。100 / 200 / 300音频积分。</li>
     </ul>
     <p>两种标准音色覆盖全部十种旁白语言——英语、法语、西班牙语、葡萄牙语、德语、意大利语、荷兰语、中文、日语和韩语——且每种音色在所有语言中保持同一旁白性别，因此多语言出版的书籍不会在不同版本间更换旁白。 <strong>除俄语和阿拉伯语外，所有可出版的语言均可配音。</strong> 日语仅支持旁白，适用于已用日语写成的书籍。</p>
-    <div class="alert-info">🎧 有声书从独立的<strong>音频积分</strong>余额中计费，而非您的电子书积分。撰写书籍和配音的成本差异巨大，因此将两者分开才能使电子书积分保持低价。音频积分随<strong>Pro Audio</strong>计划提供，也可在任何计划上<strong>直接购买</strong>——请参阅下文。</div>
+    <div class="alert-info">有声书从独立的<strong>音频积分</strong>余额中计费，而非您的电子书积分。撰写书籍和配音的成本差异巨大，因此将两者分开才能使电子书积分保持低价。音频积分随<strong>Pro Audio</strong>计划提供，也可在任何计划上<strong>直接购买</strong>——请参阅下文。</div>
     <p>只提供真正能朗读你书籍语言的语音，面板会明确说明，而不是悄悄显示一个更短的列表。</p>
-    <div class="alert-tip">💡 高级版比它所叙述的电子书更贵，这不是加价——用高级引擎叙述一本商业书籍确实让我们花费超过书籍的收入。标准版只花费我们几便士，这就是它便宜的原因。先试试标准版；如果你在销售有声书，高级版是值得的。</div>
+    <div class="alert-tip">高级版比它所叙述的电子书更贵，这不是加价——用高级引擎叙述一本商业书籍确实让我们花费超过书籍的收入。标准版只花费我们几便士，这就是它便宜的原因。先试试标准版；如果你在销售有声书，高级版是值得的。</div>
 
     <h3>每个部分一个文件——以及一个合并文件</h3>
     <p>每个部分您都会获得一个文件，每个文件都有播放器，以便您可以跳转到要检查的部分。部分以<strong>无损WAV母带</strong>格式存储，采用配音引擎实际生成的速率，每个部分都可以从其播放器下方的链接下载。然后勾选您想要的部分，<strong>下载为单个有声书</strong>会按书籍顺序将它们合并为一个192 kbps的MP3文件。不会重新配音，也不会花费积分——您已经为这些部分付费了。</p>
@@ -512,7 +417,7 @@ html{scroll-padding-top:6.5rem;}
     <h3>无损母带</h3>
     <p>播放器流式传输的<strong>就是</strong>母带——旁白存储为无损 PCM（WAV），播放时不会进行任何转码。每个播放器下方都有一个链接显示其大小，例如<em>无损母带 &middot; WAV 24 kHz, 34 MB</em>，点击后下载该部分，并以你的书名和章节命名，而不是<code>ch03.wav</code>。</p>
     <p>它们的<strong>保留时间与书相同</strong>，并且不是 Pro Audio 的额外功能——任何有旁白的书都有它们，包括在免费计划中使用单个音频积分包生成的书。</p>
-    <div class="alert-info">🎚️ <strong>母带是 24 kHz，不是 44.1 kHz</strong>，因为这是旁白引擎实际输出的——每一个都是原生 24 kHz。打包的 MP3 中的 44.1 kHz 是在编码时为了符合容器规范而重新采样的。将存档存储为 44.1 kHz 会使其大小翻倍且毫无益处：那只是一个带有更大数字的上采样 24 kHz 文件。</div>
+    <div class="alert-info"><strong>母带是 24 kHz，不是 44.1 kHz</strong>，因为这是旁白引擎实际输出的——每一个都是原生 24 kHz。打包的 MP3 中的 44.1 kHz 是在编码时为了符合容器规范而重新采样的。将存档存储为 44.1 kHz 会使其大小翻倍且毫无益处：那只是一个带有更大数字的上采样 24 kHz 文件。</div>
 
     <h3>分发包</h3>
     <p><strong>下载包（ZIP）</strong>一键生成聚合商要求的所有内容：</p>
@@ -524,7 +429,7 @@ html{scroll-padding-top:6.5rem;}
       <li><strong>metadata.json</strong>——标题、作者、朗读者、语言、每个文件的时长和测量电平，以及明确的<code>"narration": "digital"</code>。</li>
       <li>每个音轨都带有 ID3 标签和嵌入的封面，因此解压到 VLC 的买家看到的是书，而不是十几个匿名文件。</li>
     </ul>
-    <div class="alert-info">🔊 <strong>为什么要在文件中披露。</strong>大多数聚合商要求声明 AI 旁白。一个悄悄省略它的包不会在上传时被拒绝——而是在分发之后、已经售出之后被下架。声明它不会花费任何代价，并且是目录条目和下架之间的区别。</div>
+    <div class="alert-info"><strong>为什么要在文件中披露。</strong>大多数聚合商要求声明 AI 旁白。一个悄悄省略它的包不会在上传时被拒绝——而是在分发之后、已经售出之后被下架。声明它不会花费任何代价，并且是目录条目和下架之间的区别。</div>
 
     <h3>销售——上传前请阅读</h3>
     <p><strong>直接销售是简单的途径</strong>——Gumroad、Payhip、Shopify，或者在你自己的网站上下载。无需审批，无需音频规格审查，你可以保留利润。合并后的单个文件是这些商店期望的格式。</p>
@@ -538,7 +443,7 @@ html{scroll-padding-top:6.5rem;}
     <p><strong>聚合商是进入 Audible 的更容易的途径。</strong>Author's Republic、Kobo Writing Life 和 Spotify 的有声书计划（前 Findaway Voices）接受 AI 旁白的有声书，并分发到 Audible 的目录中，需要 AI 披露。无需协商每个标题的授权。</p>
     <p><strong>我们现在确实测量和设置音频电平。</strong>包中的每个文件和每个合并下载都会被分析并调整到大约 &minus;20 dB RMS，峰值低于 &minus;3 dB——与上面列出的相同范围——并且每个轨道的测量值都会写入<code>metadata.json</code>，这样你无需打开编辑器即可检查。响度是在语音本身上测量的，而不是与句子之间的停顿平均，这可以防止有长间隔的部分被推得比书的其余部分更响。</p>
     <p><strong>我们仍然不会告诉你文件符合 ACX 标准</strong>，因为电平是我们能证明的部分，而授权不是。一个符合规范中每个数字的文件仍然不符合 ACX 的标准流程，直到 ACX 授权该标题。技术方面是我们的；许可是你的。</p>
-    <div class="alert-info">📦 <strong>两个不同的 ZIP。</strong>音频不在你的<em>电子书</em>存档中——有声书太大，无法与 PDF 和 EPUB 放在一起。有声书在音频面板中有自己的<strong>下载包（ZIP）</strong>，如上所述。</div>
+    <div class="alert-info"><strong>两个不同的 ZIP。</strong>音频不在你的<em>电子书</em>存档中——有声书太大，无法与 PDF 和 EPUB 放在一起。有声书在音频面板中有自己的<strong>下载包（ZIP）</strong>，如上所述。</div>
   </div>
 
   <!-- FIND A TOPIC -->
@@ -552,7 +457,7 @@ html{scroll-padding-top:6.5rem;}
       <li><strong>许多亚马逊短语是现有的书名。</strong>"如何赢得朋友并影响他人"不是主题——它是该市场读者想要社交技能书籍的证据。建议的主题是底层主题，而不是要复制的标题。</li>
       <li><strong>"新闻中飙升"行不是书籍需求。</strong>它是谷歌的每日趋势搜索，主要由体育、股价和名人主导。它被单独显示并标记，因为偶尔一个真实的故事会引发一本真正的书——但大多数是噪音。</li>
     </ul>
-    <div class="alert-tip">💡 国家精确度到此为止。图书需求确实因城市而异，但没有免费数据源能细分到那个程度，所以我们不假装。</div>
+    <div class="alert-tip">国家精确度到此为止。图书需求确实因城市而异，但没有免费数据源能细分到那个程度，所以我们不假装。</div>
 
     <h3>数字的含义</h3>
     <p>这是需要理解的重要部分。需求数据来自<strong>亚马逊和谷歌自动补全</strong>当有人开始输入时——真实查询，按人们输入频率排序。它们是<strong>搜索需求信号，不是亚马逊销售排名</strong>。</p>
@@ -580,7 +485,7 @@ html{scroll-padding-top:6.5rem;}
     <p>当一本书来自研究过的主题时，其 7 个 KDP 关键词取自<strong>搜索中实际观察到的短语</strong>，而非 AI 虚构。没有人输入的关键词排名为零，因此这是可发现性上的真正差异。</p>
     <h3>成本与缓存</h3>
     <p>研究一个细分市场花费 <strong>5 积分</strong>。结果缓存 <strong>14 天</strong> —— 在该窗口内重新打开同一细分市场是免费的，且词序无关紧要（“斯多葛主义初学者”和“初学者斯多葛主义”是同一细分市场）。为概念寻找来源不额外收费。</p>
-    <div class="alert-tip">💡 如果研究中途失败，你的5积分会自动退还。如果某个细分市场没有返回有用结果，请尝试更宽泛的术语——例如“journaling”而不是“bullet journaling for INFJ nurses”。</div>
+    <div class="alert-tip">如果研究中途失败，你的5积分会自动退还。如果某个细分市场没有返回有用结果，请尝试更宽泛的术语——例如“journaling”而不是“bullet journaling for INFJ nurses”。</div>
   </div>
 
   <!-- CREDITS -->
@@ -588,7 +493,7 @@ html{scroll-padding-top:6.5rem;}
     <h2>积分与定价</h2>
     <p>TubeBook使用透明的积分系统。每个操作在确认前都会显示其成本。</p>
 
-    <div class="alert-info">🔎 <strong>在其他地方购买了“终身”或“无限”TubeBook 套餐？</strong> 那不是我们。一家以相似名称运营的独立公司通过发布网络销售；我们是 <strong>TubeBook</strong>（tubebook.org），与他们无关联。我们仅通过本网站销售，没有经销商，也从未提供终身或无限套餐 —— 我们的套餐为每月 $9、$29 和 $49，外加一次性积分包。如果你为无限升级付费，你的收据会显示卖家名称，请联系他们获取访问权限或退款。我们从未收到付款，因此无法处理这两项。</div>
+    <div class="alert-info"><strong>在别处买过 TubeBook 的“终身”或“无限”套餐？</strong>那不是我们。有一家名称相似的公司通过推广渠道销售，我们与它毫无关联。我们是 <strong>TubeBook</strong>（tubebook.org）。我们只在本站销售，没有经销商，也从未推出过终身或无限套餐——我们的套餐是每月 $9、$29、$49 和 $99，另有年付价格、自备 AI 密钥的套餐和一次性积分包。如果您为无限升级付过款，收据上会写明卖家，请联系他们获取服务或退款。我们从未收到这笔款项，因此无法处理。</div>
     <p>你的第一个来源始终包含在基础价格中，因此单来源电子书的成本与以往完全相同。5 来源的 lead magnet 成本为 30 + 4 &times; 8 = <strong>62 积分</strong>。</p>
     <table>
       <thead><tr><th>项目</th><th>积分</th></tr></thead>
@@ -629,6 +534,13 @@ html{scroll-padding-top:6.5rem;}
     </ul>
     <p>与电子书积分包一样，这些积分永不过期。如果你每月叙述超过一次，<strong>Pro Audio</strong> 更划算：它包含每月 900 音频积分，价格为 $49。</p>
     <p>章节插图每张额外消耗 1 积分（封面图免费）。确认生成前会显示准确总额。</p>
+    <h3>优惠与优惠码</h3>
+    <p>优惠进行期间，<strong>账单</strong>页面和网站上的价格都会显示优惠，并自动扣除。如果您收到了优惠码，请打开其中的链接，或在账单页面输入。</p>
+    <ul>
+      <li><strong>如果您还没有套餐：</strong>折扣适用于您选择的套餐。月付套餐按优惠说明的月数享受折扣，年付套餐则第一年享受折扣。</li>
+      <li><strong>如果您已有套餐：</strong>折扣在您升级到更贵的套餐时生效。月付套餐从变更之日起按相应月数享受折扣，年付套餐则持续到下次续费。</li>
+      <li>优惠不适用于您当前的套餐、更低的套餐、创始价格或积分包。</li>
+    </ul>
     <h3>月度配额如何运作</h3>
     <p>套餐积分是<strong>配额，而非余额</strong>。它们会在每月初补充到你的套餐月度数额，届时未使用的部分将被没收 —— 因此没有囤积，也不会失去追踪。</p>
     <p><strong>这也适用于年度计费。</strong> 年度套餐以折扣价购买十二个月的访问权限，而非一次性获得十二个月的积分：你与月度订阅者一样，每月收到相同的月度配额，每月补充。音频积分同理。</p>
@@ -698,7 +610,7 @@ html{scroll-padding-top:6.5rem;}
       <li><strong>出版文件</strong>——可直接印刷的平装书内页和全包封面、Kindle 封面、高清封面和 KDP 元数据包。高清封面和元数据包在每个套餐中都可用；平装书和 Kindle 文件需要进行任意一次购买。</li>
     </ul>
     <p>免费账户导出的 PDF 带有小型“Made with TubeBook.org”页脚标识，直至该账户进行任何购买（包括一次性积分包）。所有其他格式均可用，已购买账户的导出文件不含 TubeBook 品牌标识。</p>
-    <div class="alert-info">📦 删除电子书前，TubeBook 会提供包含所有格式及封面图片的 ZIP 压缩包。</div>
+    <div class="alert-info">删除电子书前，TubeBook 会提供包含所有格式及封面图片的 ZIP 压缩包。</div>
   </div>
 
   <!-- SELLING -->
@@ -708,7 +620,7 @@ html{scroll-padding-top:6.5rem;}
     <p>在已完成的书籍中打开<strong>书籍页面</strong>。您会获得一个可分享的公开页面，包含封面、内容简介以及每个销售渠道的按钮。请先查看预览：在您发布之前，其他人看不到该页面。</p>
     <p>选择读者用邮箱地址换取的内容：对于您销售的书籍，选择<strong>第一章</strong>；对于免费指南，选择<strong>整本书</strong>。我们会通过邮件发送链接，因此只有当邮箱主人打开该链接后，地址才算确认。</p>
     <p>您可以随时下载读者名单，也可以连接 Mailchimp、Kit 或 Brevo，已确认的读者会自动同步过去。每个方案都包含图书页面。Pro、Pro Audio、Agency 和 BYOK 方案可以隐藏“Made with TubeBook”。</p>
-    <div class="alert-tip">💡 页面会显示联系地址，因为读者会把他们的地址给您。在许多国家，一旦收集邮箱地址，您还需要一个隐私页面：请在同一个表单中添加其链接。</div>
+    <div class="alert-tip">页面会显示联系地址，因为读者会把他们的地址给您。在许多国家，一旦收集邮箱地址，您还需要一个隐私页面：请在同一个表单中添加其链接。</div>
     <h3>在 Amazon 上发布之前</h3>
     <p><strong>Amazon KDP</strong> 步骤包含要上传的文件和文本，以及一份为您书籍填好的简短清单：标题是否合适、哪些印刷设置与文件匹配，以及如何回答 Amazon 关于 AI 的问题。</p>
     <h3>每售出一本您能赚多少</h3>
@@ -746,7 +658,7 @@ html{scroll-padding-top:6.5rem;}
     <p>它标记的每个品牌或系列都附有指向美国商标注册局的一键链接，让你看到实际所有者以及商标是否有效。"MONOPOLY，注册于孩之宝"比"这可能是个品牌"信息量大得多——而且检查只需几秒钟。</p>
     <p>在<strong>所有套餐</strong>中，你可以跳过手动点击：一个按钮即可同时检查所有标记的品牌和系列，并在每个发现旁显示注册所有者、有效/失效状态和序列号。整个书籍检查花费<strong>1个积分</strong>，无论标记了多少处，且只有在看到结果后才会要求你付费——不会自动检查或收费。没有标记的书籍不会提供此选项。</p>
     <p>每个标记的链接在所有套餐中始终免费，USPTO 自己的搜索也可直接免费使用。你支付的是为你完成查询并就地显示的服务，而不是访问公共数据的费用。</p>
-    <div class="alert-tip">💡 为什么这不仅仅是商标数据库搜索：几乎每个普通英语单词都在某个类别中注册了商标。<em>Citadel</em>、<em>Moment</em>、<em>Toolbox</em>、<em>Journal</em>和<em>Living</em>都有归属。一个将你的标题与注册库匹配的工具会标记每一本写过的书，你可能会因此停止阅读。注册库用于确认特定怀疑，而非生成怀疑。</div>
+    <div class="alert-tip">为什么这不仅仅是商标数据库搜索：几乎每个普通英语单词都在某个类别中注册了商标。<em>Citadel</em>、<em>Moment</em>、<em>Toolbox</em>、<em>Journal</em>和<em>Living</em>都有归属。一个将你的标题与注册库匹配的工具会标记每一本写过的书，你可能会因此停止阅读。注册库用于确认特定怀疑，而非生成怀疑。</div>
     <h3>它不会做什么</h3>
     <p><strong>它永远不会阻止你的书</strong>，也<strong>永远不会告诉你书是安全的。</strong>当它没有发现时，它会说“未标记”——而不是“已批准”或“无问题”，因为那些是任何人都无法做出的承诺。这是自动检查，不是法律建议，它可能遗漏某些内容，也无法预测亚马逊的决定。如果你的书涉及他人的权利，清除这些仍然是你的责任——如果不确定，请咨询律师而不是检查工具。</p>
   </div>
@@ -779,26 +691,38 @@ html{scroll-padding-top:6.5rem;}
     <h2>账户与账单</h2>
     <ul>
       <li>在应用内的<strong>账单</strong>中管理你的套餐和支付方式。</li>
+      <li>您可以随时在<strong>账单</strong>页面更换套餐。新套餐更贵时，您需立即支付当期剩余时间的差价。续费日期不变，除非您在月付和年付之间切换。</li>
       <li>您可以随时取消；访问权限将持续到当前计费周期结束。</li>
+      <li><a href="https://app.tubebook.org/feedback">反馈</a>：报告问题、提出问题，或告诉大家您的书效果如何。我们会通过邮件回复，也会在同一页面回复。</li>
       <li>需要退款、发票或账户方面的帮助？请发送邮件至 <a href="mailto:support@tubebook.org">support@tubebook.org</a>.</li>
     </ul>
   </div>
 
-  <div class="alert-info" style="margin-top: 3rem;">
-    ✉ 还有问题？请发送邮件至 <a href="mailto:support@tubebook.org">support@tubebook.org</a> ——我们通常会在1个工作日内回复。
+  <div class="alert-info">
+    还有问题？请发送邮件至 <a href="mailto:support@tubebook.org">support@tubebook.org</a> ——我们通常会在1个工作日内回复。
   </div>
 </div>
 
-<footer>
-  <div class="footer-inner">
-    <div class="footer-brand">© <span id="y"></span> TubeBook · <a href="https://tubebook.org">tubebook.org</a></div>
+<!-- site:footer -->
+<footer class="site-foot">
+  <p class="footer-note">TubeBook（tubebook.org）是独立产品，<strong>与任何其他同名或类似名称的实体或AI应用无关</strong>。TubeBook仅通过tubebook.org销售——我们没有授权经销商、终身优惠或无限套餐。</p>
+  <div class="footer-in">
+    <div class="footer-brand">© <span class="year">2026</span> TubeBook。保留所有权利。</div>
     <div class="footer-links">
-      <a href="/zh/">首页</a><a href="/zh/help">帮助</a><a href="https://tubebook.org/kdp-spine-calculator">KDP 计算器</a><a href="/zh/privacy">隐私</a><a href="/zh/terms">条款</a><a href="/zh/contact">联系</a>
+      <a href="https://app.tubebook.org/outline">免费大纲</a>
+      <a href="https://app.tubebook.org/samples">样书</a>
+      <a href="https://app.tubebook.org/feedback">反馈</a>
+      <a href="https://app.tubebook.org/ideas">书籍创意</a>
+      <a href="https://app.tubebook.org/convert">免费文件转换器</a>
+      <a href="https://tubebook.org/kdp-spine-calculator">KDP 计算器</a>
+      <a href="/zh/help">帮助与教程</a>
+      <a href="/zh/privacy">隐私</a>
+      <a href="/zh/terms">条款</a>
+      <a href="/zh/contact">联系</a>
     </div>
   </div>
-  <div class="footer-note">TubeBook（tubebook.org）是独立产品，<strong>与任何其他同名或类似名称的实体或AI应用无关</strong>。TubeBook仅通过tubebook.org销售——我们没有授权经销商、终身优惠或无限套餐。</div>
 </footer>
-<script>document.getElementById('y').textContent = new Date().getFullYear();</script>
-<script src="/promo-banner.js" defer></script>
+<script src="/promo-banner.js?v=3e5fb409" defer></script>
+<!-- /site:footer -->
 </body>
 </html>

@@ -3,122 +3,23 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<link rel="icon" type="image/png" sizes="32x32" href="/favicon-tubebook_32x32.png" />
 <title>المساعدة والدروس — TubeBook</title>
 <meta name="description" content="تعلّم كيفية تحويل فيديوهات يوتيوب والمقالات والنصوص إلى كتب إلكترونية أنيقة باستخدام TubeBook — من مصدر واحد أو عدة مصادر. دروس خطوة بخطوة، واستخدام الرصيد، والتصدير، واستكشاف الأخطاء وإصلاحها." />
+<!-- site:head -->
+<meta name="theme-color" content="#ffffff" />
+<script>(function(){var t,d=document.documentElement;try{t=(document.cookie.match(/(?:^|; )tubebook_theme=(light|dark)/)||[])[1]||localStorage.getItem("tubebook-theme")}catch(e){}var k=t?t==="dark":!matchMedia("(prefers-color-scheme: light)").matches;d.classList.toggle("dark",k);document.querySelector('meta[name="theme-color"]').content=k?"#08090d":"#ffffff"})()</script>
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-tubebook_32x32.png" />
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400;1,700&family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;0,900;1,700&family=Outfit:wght@400;500;600;700&display=swap" />
+<link rel="stylesheet" href="/brand.css?v=7cfbea99" />
+<script src="/header.js?v=e7c6e585" defer></script>
+<!-- /site:head -->
 <style>
-/* ─── TUBEBOOK INNER PAGE — SHARED CSS ─── */
-*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
-:root {
-  --bg: #08090d; --bg2: #0f1118; --bg3: #14171f; --card: #131620;
-  --border: rgba(255,255,255,0.07); --border2: rgba(255,255,255,0.12);
-  --amber:#ff6b00; --amber2:#ff9542; --amber-dim: rgba(255,107,0,0.12);
-  --red: #ff3b3b; --red-dim: rgba(255,59,59,0.12);
-  --green: #2ecc71; --green-dim: rgba(46,204,113,0.11);
-  --text: #f0eee8; --muted: #7b7d8a; --muted2: #a0a3b1;
-  --radius: 14px; --radius-lg: 20px;
-}
-html { scroll-behavior: smooth; }
-body { font-family: 'Outfit', sans-serif; background: var(--bg); color: var(--text); line-height: 1.65; overflow-x: hidden; }
-a { color: var(--amber); text-decoration: none; transition: color 0.2s; }
-a:hover { color: var(--amber2); text-decoration: underline; }
-strong { color: var(--text); font-weight: 600; }
-code, kbd { background: var(--bg3); border: 1px solid var(--border); padding: 2px 7px; border-radius: 5px; font-size: .85em; font-family: 'DM Mono', 'Fira Code', monospace; color: var(--amber2); }
-
-/* NAV */
-nav { position: sticky; top: 0; z-index: 100; display: flex; align-items: center; justify-content: space-between; padding: 1rem 4rem; background: rgba(8,9,13,0.88); backdrop-filter: blur(18px); border-bottom: 1px solid var(--border); }
-.nav-logo { display: flex; align-items: center; gap: 10px; font-size: 1.2rem; font-weight: 700; color: var(--text); text-decoration: none; }
-.nav-logo:hover { text-decoration: none; }
-.logo-icon { width: 30px; height: 30px; border-radius: 8px; background: linear-gradient(135deg, #ff6b00 0%, #cc5700 100%); display: flex; align-items: center; justify-content: center; font-size: 12px; font-weight: 700; color: #fff; flex-shrink: 0; }
-.logo-text span { color: var(--amber); }
-.nav-links { display: flex; align-items: center; gap: 2rem; }
-.nav-links a { color: var(--muted2); font-size: 0.875rem; text-decoration: none; transition: color 0.2s; }
-.nav-links a:hover, .nav-links a.active { color: var(--amber); text-decoration: none; }
-.nav-cta { background: var(--amber); color: #1a1200 !important; font-size: 0.85rem; font-weight: 600; padding: 0.5rem 1.2rem; border-radius: 8px; text-decoration: none !important; transition: background 0.2s; }
-.nav-cta:hover { background: var(--amber2); }
-
-/* LAYOUT */
-.page-wrap { max-width: 860px; margin: 0 auto; padding: 0 2rem 6rem; }
-.page-header { padding: 4rem 0 2.5rem; border-bottom: 1px solid var(--border); margin-bottom: 3rem; position: relative; overflow: hidden; }
-.page-header::after { content: ''; position: absolute; top: 0; inset-inline-end: -40px; width: 340px; height: 220px; background: radial-gradient(ellipse, rgba(255,107,0,0.06) 0%, transparent 70%); pointer-events: none; }
-.breadcrumb { font-size: 0.78rem; color: var(--muted); margin-bottom: 1rem; display: flex; align-items: center; gap: 6px; }
-.breadcrumb a { color: var(--muted); text-decoration: none; }
-.breadcrumb a:hover { color: var(--amber); }
-.breadcrumb span { opacity: 0.4; }
-h1 { font-family: 'Playfair Display', serif; font-size: clamp(2rem, 5vw, 2.8rem); font-weight: 900; line-height: 1.15; letter-spacing: -0.02em; color: var(--text); }
-.page-lead { font-size: 1.05rem; color: var(--muted2); margin-top: 0.8rem; max-width: 580px; line-height: 1.7; }
-.page-meta { font-size: 0.8rem; color: var(--muted); margin-top: 0.6rem; }
-
-/* TYPOGRAPHY */
-h2 { font-family: 'Playfair Display', serif; font-size: 1.45rem; font-weight: 700; color: var(--text); margin: 3rem 0 1rem; letter-spacing: -0.01em; padding-bottom: 0.6rem; border-bottom: 1px solid var(--border); display: flex; align-items: center; gap: 10px; }
-.sec-num { font-family: 'Outfit', sans-serif; font-size: 0.7rem; font-weight: 600; color: var(--amber); background: var(--amber-dim); border: 1px solid rgba(255,107,0,0.22); padding: 0.15rem 0.55rem; border-radius: 100px; letter-spacing: 0.05em; flex-shrink: 0; }
-h3 { font-size: 0.97rem; font-weight: 600; color: var(--text); margin: 1.5rem 0 0.5rem; }
-p { color: var(--muted2); line-height: 1.75; margin-bottom: 0.8rem; }
-ul, ol { color: var(--muted2); padding-inline-start: 1.4rem; line-height: 1.75; }
-li { margin-bottom: 0.45rem; }
-
-/* CARDS */
-.card { background: var(--card); border: 1px solid var(--border); border-radius: var(--radius); padding: 1.6rem 1.8rem; margin: 1rem 0; position: relative; overflow: hidden; }
-.card::before { content: ''; position: absolute; top: 0; inset-inline-start: 0; inset-inline-end: 0; height: 1px; background: linear-gradient(90deg, transparent, rgba(255,107,0,0.18), transparent); }
-
-/* TOC */
-.toc-box { background: var(--bg2); border: 1px solid var(--border); border-radius: var(--radius); padding: 1.4rem 1.8rem; margin-bottom: 2.5rem; }
-.toc-box-title { font-size: 0.72rem; font-weight: 600; color: var(--muted); letter-spacing: 0.1em; text-transform: uppercase; margin-bottom: 0.8rem; }
-.toc-box ol { padding-inline-start: 1.2rem; }
-.toc-box li { margin-bottom: 0.3rem; }
-.toc-box a { font-size: 0.88rem; color: var(--muted2); text-decoration: none; }
-.toc-box a:hover { color: var(--amber); }
-
-/* TABLES */
-table { width: 100%; border-collapse: collapse; margin: 1rem 0; font-size: 0.9rem; }
-th { text-align:start; padding: 0.7rem 0.9rem; font-size: 0.75rem; font-weight: 600; color: var(--muted); letter-spacing: 0.06em; text-transform: uppercase; border-bottom: 1px solid var(--border2); }
-td { padding: 0.7rem 0.9rem; color: var(--muted2); border-bottom: 1px solid var(--border); }
-tr:last-child td { border-bottom: none; }
-td strong { color: var(--text); }
-
-/* PILLS */
-.pill { display: inline-block; background: var(--amber-dim); border: 1px solid rgba(255,107,0,0.25); color: var(--amber2); font-size: 0.72rem; font-weight: 600; padding: 0.2rem 0.65rem; border-radius: 100px; letter-spacing: 0.04em; margin-inline-end: 6px; vertical-align: middle; }
-
-/* ALERT BOXES */
-.alert-warn { background: rgba(255,59,59,0.07); border: 1px solid rgba(255,59,59,0.2); border-radius: var(--radius); padding: 1rem 1.2rem; margin: 1rem 0; font-size: 0.88rem; color: #ff9a9a; }
-.alert-tip { background: var(--green-dim); border: 1px solid rgba(46,204,113,0.2); border-radius: var(--radius); padding: 1rem 1.2rem; margin: 1rem 0; font-size: 0.88rem; color: #7be8a8; }
-.alert-info { background: var(--amber-dim); border: 1px solid rgba(255,107,0,0.2); border-radius: var(--radius); padding: 1rem 1.2rem; margin: 1rem 0; font-size: 0.88rem; color: var(--amber2); }
-
-/* FOOTER */
-footer { background: var(--bg2); border-top: 0.5mm solid var(--amber); padding: 2.5rem 4rem; }
-.footer-inner { max-width: 860px; margin: 0 auto; display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 1rem; }
-.footer-brand { font-size: 0.82rem; color: var(--muted); }
-.footer-brand a { color: var(--amber); text-decoration: none; }
-.footer-links { display: flex; gap: 1.8rem; flex-wrap: wrap; }
-.footer-links a { font-size: 1rem; font-weight: 600; color: var(--text); text-decoration: none; transition: color 0.2s; }
-.footer-links a:hover { color: var(--amber); }
-
-@media (max-width: 760px) {
-  nav { padding: 0.9rem 1.2rem; }
-  .nav-links { display: none; }
-  .page-wrap { padding: 0 1.2rem 4rem; }
-  footer { padding: 2rem 1.2rem; }
-}
-
-
-/* PAGE-SPECIFIC */
-.toc-nav { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 10px; margin: 1.5rem 0 2.5rem; }
-.toc-nav a { display: block; padding: 0.9rem 1.1rem; background: var(--card); border: 1px solid var(--border); border-radius: var(--radius); color: var(--muted2); font-size: 0.875rem; font-weight: 600; text-decoration: none; transition: border-color 0.2s, color 0.2s; }
-.toc-nav a:hover { border-color: rgba(255,107,0,0.4); color: var(--amber); text-decoration: none; }
-.step-list { display: flex; flex-direction: column; gap: 1rem; }
+.step-list { display: grid; gap: 1rem; margin: 1rem 0; }
 .step-row { display: flex; gap: 1rem; align-items: flex-start; }
-.step-n { flex-shrink: 0; width: 30px; height: 30px; border-radius: 50%; background: var(--amber-dim); border: 1px solid rgba(255,107,0,0.3); color: var(--amber); font-size: 0.8rem; font-weight: 700; display: flex; align-items: center; justify-content: center; margin-top: 2px; }
-.step-body { color: var(--muted2); font-size: 0.92rem; line-height: 1.65; }
-.step-body strong { color: var(--text); }
-
-
-    .footer-note { max-width: 780px; margin: 1.25rem auto 0; font-size: 0.78rem; line-height: 1.6; color: var(--muted); text-align: center; }
-    .footer-note strong { color: var(--muted2); font-weight: 600; }
-
-html{scroll-padding-top:6.5rem;}
+.step-n { flex-shrink: 0; width: 32px; height: 32px; border-radius: 50%; background: var(--amber); color: var(--on-amber); font-weight: 700; display: flex; align-items: center; justify-content: center; }
+.step-body { color: var(--muted2); }
 </style>
 <!-- i18n:begin -->
 <link rel="alternate" hreflang="en" href="https://tubebook.org/help" />
@@ -131,28 +32,32 @@ html{scroll-padding-top:6.5rem;}
 <link rel="alternate" hreflang="ar" href="https://tubebook.org/ar/help" />
 <link rel="alternate" hreflang="x-default" href="https://tubebook.org/help" />
 <link rel="canonical" href="https://tubebook.org/ar/help" />
-<script src="/lang-switcher.js" defer></script>
 <!-- i18n:end -->
 </head>
 <body>
 
-<nav>
-  <a href="/ar/" class="nav-logo" style="padding:0;">
-    <img src="/logo-tubebook-1500x450.png" alt="TubeBook" style="height:48px;width:auto;display:block;" />
-  </a>
-  <div class="nav-links">
-    <a href="/ar/help" class="active">المساعدة</a>
-    <a href="/ar/privacy">الخصوصية</a>
-    <a href="/ar/terms">الشروط</a>
-    <a href="/ar/contact">اتصل بنا</a>
+<!-- site:header -->
+<nav class="site-nav">
+  <div class="nav-in">
+    <a href="/ar/" class="nav-logo"><img class="logo-light" src="/assets/logo-light.png" width="152" height="40" alt="TubeBook" /><img class="logo-dark" src="/assets/logo-dark.png" width="152" height="40" alt="TubeBook" /></a>
+    <div class="nav-links">
+      <a href="/ar/#features">المزايا</a>
+      <a href="https://app.tubebook.org/outline">مخطط مجاني</a>
+      <a href="https://app.tubebook.org/samples">نماذج كتب</a>
+      <a href="https://app.tubebook.org/convert">تحويل</a>
+      <a href="/ar/#pricing">الأسعار</a>
+      <a href="/ar/help" class="active" aria-current="page">المساعدة</a>
+    </div>
+    <div class="nav-tools"><a href="https://app.tubebook.org/login" class="nav-login">تسجيل الدخول</a></div>
+    <a href="https://app.tubebook.org/signup" class="nav-cta">ابدأ مجانًا</a>
   </div>
-  <a href="https://app.tubebook.org" class="nav-cta">افتح التطبيق ←</a>
 </nav>
+<!-- /site:header -->
 
 <div class="page-wrap">
   <div class="page-header">
-    <div class="breadcrumb"><a href="/ar/">الرئيسية</a><span>/</span>المساعدة والدروس</div>
-    <h1>المساعدة والدروس</h1>
+    <div class="breadcrumb"><a href="/ar/">الرئيسية</a><span>/</span>المساعدة والدروس التعليمية</div>
+    <h1>المساعدة والدروس التعليمية</h1>
     <p class="page-lead">كل ما تحتاجه لتحويل فيديوهات يوتيوب والمقالات والمستندات ومخطوطاتك إلى كتب إلكترونية قابلة للنشر باستخدام TubeBook.</p>
   </div>
 
@@ -215,7 +120,7 @@ html{scroll-padding-top:6.5rem;}
       <li><strong>كتاب تجاري كامل</strong> — طويل، 10-14 فصلاً، أكثر من 25,000 كلمة. أعمق هيكل وتنسيق. <strong>100 رصيد.</strong></li>
     </ul>
     <p>تُنشئ الخطة المجانية مغناطيسات العملاء. أي عملية شراء — تكفي حزمة أرصدة بـ 5$ — تفتح الكتاب القصير والكتاب التجاري الكامل؛ وبعدها لا يحدّ الطولَ إلا رصيدُك.</p>
-    <div class="alert-tip">💡 تقديرات الصفحات مبنية على عدد الكلمات وحجم القطع، لذا يظهر الكتاب نفسه بعدد صفحات أقل في القطع الأكبر. إذا كنت تخطط لبيع كتاب ورقي، انتبه لتقدير الصفحات في صفحة الإنشاء: لن تطبع أمازون أقل من 24 صفحة. الكتاب القصير بمقاس 6″ × 9″ يتجاوزها بسهولة؛ في 8.5″ × 11″ قد لا يتجاوزها.</div>
+    <div class="alert-tip">تقديرات الصفحات مبنية على عدد الكلمات وحجم القطع، لذا يظهر الكتاب نفسه بعدد صفحات أقل في القطع الأكبر. إذا كنت تخطط لبيع كتاب ورقي، انتبه لتقدير الصفحات في صفحة الإنشاء: لن تطبع أمازون أقل من 24 صفحة. الكتاب القصير بمقاس 6″ × 9″ يتجاوزها بسهولة؛ في 8.5″ × 11″ قد لا يتجاوزها.</div>
     <h3>أوضاع الدقة</h3>
     <ul>
       <li><strong>دقة عالية</strong> — يتبع البنية والأسماء والأفكار الدقيقة لمصدرك. لإعادة استخدام المحتوى الخاص بك فقط.</li>
@@ -235,7 +140,7 @@ html{scroll-padding-top:6.5rem;}
       <li><strong>مستند</strong> — ملف <strong>.docx</strong> أو <strong>.pptx</strong> أو <strong>.pdf</strong>، إما مرفوع من جهاز الكمبيوتر الخاص بك (حتى 25 ميجابايت) أو مرتبط بعنوان URL. مخطوطات Word، وعروض الشرائح، والأوراق البحثية، والتقارير، وملاحظات الدورة التدريبية كلها تعمل.</li>
     </ul>
     <p>تختار <em>مستند</em> ولا شيء آخر — يحدد TubeBook التنسيق من الملف نفسه، وليس من اسمه، لذا فإن ملف <code>.docx</code> الذي هو في الحقيقة PDF يُقرأ على أنه PDF بدلاً من الفشل لاحقًا.</p>
-    <div class="alert-tip">💡 يتم رفض <strong>PDF الممسوح ضوئيًا</strong> — الصفحات التي هي صور لنص، ولا يمكن تحديد أي شيء فيها — مع سبب واضح بدلاً من استيعابه كمصدر فارغ. قم بتصدير PDF جديد من الملف الأصلي، أو الصق النص.</div>
+    <div class="alert-tip">يتم رفض <strong>PDF الممسوح ضوئيًا</strong> — الصفحات التي هي صور لنص، ولا يمكن تحديد أي شيء فيها — مع سبب واضح بدلاً من استيعابه كمصدر فارغ. قم بتصدير PDF جديد من الملف الأصلي، أو الصق النص.</div>
     <p>تكلفة المستند هي نفس تكلفة صفحة الويب تمامًا: لا رصيد نص يوتيوب، ولا استدعاء بحث. يتم التحليل داخل TubeBook.</p>
     <p>أعطِ كل مصدر تسمية اختيارية لتتمكن من التعرف عليه لاحقًا. يتم ترقيم المصادر <strong>S1، S2، S3…</strong> بالترتيب الذي أضفتها به.</p>
     <p>تُكتب الكتب بـ 12 لغة. الفيديو بلغة أخرى، كالهندية مثلًا، يعطيك كتابًا بالإنجليزية ما لم تختر لغة مختلفة. يُخبرك النموذج فور وضع الرابط في الحقل.</p>
@@ -252,7 +157,7 @@ html{scroll-padding-top:6.5rem;}
       <li>يتم وضع علامة على كل فصل بالمصادر التي يعتمد عليها — سترى رقاقات مثل <strong>S1</strong>، <strong>S4</strong> بجانبه في مراجعة المخطط.</li>
       <li>عند الكتابة، يُعطى كل فصل النص الكامل لمصادره فقط، فيعمل من تفاصيل حقيقية بدلًا من ملخص مشترك.</li>
     </ol>
-    <div class="alert-tip">💡 المصادر هي أفضل جهد. إذا كان أحد الروابط معطلاً أو محجوبًا، يتم تخطيه ويظل الكتاب مبنيًا من الباقي — سترى "1 من 6 مصادر لم يتمكن من قراءتها" على لوحة التحكم. يفشل كتابك الإلكتروني فقط إذا تعذر قراءة <em>أي</em> منها، وفي هذه الحالة يتم استرداد الأرصدة تلقائيًا.</div>
+    <div class="alert-tip">المصادر هي أفضل جهد. إذا كان أحد الروابط معطلاً أو محجوبًا، يتم تخطيه ويظل الكتاب مبنيًا من الباقي — سترى "1 من 6 مصادر لم يتمكن من قراءتها" على لوحة التحكم. يفشل كتابك الإلكتروني فقط إذا تعذر قراءة <em>أي</em> منها، وفي هذه الحالة يتم استرداد الأرصدة تلقائيًا.</div>
     <p><strong>كم عدد المصادر التي يمكنني استخدامها؟</strong> يمكن لكل خطة دمج ما يصل إلى 25 مصدرًا لكل كتاب إلكتروني. المصدر الأول مشمول في سعر الكتاب وكل مصدر إضافي يكلف 8 أرصدة.</p>
 
     <h3>لصق مخطوطة كاملة</h3>
@@ -266,7 +171,7 @@ html{scroll-padding-top:6.5rem;}
     <h3>الصور</h3>
     <p>الغلاف وفنون الفصول متاحة في كل الخطة. لكل موضع يمكنك رسم خيارات بالذكاء الاصطناعي، أو البحث عن صور فوتوغرافية مخزنة، أو رفع صورتك الخاصة. تكلفة الرسوم التوضيحية للفصول المولّدة بالذكاء الاصطناعي هي رصيد واحد لكل صورة؛ البحث عن الصور المخزنة والرفع لا يستهلكان رصيد توليد الصور.</p>
     <p>لست مقيدًا بما يخرج — انظر <a href="#artwork">الغلاف والرسوم التوضيحية</a> لاختيار بين الخيارات، أو رفع غلافك الخاص، أو توجيه الفنان، أو وضع صورة كل فصل تلقائيًا أو بعد قسم وفقرة محددين.</p>
-    <div class="alert-tip">💡 للحصول على أفضل جودة، راجع وعدّل المسودة المُعدّة بالذكاء الاصطناعي قبل الموافقة عليها — نطاق الفصل يحدد الكتاب بأكمله، ولا يُكتب شيء حتى توافق.</div>
+    <div class="alert-tip">للحصول على أفضل جودة، راجع وعدّل المسودة المُعدّة بالذكاء الاصطناعي قبل الموافقة عليها — نطاق الفصل يحدد الكتاب بأكمله، ولا يُكتب شيء حتى توافق.</div>
   </div>
 
   <!-- DESIGN -->
@@ -281,7 +186,7 @@ html{scroll-padding-top:6.5rem;}
       <li><strong>مخصص — أي حجم من 11 إلى 20 نقطة.</strong></li>
     </ul>
     <p>في كتاب بخط كبير، تحتفظ الصفحات التمهيدية بمقياسها الخاص: يبقى إشعار الحقوق وفهرس التفاصيل عند 12 نقطة، لأن صفحة الحقوق مضبوطة على 16 نقطة تبدو كخطأ وليس كلفتة.</p>
-    <div class="alert-warn">⚠️ <strong>تغيير حجم الخط يغير عدد الصفحات</strong>، وعدد الصفحات يحدد عرض ظهر الكتاب في الغلاف الورقي. إذا غيّرته على كتاب منشور بالفعل على KDP، يجب عليك إعادة رفع <strong>كل من</strong> المحتوى الداخلي والغلاف — فالغلاف القديم لن يناسب بعد الآن.</div>
+    <div class="alert-warn"><strong>تغيير حجم الخط يغير عدد الصفحات</strong>، وعدد الصفحات يحدد عرض ظهر الكتاب في الغلاف الورقي. إذا غيّرته على كتاب منشور بالفعل على KDP، يجب عليك إعادة رفع <strong>كل من</strong> المحتوى الداخلي والغلاف — فالغلاف القديم لن يناسب بعد الآن.</div>
 
     <h3>الخطوط والمقاس</h3>
     <p>اختر خطوطًا منفصلة للعناوين والعنوان الفرعي والنص من اثنتي عشرة عائلة، وثمانية مقاسات قص من KDP من 5″ × 8″ إلى 8.5″ × 11″، وبورتريه أو أفقي، وورق أبيض أو كريمي. الورق الكريمي أثقل قليلاً، مما يؤثر على الظهر.</p>
@@ -296,7 +201,7 @@ html{scroll-padding-top:6.5rem;}
     <h3>اختيار الغلاف</h3>
     <p><strong>ارسم 3 خيارات</strong> يمنحك ثلاثة أغلفة جنبًا إلى جنب. تبقى في قائمة مختصرة، لذا فالغلاف الذي أعجبك قبل أربع محاولات ما زال موجودًا. عندما تضغط <strong>استخدم هذا الغلاف</strong>، يعيد TubeBook رسم صفحة الغلاف وغلاف Kindle والغلاف الورقي ويعيد بناء ملفاتك — فصولك ورسومك التوضيحية تبقى دون تغيير.</p>
     <p>ثلاثة خيارات لكل ضغطة، واحد لكل <em>فكرة</em> وليس ثلاثة تجسيدات لفكرة واحدة. إذا ضغطت مرة أخرى تحصل على ثلاث أفكار جديدة، وليس نفس الثلاثة معاد رسمها.</p>
-    <div class="alert-tip">💡 <strong>رسم غلاف جديد</strong> هو الطريق السريع: يرسم صورة واحدة ويعيد بناء ملفاتك فورًا. ارسم خيارات بدلًا من ذلك إن أردت المقارنة أولًا.</div>
+    <div class="alert-tip"><strong>رسم غلاف جديد</strong> هو الطريق السريع: يرسم صورة واحدة ويعيد بناء ملفاتك فورًا. ارسم خيارات بدلًا من ذلك إن أردت المقارنة أولًا.</div>
 
     <h3>رفع غلافك الخاص</h3>
     <p>هل لديك عمل فني من مصمم، أو صورة فوتوغرافية تملكها؟ <strong>ارفع صورتك الخاصة</strong> يضعها مباشرة في القائمة المختصرة بجانب الخيارات المرسومة.</p>
@@ -306,7 +211,7 @@ html{scroll-padding-top:6.5rem;}
     <p>يكتب TubeBook توجيهاته الفنية الخاصة من عنوانك وموضوعك وقائمة فصولك. هذا تخمين معقول وهو مجرد تخمين — قد تريد رسومات خطية بالحبر، أو فترة زمنية، أو لوحة ألوان، أو لا تريد أشخاصًا إطلاقًا. <strong>الموجز الفني</strong> هو المكان الذي تقول فيه ذلك، بكلماتك الخاصة:</p>
     <p><em>"رسومات خطية دقيقة بالحبر، بلون بني دافئ، بدون صور فوتوغرافية. أظهر أشخاصًا حقيقيين في بيئات يومية."</em></p>
     <p>موجز واحد يغطي <strong>كل من</strong> الغلاف والرسوم التوضيحية للفصول، عن قصد — كتاب غلافه نقش خشبي وفصوله ألوان مائية يبدو أسوأ من أي من الخيارين إذا طُبق باستمرار. ينطبق على الغلاف أو الرسم التوضيحي التالي الذي ترسمه، لذا احفظه أولاً، ثم ارسم.</p>
-    <div class="alert-tip">💡 لا يمكن للموجز أن يطلب حروفًا. العمل الفني خالٍ من الكلمات عن قصد — عنوانك الحقيقي يُركب فوقه لاحقًا — لذا فإن طلب عنوان أو تسمية توضيحية في الصورة يُعبر عنه من خلال الصور بدلاً من ذلك. يوفر عليك غلافًا بعنوان مكرر، مرة بنص AI مشوه.</div>
+    <div class="alert-tip">لا يمكن للموجز أن يطلب حروفًا. العمل الفني خالٍ من الكلمات عن قصد — عنوانك الحقيقي يُركب فوقه لاحقًا — لذا فإن طلب عنوان أو تسمية توضيحية في الصورة يُعبر عنه من خلال الصور بدلاً من ذلك. يوفر عليك غلافًا بعنوان مكرر، مرة بنص AI مشوه.</div>
 
     <h3>مراجعة رسوم الفصول</h3>
     <p><strong>صور الفصول</strong>، في الخطوة نفسها، تعرض كل فصل مع صوره. ولكل صورة يمكنك:</p>
@@ -339,7 +244,7 @@ html{scroll-padding-top:6.5rem;}
       <li><strong>مصادري ومعرفة الذكاء الاصطناعي</strong> — تبقى مصادرك العمود الفقري، وقد يضيف الذكاء الاصطناعي خلفية راسخة حيث تفيد فعلًا. الكتب المبنية بهذه الطريقة تحمل شارة على لوحة التحكم لتتعرف عليها لاحقًا.</li>
     </ul>
     <p><strong>لا يجوز لأي من الإعدادين اختلاق الأدلة.</strong> في كليهما يُمنع النموذج من اختلاق إحصاءات أو دراسات أو استشهادات أو اقتباسات، ومن نسبة أي شيء إلى شخص أو مؤسسة مسمّاة لم ترد في مصادرك. «مصادري ومعرفة الذكاء الاصطناعي» تعني <em>أضِف خلفية</em>، ولا تعني أبدًا <em>أضِف أدلة</em>.</p>
-    <div class="alert-tip">💡 لماذا <em>مصادري فقط</em> هو الافتراضي: إنه الإعداد الوحيد الذي يمكنك أن تضمنه حقًا. كل حقيقة في الكتاب تعود إلى شيء اخترته. إذا قمت بالتبديل إلى الآخر، تحقق من أي شيء لا يمكنك تتبعه إلى مصدر قبل النشر.</div>
+    <div class="alert-tip">لماذا <em>مصادري فقط</em> هو الافتراضي: إنه الإعداد الوحيد الذي يمكنك أن تضمنه حقًا. كل حقيقة في الكتاب تعود إلى شيء اخترته. إذا قمت بالتبديل إلى الآخر، تحقق من أي شيء لا يمكنك تتبعه إلى مصدر قبل النشر.</div>
     <p>اجمع <strong>مصادري فقط</strong> مع <strong>دقة عالية</strong> وستحصل على وضع "إعادة هيكلة مخطوطتي الخاصة" حقيقي — مادتك هي الشيء الوحيد المسموح به.</p>
     <p>فارق دقيق يستحق الذكر، لأن الإعدادين يبدوان متصادمين: على <strong>دقة منخفضة</strong> مع <em>مصادري فقط</em>، يكتب الذكاء الاصطناعي نثرًا أصليًا ورسومًا توضيحية أصلية لنقاطك، لكنه لا يجوز له اختلاق حقائق لملء الفراغات. الرقم المختلق مختلق سواء استبدل رقمًا حقيقيًا أم لا.</p>
 
@@ -357,11 +262,11 @@ html{scroll-padding-top:6.5rem;}
       <li><strong>مقدمة</strong> و <strong>خاتمة</strong></li>
       <li><strong>دعوة لاتخاذ إجراء</strong>، <strong>عن المؤلف</strong>، <strong>اتصال / الغلاف الخلفي</strong></li>
     </ul>
-    <div class="alert-tip">💡 إذا قمت بإلغاء تحديد المقدمة أو الخاتمة <em>في مرحلة المخطط التفصيلي</em>، فلن يتم كتابتهما أبدًا، وبالتالي لن تدفع مقابل إنشائهما. وإذا قمت بإلغاء تحديدهما لاحقًا، فسيتم استبعادهما فقط من الملفات.</div>
+    <div class="alert-tip">إذا قمت بإلغاء تحديد المقدمة أو الخاتمة <em>في مرحلة المخطط التفصيلي</em>، فلن يتم كتابتهما أبدًا، وبالتالي لن تدفع مقابل إنشائهما. وإذا قمت بإلغاء تحديدهما لاحقًا، فسيتم استبعادهما فقط من الملفات.</div>
     <h3>كيف ينتهي كل فصل</h3>
     <p>افتراضيًا، ينتهي كل فصل بقائمة <strong>الوجبات الرئيسية</strong> ومطالبة قصيرة <strong>للتأمل</strong>. يمكنك الآن إيقاف تشغيلهما — بشكل منفصل — للحصول على كتاب يُقرأ كنثر فقط.</p>
     <p>على عكس الأجزاء أعلاه، يمكن إزالتها من كتاب <em>مكتوب بالفعل</em>: يتم استبعادها عند إنشاء الملفات، لذا فإن إلغاء تحديد أحدها وإعادة البناء <strong>مجاني ولا يعيد كتابة أي شيء</strong>. أعد تحديده وسيعود.</p>
-    <div class="alert-tip">💡 إذا رأيت سابقًا فصلًا بعنوان "الخلاصات الرئيسية" ولا يوجد تحته محتوى، فقد تم إصلاح ذلك: أي عنوان لا يوجد تحته محتوى يُحذف الآن من الملفات، مهما كان نصه.</div>
+    <div class="alert-tip">إذا رأيت سابقًا فصلًا بعنوان "الخلاصات الرئيسية" ولا يوجد تحته محتوى، فقد تم إصلاح ذلك: أي عنوان لا يوجد تحته محتوى يُحذف الآن من الملفات، مهما كان نصه.</div>
 
     <h3>تغيير رأيك لاحقًا</h3>
     <p>في أي كتاب منتهٍ، افتح <strong>الصفحات المضمّنة</strong> في خطوة <strong>الغلاف</strong> لتعديل الاختيار وإعادة بناء الملفات. هذا <strong>مجاني ولا يكلّف أي رصيد</strong> — تُجمَّع هذه الأجزاء عند بناء الملفات، فلا يُعاد كتابة شيء.</p>
@@ -373,7 +278,7 @@ html{scroll-padding-top:6.5rem;}
 
     <h3>التقديم</h3>
     <p>التقديم يكتبه شخص آخر — زميل أو مرشد أو صوت معروف في مجالك. اذكر اسمه وبياناته الاعتبارية وموقعه وتاريخه، ثم اكتب النص بنفسك أو اطلب من TubeBook صياغته بناءً على موضوع كتابك وفصوله الفعلية.</p>
-    <div class="alert-tip">💡 إذا استخدمت النسخة المُعدّة، اطلب من الشخص المذكور قراءتها والموافقة عليها قبل النشر. فهي تحمل اسمه، لا اسمك.</div>
+    <div class="alert-tip">إذا استخدمت النسخة المُعدّة، اطلب من الشخص المذكور قراءتها والموافقة عليها قبل النشر. فهي تحمل اسمه، لا اسمك.</div>
 
     <h3>رموز QR</h3>
     <p>يمكنك إضافة رمز QR إلى صفحة عن المؤلف، يشير إلى موقعك الإلكتروني أو صفحة كتابك على أمازون أو أي مكان آخر. يُطبع في <strong>النسخة الورقية فقط</strong> — في إصدار Kindle أو EPUB، ينقر القارئ على رابط بدلاً من ذلك، لذا سيشغل مساحة فقط.</p>
@@ -408,7 +313,7 @@ html{scroll-padding-top:6.5rem;}
     <h3>ما الذي يغيّره القالب فعليًا؟</h3>
     <p>يحدد الطول وأسلوب الكتابة وعدد الرسوم التوضيحية والكتل التي ينتهي بها كل فصل — ويغير <strong>كيفية بناء الفصل</strong>. يستخدم الدليل الميداني نفس الإيقاعات الثلاث بنفس الترتيب في كل مرة، لذا يمكنك توقع شكل الفصل التالي والانتقال إلى الجزء الذي تحتاجه. لا يشير القارئ اليومي أبدًا إلى مدخل آخر، لذا فإن الفتح العشوائي يعمل دائمًا. يعطي كتاب التمارين مساحة أكبر لعمل القارئ أكثر من شرحك.</p>
 
-    <div class="alert-tip">💡 <strong>القوالب تملأ الإعدادات — لا تقفلها.</strong> اختر واحدًا وسيتغير الطول والنبرة وكتل الفصل أدناه لتناسبه؛ غيّر أيًا منها لاحقًا وسيفوز اختيارك. إذا كنت تريد نسخة من تسعة فصول من قالب من اثني عشر فصلًا، فلا شيء يمنعك.</div>
+    <div class="alert-tip"><strong>القوالب تملأ الإعدادات — لا تقفلها.</strong> اختر واحدًا وسيتغير الطول والنبرة وكتل الفصل أدناه لتناسبه؛ غيّر أيًا منها لاحقًا وسيفوز اختيارك. إذا كنت تريد نسخة من تسعة فصول من قالب من اثني عشر فصلًا، فلا شيء يمنعك.</div>
 
     <p>اختيار القالب اختياري. تخطّه وستُولد الكتب تمامًا كما كانت دائمًا — والكتب التي صنعتها قبل وجود القوالب تبقى دون تغيير، حتى عند إعادة بناء ملفاتها.</p>
   </div>
@@ -421,12 +326,12 @@ html{scroll-padding-top:6.5rem;}
     <p>تُقرأ عينتك مرة واحدة ويُستخلص منها <strong>وصفٌ لأسلوبك في الكتابة</strong>: طول الجملة ومدى تنوعه، وما إذا كنت تخاطب القارئ مباشرة، وكيف تفتتح القسم وتختتمه، وعاداتك في الترقيم، وما لا تفعله أبدًا. يُعرض عليك هذا الوصف مع بعض الملاحظات القصيرة، لتحكم بنفسك إن كان قد أصاب في وصفك.</p>
     <p>كل فصل من كل كتاب تولده بعد ذلك يُكتب مع هذا الوصف أمام الكاتب. يحل محل إعداد النبرة العام، الذي كان سابقًا جملة واحدة — وهذا هو السبب الكامل وراء كونه يُحدث فرقًا مرئيًا.</p>
 
-    <div class="alert-info">🔒 <strong>هذا ليس تدريبًا لنماذج الذكاء الاصطناعي، وكتاباتك ملكك.</strong> لا يتم ضبط أي نموذج، ولا يُستخدم أي شيء ترفعه في كتب الآخرين، وتُحذف ملفاتك <strong>بمجرد قراءتها</strong>. لا يُحتفظ إلا بالوصف ومقتطفات قصيرة — المقتطفات حتى يمكن إعادة استخلاص الوصف عند إضافة عينة أخرى. تعليمنا أسلوبك لا يعني منحنا نسخة دائمة من مخطوطتك.</div>
+    <div class="alert-info"><strong>هذا ليس تدريبًا لنماذج الذكاء الاصطناعي، وكتاباتك ملكك.</strong> لا يتم ضبط أي نموذج، ولا يُستخدم أي شيء ترفعه في كتب الآخرين، وتُحذف ملفاتك <strong>بمجرد قراءتها</strong>. لا يُحتفظ إلا بالوصف ومقتطفات قصيرة — المقتطفات حتى يمكن إعادة استخلاص الوصف عند إضافة عينة أخرى. تعليمنا أسلوبك لا يعني منحنا نسخة دائمة من مخطوطتك.</div>
 
     <h3>ما سيفعله وما لن يفعله</h3>
     <p>إنه يغير النبرة والإيقاع والمفردات، وهو أكبر رافعة على طريقة قراءة الكتاب المولد. لن يجعل الكتابة لا يمكن تمييزها عن كتابتك، ونفضل أن نقول ذلك بدلًا من أن تكتشفه بنفسك. بضع صفحات تعمل أفضل بكثير من بضع فقرات: فقرة واحدة حادثة، وبضع صفحات أسلوب.</p>
 
-    <div class="alert-tip">💡 يُنسخ أسلوبك <strong>إلى كل كتاب عند إنشائه</strong>. تحسين ملفك الشخصي لاحقًا يغيّر الكتب المستقبلية ولا يعيد كتابة أي كتاب نشرته بالفعل. في وضع <strong>High Fidelity</strong> يُتجاهل الأسلوب تمامًا، كما هو الحال مع إعداد النبرة لكل كتاب — فهذا الوضع يعيد إنتاج صوت المتحدث نفسه من المصدر، وإضافة أسلوب شخصي فوقه سيفسد الغاية.</div>
+    <div class="alert-tip">يُنسخ أسلوبك <strong>إلى كل كتاب عند إنشائه</strong>. تحسين ملفك الشخصي لاحقًا يغيّر الكتب المستقبلية ولا يعيد كتابة أي كتاب نشرته بالفعل. في وضع <strong>High Fidelity</strong> يُتجاهل الأسلوب تمامًا، كما هو الحال مع إعداد النبرة لكل كتاب — فهذا الوضع يعيد إنتاج صوت المتحدث نفسه من المصدر، وإضافة أسلوب شخصي فوقه سيفسد الغاية.</div>
   </div>
 
   <div class="card" id="editing">
@@ -436,7 +341,7 @@ html{scroll-padding-top:6.5rem;}
     <h3>غيّر أي شيء بنفسك</h3>
     <p>انقر داخل فصل واكتب. يُحفظ تلقائيًا، وتعرض <strong>المعاينة</strong> النتيجة بجوار النص. هذا مجاني وغير محدود — الكتابة ليست خدمة نتقاضى عليها.</p>
     <p>تحتفظ <strong>الإصدارات</strong> بالنص السابق لكل تغيير، آخر 30 لكل فصل. للعودة، افتح إصدارًا واضغط <strong>أعد هذا النص</strong>. وما يُستبدل به يُحفظ أيضًا.</p>
-    <div class="alert-info">📄 <strong>ملفاتك تبقى صالحة أثناء التحرير.</strong> ملفات PDF و EPUB و DOCX و PPTX التي لديك تبقى قابلة للتنزيل وتحتفظ بالصياغة <em>السابقة</em> حتى تضغط <strong>إعادة بناء الملفات</strong>. كان يمكننا حذفها فور تغييرك لأي كلمة، لكن سحب تنزيلاتك لأنك صححت خطأً إملائيًا أسوأ من إخبارك بوضوح أنها نسخة متأخرة.</div>
+    <div class="alert-info"><strong>ملفاتك تبقى صالحة أثناء التحرير.</strong> ملفات PDF و EPUB و DOCX و PPTX التي لديك تبقى قابلة للتنزيل وتحتفظ بالصياغة <em>السابقة</em> حتى تضغط <strong>إعادة بناء الملفات</strong>. كان يمكننا حذفها فور تغييرك لأي كلمة، لكن سحب تنزيلاتك لأنك صححت خطأً إملائيًا أسوأ من إخبارك بوضوح أنها نسخة متأخرة.</div>
 
     <h3>أعد كتابة قسم</h3>
     <p>افتح <strong>إعادة الكتابة</strong> واختر أحد أقسام الفصل، ويمكنك أن تحدد ما ينبغي تغييره («اجعله أكثر إحكامًا»، «أضف مثالًا ملموسًا»)، فيعود مُعاد الكتابة — <strong>بالأسلوب نفسه والدقة نفسها والاستناد نفسه واللغة نفسها التي في بقية كتابك</strong>، بعد أن قرأ القسمين المجاورين ليتصل الكلام. هذا الأخير هو ما يمنعه من أن يُقرأ كفقرة غريبة أُلقيت في فصل من فصولك.</p>
@@ -445,7 +350,7 @@ html{scroll-padding-top:6.5rem;}
     <h3>دقق المخطوطة</h3>
     <p><strong>افحص هذا الفصل</strong> يقرأ الفصل الذي أنت فيه. <strong>تحقق من الكتاب كاملاً</strong> يقرأ كل فصل ثم يبحث عن المشكلات التي لا يُظهرها أي فصل بمفرده: الفكرة نفسها باسمين مختلفين، ومصطلح يُستخدم قبل تقديمه، ووعد يُقطع ولا يُوفى، وفصلان يتناولان الموضوع نفسه.</p>
     <p>تُعرض النتائج من الأسوأ أولًا. كل نتيجة تقتبس الكلمات التي تعترض عليها بالضبط، وتتضمن بديلًا مقترحًا ملموسًا. <strong>استخدم هذا</strong> ينفّذ تصحيح الذكاء الاصطناعي الموجّه مقابل <strong>0.1 رصيد</strong>، أو غيّر الكلمات بنفسك مجانًا.</p>
-    <div class="alert-tip">💡 <strong>لماذا لا تُبلغ عن بعض المشكلات الحقيقية.</strong> كل نتيجة يجب أن تقتبس نصك بدقة، ونبحث عن ذلك الاقتباس في الفصل قبل عرضه. أي شيء لا نجده يُهمل — بما في ذلك أحيانًا مشكلة حقيقية اقتبسها النموذج بشكل خاطئ قليلًا. هذا مقصود. قائمة يمكن الوثوق بكل عنصر فيها أكثر فائدة من قائمة أطول تحتاج إلى التحقق منها بنفسك، وهو ما كان الفحص يهدف إلى توفيره.</div>
+    <div class="alert-tip"><strong>لماذا لا تُبلغ عن بعض المشكلات الحقيقية.</strong> كل نتيجة يجب أن تقتبس نصك بدقة، ونبحث عن ذلك الاقتباس في الفصل قبل عرضه. أي شيء لا نجده يُهمل — بما في ذلك أحيانًا مشكلة حقيقية اقتبسها النموذج بشكل خاطئ قليلًا. هذا مقصود. قائمة يمكن الوثوق بكل عنصر فيها أكثر فائدة من قائمة أطول تحتاج إلى التحقق منها بنفسك، وهو ما كان الفحص يهدف إلى توفيره.</div>
     <p>الفحص <strong>مجاني</strong>، مهما كررته. النتائج لا تُحفظ: الفحص يصف نصك في تلك اللحظة، وتعديلك التالي سيجعلها تشير إلى جمل لم تعد موجودة.</p>
 
     <h3>اطلب رأيًا ثانيًا</h3>
@@ -465,7 +370,7 @@ html{scroll-padding-top:6.5rem;}
     <h2>المراجع</h2>
     <p>فعّل <strong>المراجع</strong> في أجزاء الكتاب وسيكتسب كتابك قائمة مصادر في النهاية، مجمعة حسب الفصل الذي استخدم كل مصدر. أعد البناء وستظهر — حتى على كتاب أنهيته منذ أسابيع.</p>
     <p>تُبنى من <strong>المادة التي أُعطيت للكاتب فعليًا</strong>: الفيديوهات والمقالات والمستندات التي قدمتها، وسجل أي الفصول كُتبت من أي مصدر. لا تُنشأ بسؤال نموذج عما يعتقد أنه قرأ، مما قد ينتج استشهادات تبدو معقولة لكنها لا تطابق أي شيء. بالنسبة لكتاب قائم على البحث، هذا أسوأ من عدم وجود ببليوغرافيا إطلاقًا.</p>
-    <div class="alert-info">📚 معطلة افتراضيًا عن قصد. كل كتاب صُنع قبل وجود هذه الميزة سيكتسب ببليوغرافيا في المرة التالية التي تُعاد فيها بناء ملفاته — بما في ذلك الكتب المعروضة للبيع. إذا حددتها ولم يُدرج شيء، فكتابك كُتب من نص لصق واحد لا يحتوي على مصادر، ونحذف القسم بدل طباعة عنوان فارغ.</div>
+    <div class="alert-info">معطلة افتراضيًا عن قصد. كل كتاب صُنع قبل وجود هذه الميزة سيكتسب ببليوغرافيا في المرة التالية التي تُعاد فيها بناء ملفاته — بما في ذلك الكتب المعروضة للبيع. إذا حددتها ولم يُدرج شيء، فكتابك كُتب من نص لصق واحد لا يحتوي على مصادر، ونحذف القسم بدل طباعة عنوان فارغ.</div>
   </div>
 
   <div class="card" id="languages">
@@ -484,7 +389,7 @@ html{scroll-padding-top:6.5rem;}
       <li><strong>مُعاد كتابته، لا مُترجم</strong> — وصف أمازون وكلمات KDP الرئيسية السبع، مولدة من جديد لذلك السوق. القراء الألمان لا يبحثون عن عبارات إنجليزية مترجمة، والكلمات الرئيسية هي جوهر هذه الحزمة.</li>
       <li><strong>مُعاد رسمه</strong> — نص الغلاف، باللغة الجديدة، فوق نفس العمل الفني.</li>
     </ul>
-    <div class="alert-tip">💡 تُقدم هذه اللغات الاثنتا عشرة فقط، والسبب يستحق المعرفة: صفحة الحقوق والمحتويات وعناوين الأقسام مُعرّبة بشكل صحيح لهذه اللغات تحديدًا. الكتاب الذي تكون فصوله بلغة ومقدمته بالإنجليزية يبدو نصف مترجم بشكل واضح، وهو أسوأ من عدم تقديمه. ستُضاف لغات أخرى عند تعريبها.</div>
+    <div class="alert-tip">تُقدم هذه اللغات الاثنتا عشرة فقط، والسبب يستحق المعرفة: صفحة الحقوق والمحتويات وعناوين الأقسام مُعرّبة بشكل صحيح لهذه اللغات تحديدًا. الكتاب الذي تكون فصوله بلغة ومقدمته بالإنجليزية يبدو نصف مترجم بشكل واضح، وهو أسوأ من عدم تقديمه. ستُضاف لغات أخرى عند تعريبها.</div>
   </div>
 
   <!-- AUDIOBOOKS -->
@@ -498,9 +403,9 @@ html{scroll-padding-top:6.5rem;}
       <li><strong>مميز</strong> — سرد طبيعي معبّر، مع Thalia و Apollo (إنجليزي) و Celeste (إسباني). <strong>الإنجليزية والإسبانية فقط</strong> — محرك المميز لا ينشر نموذجًا للغات الثماني الأخرى، لذا يستخدم الكتاب الألماني أو الياباني صوتًا قياسيًا. 100 / 200 / 300 رصيد صوتي.</li>
     </ul>
     <p>يغطي الصوتان القياسيان لغات السرد العشر كلها — الإنجليزية والفرنسية والإسبانية والبرتغالية والألمانية والإيطالية والهولندية والصينية واليابانية والكورية — ويحافظ كل صوت على جنس الراوي نفسه في كل اللغات، فلا يتغير الراوي بين طبعات الكتاب المنشور بعدة لغات. <strong>كل لغة يمكنك النشر بها يمكنك السرد بها أيضًا، ما عدا الروسية والعربية.</strong> اليابانية للسرد فقط، للكتب المكتوبة بها أصلًا.</p>
-    <div class="alert-info">🎧 تُفوتر الكتب الصوتية من رصيد <strong>أرصدة صوتية</strong> منفصل، وليس من أرصدة كتبك الإلكترونية. كتابة كتاب وسرده يكلفاننا مبالغ مختلفة تمامًا، لذا فإن فصلهما هو ما يبقي أرصدة الكتب الإلكترونية رخيصة. تأتي الأرصدة الصوتية مع خطة <strong>Pro Audio</strong>، أو يمكن <strong>شراؤها مباشرة على أي خطة</strong> — انظر أدناه.</div>
+    <div class="alert-info">تُفوتر الكتب الصوتية من رصيد <strong>أرصدة صوتية</strong> منفصل، وليس من أرصدة كتبك الإلكترونية. كتابة كتاب وسرده يكلفاننا مبالغ مختلفة تمامًا، لذا فإن فصلهما هو ما يبقي أرصدة الكتب الإلكترونية رخيصة. تأتي الأرصدة الصوتية مع خطة <strong>Pro Audio</strong>، أو يمكن <strong>شراؤها مباشرة على أي خطة</strong> — انظر أدناه.</div>
     <p>يتم عرض الأصوات التي يمكنها نطق لغة كتابك فقط، وتوضح اللوحة ذلك بدلاً من عرض قائمة أقصر بصمت.</p>
-    <div class="alert-tip">💡 التكلفة المميزة أعلى من سعر الكتاب الإلكتروني الذي ترويه، وهذا ليس ترميزًا — فسرد كتاب تجاري بالمحرك المميز يكلفنا فعليًا أكثر مما يكسبه الكتاب. التكلفة القياسية تكلفنا بنسات قليلة، ولهذا فهي رخيصة. جرب القياسي أولاً؛ إذا كنت تبيع الكتاب الصوتي، فالمميز يستحق ذلك.</div>
+    <div class="alert-tip">التكلفة المميزة أعلى من سعر الكتاب الإلكتروني الذي ترويه، وهذا ليس ترميزًا — فسرد كتاب تجاري بالمحرك المميز يكلفنا فعليًا أكثر مما يكسبه الكتاب. التكلفة القياسية تكلفنا بنسات قليلة، ولهذا فهي رخيصة. جرب القياسي أولاً؛ إذا كنت تبيع الكتاب الصوتي، فالمميز يستحق ذلك.</div>
 
     <h3>ملف واحد لكل جزء — وملف واحد مجمع</h3>
     <p>ستحصل على ملف لكل جزء، مع مشغل على كل واحد لتتمكن من الانتقال إلى الجزء الذي تريد التحقق منه. تُخزن الأجزاء كملفات <strong>WAV رئيسية غير مضغوطة</strong> بالمعدل الذي ينتجه محرك السرد فعليًا، ويمكن تنزيل كل جزء من الرابط أسفل مشغله. ثم حدد الأجزاء التي تريدها واضغط <strong>تنزيل ككتاب صوتي واحد</strong> لدمجها، بترتيب الكتاب، في ملف MP3 واحد بمعدل 192 كيلوبت في الثانية. لا يُعاد السرد ولا تُنفق أرصدة — لقد دفعت بالفعل مقابل تلك الأجزاء.</p>
@@ -512,7 +417,7 @@ html{scroll-padding-top:6.5rem;}
     <h3>الملفات الرئيسية بدون فقدان</h3>
     <p>ما يبثه المشغل <strong>هو</strong> الملف الرئيسي — يتم تخزين السرد كـ PCM غير مفقود (WAV)، ولا يتم تحويل أي شيء للبث. يوجد تحت كل مشغل رابط يظهر حجمه، مثل <em>الملف الرئيسي غير المفقود &middot; WAV 24 كيلوهرتز، 34 ميجابايت</em>، والذي يقوم بتنزيل ذلك الجزء المسمى باسم كتابك وفصلك بدلاً من <code>ch03.wav</code>.</p>
     <p>يتم الاحتفاظ بها <strong>طوال مدة بقاء الكتاب</strong>، وهي ليست إضافة Pro Audio — أي كتاب مروي يحتوي عليها، بما في ذلك كتاب مروي بحزمة رصيد صوتي واحدة على الخطة المجانية.</p>
-    <div class="alert-info">🎚️ <strong>الملفات الرئيسية هي 24 كيلوهرتز، وليس 44.1 كيلوهرتز</strong>، لأن هذا ما تنتجه محركات السرد فعليًا — كل واحد منها هو 24 كيلوهرتز بشكل أصلي. الـ 44.1 كيلوهرتز في ملفات MP3 المجمعة هو إعادة تشكيل تتم في وقت الترميز لتلبية مواصفات الحاوية. تخزين الأرشيف عند 44.1 سيضاعف حجمه ولن يضيف شيئًا: سيكون ملفًا 24 كيلوهرتز معاد تشكيله يرتدي رقمًا أكبر.</div>
+    <div class="alert-info"><strong>الملفات الرئيسية هي 24 كيلوهرتز، وليس 44.1 كيلوهرتز</strong>، لأن هذا ما تنتجه محركات السرد فعليًا — كل واحد منها هو 24 كيلوهرتز بشكل أصلي. الـ 44.1 كيلوهرتز في ملفات MP3 المجمعة هو إعادة تشكيل تتم في وقت الترميز لتلبية مواصفات الحاوية. تخزين الأرشيف عند 44.1 سيضاعف حجمه ولن يضيف شيئًا: سيكون ملفًا 24 كيلوهرتز معاد تشكيله يرتدي رقمًا أكبر.</div>
 
     <h3>حزمة التوزيع</h3>
     <p><strong>حزمة التنزيل (ZIP)</strong> تبني كل ما يطلبه المجمّع، بنقرة واحدة:</p>
@@ -524,7 +429,7 @@ html{scroll-padding-top:6.5rem;}
       <li><strong>metadata.json</strong> — العنوان، المؤلف، الراوي، اللغة، المدد لكل ملف والمستويات المقاسة، و<code>"narration": "digital"</code> صريح.</li>
       <li>وسوم ID3 وصورة الغلاف مدمجة في كل مسار، بحيث يرى المشتري الذي يفك ضغط الملف في VLC كتابًا لا مجموعة ملفات مجهولة.</li>
     </ul>
-    <div class="alert-info">🔊 <strong>لماذا الإفصاح في الملف.</strong> تطلب معظم المجمعات الإعلان عن السرد بالذكاء الاصطناعي. الحزمة التي تحذفه بهدوء لا تُرفض عند الرفع — بل تُسحب بعد التوزيع، بعد أن تُباع. الإعلان عنه لا يكلف شيئًا وهو الفرق بين إدخال في الكتالوج وسحب.</div>
+    <div class="alert-info"><strong>لماذا الإفصاح في الملف.</strong> تطلب معظم المجمعات الإعلان عن السرد بالذكاء الاصطناعي. الحزمة التي تحذفه بهدوء لا تُرفض عند الرفع — بل تُسحب بعد التوزيع، بعد أن تُباع. الإعلان عنه لا يكلف شيئًا وهو الفرق بين إدخال في الكتالوج وسحب.</div>
 
     <h3>بيعه — اقرأ هذا قبل الرفع</h3>
     <p><strong>البيع المباشر هو الطريق البسيط</strong> — Gumroad، Payhip، Shopify، أو تنزيل على موقعك الخاص. لا موافقة، لا مراجعة لمواصفات الصوت، وتحتفظ بهامش الربح. الملف المدمج الواحد هو التنسيق الذي تتوقعه تلك المتاجر.</p>
@@ -538,7 +443,7 @@ html{scroll-padding-top:6.5rem;}
     <p><strong>المجمعون هم الطريق الأسهل إلى Audible.</strong> Author's Republic و Kobo Writing Life وبرنامج Spotify للكتب الصوتية (المعروف سابقًا باسم Findaway Voices) يقبلون الكتب الصوتية المروية بالذكاء الاصطناعي ويوزعونها في كتالوج Audible، مع اشتراط الإفصاح عن الذكاء الاصطناعي. لا حاجة للتفاوض على تصريح لكل عنوان.</p>
     <p><strong>نحن الآن نقيس ونضبط مستويات الصوت.</strong> يتم تحليل كل ملف في الحزمة وكل تنزيل مدمج وضبطه إلى حوالي &minus;20 ديسيبل RMS مع ذروة أقل من &minus;3 ديسيبل — نفس النافذة المذكورة أعلاه — وتُكتب الأرقام المقاسة لكل مسار في <code>metadata.json</code> حتى تتمكن من التحقق منها دون فتح محرر. يتم قياس جهارة الصوت على الكلام نفسه بدلاً من متوسطه مع فترات التوقف بين الجمل، وهذا ما يمنع الجزء ذي الفجوات الطويلة من أن يُدفع ليكون أعلى من بقية الكتاب.</p>
     <p><strong>لن نخبرك بعد أن الملف متوافق مع ACX</strong>، لأن المستويات هي الجزء الذي يمكننا إثباته والتصريح ليس كذلك. الملف الذي يحقق كل رقم في المواصفات لا يزال غير مؤهل للمسار القياسي في ACX حتى تصرح ACX بالعنوان. الجانب التقني لنا؛ الإذن لك.</p>
-    <div class="alert-info">📦 <strong>ملفان ZIP مختلفان.</strong> الصوت ليس في أرشيف <em>كتابك الإلكتروني</em> — الكتاب الصوتي أكبر بكثير من أن يجلس بجانب PDF و EPUB. للكتاب الصوتي <strong>حزمة تنزيل (ZIP)</strong> خاصة به في لوحة الكتاب الصوتي، كما هو موضح أعلاه.</div>
+    <div class="alert-info"><strong>ملفان ZIP مختلفان.</strong> الصوت ليس في أرشيف <em>كتابك الإلكتروني</em> — الكتاب الصوتي أكبر بكثير من أن يجلس بجانب PDF و EPUB. للكتاب الصوتي <strong>حزمة تنزيل (ZIP)</strong> خاصة به في لوحة الكتاب الصوتي، كما هو موضح أعلاه.</div>
   </div>
 
   <!-- FIND A TOPIC -->
@@ -552,7 +457,7 @@ html{scroll-padding-top:6.5rem;}
       <li><strong>العديد من عبارات أمازون هي عناوين كتب موجودة.</strong> "كيف تكسب الأصدقاء وتؤثر في الناس" ليس موضوعًا — إنه دليل على أن القراء في ذلك السوق يريدون كتبًا عن المهارات الاجتماعية. المواضيع المقترحة هي المواضيع الأساسية، وليست عناوين لنسخها.</li>
       <li><strong>صف "الرائج في الأخبار" ليس طلبًا على الكتب.</strong> إنه عمليات البحث اليومية الرائجة من جوجل، والتي تهيمن عليها الرياضة وأسعار الأسهم والمشاهير. يتم عرضه بشكل منفصل، وموسوم، لأنه في بعض الأحيان تبدأ قصة حقيقية كتابًا حقيقيًا — لكن معظمه ضجيج.</li>
     </ul>
-    <div class="alert-tip">💡 البلد هو أدق مستوى متاح. الطلب على الكتب يختلف فعلًا من مدينة إلى أخرى، لكن لا يوجد مصدر بيانات مجاني يصل إلى هذا التفصيل، لذا لا ندّعي ذلك.</div>
+    <div class="alert-tip">البلد هو أدق مستوى متاح. الطلب على الكتب يختلف فعلًا من مدينة إلى أخرى، لكن لا يوجد مصدر بيانات مجاني يصل إلى هذا التفصيل، لذا لا ندّعي ذلك.</div>
 
     <h3>ماذا تعني الأرقام</h3>
     <p>هذا هو الجزء المهم لفهمه. أرقام الطلب تأتي من <strong>ما يكمله أمازون وجوجل تلقائيًا</strong> عندما يبدأ شخص ما الكتابة — استعلامات حقيقية، مرتبة حسب عدد مرات كتابتها. إنها <strong>إشارات طلب بحث، وليست مراتب مبيعات أمازون</strong>.</p>
@@ -580,7 +485,7 @@ html{scroll-padding-top:6.5rem;}
     <p>عندما يأتي كتاب من موضوع تم بحثه، تُستمد كلمات KDP السبع من <strong>العبارات الملاحظة فعليًا في البحث</strong> بدلاً من اختراعها بواسطة الذكاء الاصطناعي. الكلمة المفتاحية المخترعة التي لا يكتبها أحد لا ترتب لأي شيء، لذا فهذا فرق حقيقي في قابلية الاكتشاف.</p>
     <h3>التكلفة والتخزين المؤقت</h3>
     <p>البحث في مجال متخصص يكلف <strong>5 أرصدة</strong>. تُخزن النتائج مؤقتًا لمدة <strong>14 يومًا</strong> — إعادة فتح نفس المجال خلال هذه الفترة مجانية، وترتيب الكلمات لا يهم ("الرواقية للمبتدئين" و"مبتدئين الرواقية" هما نفس المجال). العثور على مصادر لمفهوم لا يكلف شيئًا إضافيًا.</p>
-    <div class="alert-tip">💡 إذا فشل البحث جزئيًا، تُسترد أرصدتك الخمسة تلقائيًا. إذا لم يُرجع المجال أي شيء مفيد، جرّب مصطلحًا أوسع — "كتابة اليوميات" بدلاً من "كتابة اليوميات لممرضات INFJ".</div>
+    <div class="alert-tip">إذا فشل البحث جزئيًا، تُسترد أرصدتك الخمسة تلقائيًا. إذا لم يُرجع المجال أي شيء مفيد، جرّب مصطلحًا أوسع — "كتابة اليوميات" بدلاً من "كتابة اليوميات لممرضات INFJ".</div>
   </div>
 
   <!-- CREDITS -->
@@ -588,7 +493,7 @@ html{scroll-padding-top:6.5rem;}
     <h2>الرصيد والتسعير</h2>
     <p>يستخدم TubeBook نظام رصيد شفاف. كل إجراء يُظهر تكلفته قبل التأكيد.</p>
 
-    <div class="alert-info">🔎 <strong>اشتريت صفقة "مدى الحياة" أو "غير محدود" من TubeBook في مكان آخر؟</strong> هذا ليس نحن. شركة منفصلة تعمل باسم مشابه تبيع عبر شبكات الإطلاق؛ نحن <strong>TubeBook</strong> (tubebook.org) ولسنا تابعين لهم. نبيع فقط من خلال هذا الموقع، وليس لدينا موزعون، ولم نقدم أبدًا خطة مدى الحياة أو غير محدودة — خططنا هي 9 دولارات و29 دولارًا و49 دولارًا شهريًا، بالإضافة إلى حزم أرصدة لمرة واحدة. إذا دفعت مقابل ترقية غير محدودة، فسيذكر إيصالك اسم البائع، وهم من يجب الاتصال بهم للوصول أو الاسترداد. لم نستلم الدفعة أبدًا، لذا لا يمكننا اتخاذ أي إجراء.</div>
+    <div class="alert-info"><strong>هل اشتريت عرض TubeBook &ldquo;مدى الحياة&rdquo; أو &ldquo;غير المحدود&rdquo; من مكان آخر؟</strong> لم نكن نحن. شركة منفصلة تعمل باسم مشابه تبيع عبر شبكات الإطلاق؛ نحن <strong>TubeBook</strong> (tubebook.org) ولا صلة لنا بها. نبيع من هذا الموقع فقط، وليس لدينا موزعون، ولم نقدّم قط خطة مدى الحياة أو خطة غير محدودة — خططنا $9 و$29 و$49 و$99 شهريًا، مع أسعار سنوية وخطط لمفتاح الذكاء الاصطناعي الخاص بك وحزم رصيد تُدفع مرة واحدة. إذا دفعت مقابل ترقية غير محدودة، فسيذكر إيصالك اسم البائع، وهو الجهة التي تتواصل معها للحصول على الوصول أو استرداد المبلغ. لم نستلم الدفعة قط، لذا لا نستطيع تنفيذ أيٍّ منهما.</div>
     <p>مصدرك الأول مشمول دائمًا في السعر الأساسي، لذا فإن كتابًا إلكترونيًا بمصدر واحد يكلف بالضبط ما كان يكلفه دائمًا. مغناطيس الرصاص بـ5 مصادر يكلف 30 + 4 &times; 8 = <strong>62 رصيدًا</strong>.</p>
     <table>
       <thead><tr><th>البند</th><th>الائتمانات</th></tr></thead>
@@ -629,6 +534,13 @@ html{scroll-padding-top:6.5rem;}
     </ul>
     <p>مثل حزم أرصدة الكتب الإلكترونية، لا تنتهي صلاحيتها أبدًا. إذا كنت تسرد أكثر من مرة واحدة شهريًا تقريبًا، فإن <strong>Pro Audio</strong> أرخص: يتضمن 900 رصيد صوتي كل شهر مقابل 49 دولارًا.</p>
     <p>تكلف رسوم توضيحية للفصول رصيدًا إضافيًا واحدًا لكل صورة (غلاف الكتاب مجاني). يُعرض المبلغ الإجمالي الدقيق قبل تأكيد الإنشاء.</p>
+    <h3>العروض وأكواد الخصم</h3>
+    <p>أثناء سريان أي عرض، يظهر في <strong>الفوترة</strong> وعلى الأسعار في موقعنا، ويُطبَّق تلقائيًا. إذا وصلك كود، فافتح رابطه أو أدخله في صفحة الفوترة.</p>
+    <ul>
+      <li><strong>إذا لم تكن لديك خطة بعد:</strong> يُطبَّق الخصم على الخطة التي تختارها. على الخطة الشهرية يستمر لعدد الأشهر المذكورة في العرض، وعلى الخطة السنوية للسنة الأولى.</li>
+      <li><strong>إذا كانت لديك خطة بالفعل:</strong> يُطبَّق الخصم عند انتقالك إلى خطة أعلى سعرًا. على الخطة الشهرية يستمر لعدد الأشهر نفسه محسوبًا من وقت التغيير، وعلى الخطة السنوية حتى التجديد التالي.</li>
+      <li>لا تُطبَّق العروض على خطتك الحالية، ولا على خطة أقل سعرًا، ولا على أسعار المؤسسين، ولا على حزم الرصيد.</li>
+    </ul>
     <h3>كيف يعمل الرصيد الشهري</h3>
     <p>أرصدة الخطة هي <strong>بدل، وليس رصيدًا</strong>. تتجدد إلى الرقم الشهري لخطتك في بداية كل شهر، وما لم يُستخدم في تلك النقطة يُلغى — لذا لا يوجد شيء لتخزينه ولا شيء لتفقده.</p>
     <p><strong>ينطبق هذا على الفوترة السنوية أيضًا.</strong> الخطة السنوية تشتري اثني عشر شهرًا من الوصول بخصم، وليس اثني عشر شهرًا من الأرصدة دفعة واحدة: تحصل على نفس البدل الشهري كالمشترك الشهري، ويُتجدد كل شهر. تعمل الأرصدة الصوتية بشكل مماثل.</p>
@@ -698,7 +610,7 @@ html{scroll-padding-top:6.5rem;}
       <li><strong>ملفات النشر</strong> — صفحات داخلية وغلاف كامل جاهزان للطباعة لكتاب ورقي، وغلاف Kindle، وغلاف عالي الدقة، وحزمة بيانات KDP. الغلاف عالي الدقة وحزمة البيانات متاحان في كل خطة؛ أما ملفات الكتاب الورقي وKindle فتتطلب عملية شراء.</li>
     </ul>
     <p>ملفات PDF للحسابات المجانية تتضمن إشعارًا صغيرًا "صنع بواسطة TubeBook.org" في التذييل حتى يقوم هذا الحساب بأي عملية شراء، بما في ذلك حزمة رصيد لمرة واحدة. جميع التنسيقات الأخرى متاحة، ولا تحمل صادرات الحسابات المشتراة علامة TubeBook التجارية.</p>
-    <div class="alert-info">📦 قبل حذف كتاب إلكتروني، يقدم TubeBook أرشيف ZIP بجميع التنسيقات بالإضافة إلى صورة الغلاف.</div>
+    <div class="alert-info">قبل حذف كتاب إلكتروني، يقدم TubeBook أرشيف ZIP بجميع التنسيقات بالإضافة إلى صورة الغلاف.</div>
   </div>
 
   <!-- SELLING -->
@@ -708,7 +620,7 @@ html{scroll-padding-top:6.5rem;}
     <p>افتح <strong>صفحة الكتاب</strong> في كتاب مكتمل. تحصل على صفحة عامة واحدة للمشاركة، فيها الغلاف وما يحتويه الكتاب وزر لكل مكان يبيعه. اطّلع على المعاينة أولًا: لن يرى الصفحة أحد غيرك حتى تنشرها.</p>
     <p>اختر ما يحصل عليه القراء مقابل بريدهم الإلكتروني: <strong>الفصل الأول</strong>، لكتاب تبيعه، أو <strong>الكتاب كاملًا</strong>، لدليل مجاني. نرسل لهم الرابط بالبريد، فلا يُحتسب العنوان مؤكدًا إلا بعد أن يفتح صاحبه ذلك الرابط.</p>
     <p>نزّل قائمة قرّائك متى شئت، أو اربط Mailchimp أو Kit أو Brevo لينتقل القرّاء المؤكَّدون إليها تلقائياً. صفحات الكتب متاحة في كل الخطط. ويمكن لخطط احترافي واحترافي صوتي والوكالات وBYOK إخفاء عبارة «Made with TubeBook».</p>
-    <div class="alert-tip">💡 تعرض الصفحة عنوان تواصل، لأن القراء يعطونك عناوينهم. وفي كثير من البلدان تحتاج أيضًا إلى صفحة خصوصية بمجرد جمع عناوين البريد الإلكتروني: أضف رابطها في النموذج نفسه.</div>
+    <div class="alert-tip">تعرض الصفحة عنوان تواصل، لأن القراء يعطونك عناوينهم. وفي كثير من البلدان تحتاج أيضًا إلى صفحة خصوصية بمجرد جمع عناوين البريد الإلكتروني: أضف رابطها في النموذج نفسه.</div>
     <h3>قبل النشر على Amazon</h3>
     <p>تتضمن خطوة <strong>Amazon KDP</strong> الملفات والنصوص المطلوب رفعها، وقائمة تحقق قصيرة معبأة لكتابك: هل العنوان مناسب، وأي إعدادات طباعة تطابق الملف، وكيف تجيب عن سؤال Amazon بشأن الذكاء الاصطناعي.</p>
     <h3>ما تجنيه من النسخة الواحدة</h3>
@@ -746,7 +658,7 @@ html{scroll-padding-top:6.5rem;}
     <p>كل علامة تجارية أو امتياز يتم تحديده يأتي مع رابط بنقرة واحدة إلى سجل العلامات التجارية الأمريكي، حتى تتمكن من رؤية المالك الفعلي وما إذا كانت العلامة نشطة. "مونوبولي، مسجلة لصالح هاسبرو" يخبرك أكثر بكثير من "قد تكون هذه علامة تجارية" — والتحقق يستغرق ثوانٍ.</p>
     <p>في <strong>كل الخطة</strong>، يمكنك تخطي النقر: زر واحد يفحص كل علامة تجارية وامتياز تم وضع علامة عليه دفعة واحدة ويطبع المالك المسجل وحالة النشاط/الوفاة والرقم التسلسلي بجانب كل نتيجة. يكلف <strong>رصيدًا واحدًا للكتاب كله</strong>، مهما كان عدد العلامات التي تم وضعها، ولا يُطلب منك الدفع إلا بعد رؤية ما تم العثور عليه — لا يتم فحص أي شيء أو تحصيل رسوم تلقائيًا. الكتاب الذي لا يحتوي على أي علامة لا يعرض هذا الخيار أبدًا.</p>
     <p>الروابط لكل علامة تبقى مجانية في كل خطة، وبحث USPTO نفسه مجاني للاستخدام المباشر. أنت تدفع مقابل القيام بالعمليات نيابة عنك وعرضها في مكانها، وليس مقابل الوصول إلى بيانات عامة.</p>
-    <div class="alert-tip">💡 لماذا هذا ليس مجرد بحث في قاعدة بيانات العلامات التجارية: تقريبًا كل كلمة إنجليزية عادية هي علامة تجارية مسجلة في فئة ما. <em>Citadel</em>، <em>Moment</em>، <em>Toolbox</em>، <em>Journal</em> و<em>Living</em> كلها مملوكة لشخص ما. الأداة التي تطابق عنوانك مع السجل ستضع علامة على كل كتاب كتب على الإطلاق، وستتوقف عن قراءتها بحق. السجل موجود لتأكيد شك محدد، وليس لتوليد الشكوك.</div>
+    <div class="alert-tip">لماذا هذا ليس مجرد بحث في قاعدة بيانات العلامات التجارية: تقريبًا كل كلمة إنجليزية عادية هي علامة تجارية مسجلة في فئة ما. <em>Citadel</em>، <em>Moment</em>، <em>Toolbox</em>، <em>Journal</em> و<em>Living</em> كلها مملوكة لشخص ما. الأداة التي تطابق عنوانك مع السجل ستضع علامة على كل كتاب كتب على الإطلاق، وستتوقف عن قراءتها بحق. السجل موجود لتأكيد شك محدد، وليس لتوليد الشكوك.</div>
     <h3>ما لن يفعله</h3>
     <p><strong>لا يمنع كتابك أبدًا</strong>، و<strong>لا يخبرك أبدًا أن الكتاب آمن.</strong> عندما لا يجد شيئًا يقول "لا توجد علامات" — وليس "موافق عليه" أو "لا توجد مشكلات"، لأن هذه وعود لا يمكن لأحد أن يقدمها. هذا فحص آلي، وليس نصيحة قانونية، وقد يفوته أشياء، ولا يمكنه التنبؤ بقرار أمازون. إذا كان كتابك يمس حقوق شخص آخر، فإن توضيح ذلك ما زال مهمتك — وإذا كنت غير متأكد، اسأل محاميًا بدلاً من أداة فحص.</p>
   </div>
@@ -779,26 +691,38 @@ html{scroll-padding-top:6.5rem;}
     <h2>الحساب والفوترة</h2>
     <ul>
       <li>إدارة خطتك وطريقة الدفع من <strong>الفوترة</strong> داخل التطبيق.</li>
+      <li>يمكنك الانتقال إلى خطة أخرى في أي وقت من <strong>الفوترة</strong>. عندما تكون الخطة الجديدة أعلى سعرًا، تدفع الفرق عن بقية الفترة فورًا. لا يتغير موعد التجديد، إلا إذا انتقلت بين الدفع الشهري والسنوي.</li>
       <li>يمكنك الإلغاء في أي وقت؛ ويستمر الوصول حتى نهاية فترة الفوترة الحالية.</li>
+      <li><a href="https://app.tubebook.org/feedback">آراؤكم</a>: أبلغ عن مشكلة، أو اطرح سؤالًا، أو أخبر الآخرين كيف جاء كتابك. نجيب عبر البريد الإلكتروني وعلى الصفحة نفسها.</li>
       <li>تحتاج مساعدة بشأن استرداد المبلغ أو فاتورة أو حسابك؟ راسلنا على <a href="mailto:support@tubebook.org">support@tubebook.org</a>.</li>
     </ul>
   </div>
 
-  <div class="alert-info" style="margin-top: 3rem;">
-    ✉ لا تزال لديك أسئلة؟ راسلنا على <a href="mailto:support@tubebook.org">support@tubebook.org</a> — نرد عادةً خلال يوم عمل واحد.
+  <div class="alert-info">
+    لا تزال لديك أسئلة؟ راسلنا على <a href="mailto:support@tubebook.org">support@tubebook.org</a> — نرد عادةً خلال يوم عمل واحد.
   </div>
 </div>
 
-<footer>
-  <div class="footer-inner">
-    <div class="footer-brand">© <span id="y"></span> TubeBook · <a href="https://tubebook.org">tubebook.org</a></div>
+<!-- site:footer -->
+<footer class="site-foot">
+  <p class="footer-note">TubeBook (tubebook.org) هو منتج مستقل و<strong>ليس تابعًا لأي كيان أو تطبيق ذكاء اصطناعي آخر يعمل باسم مشابه</strong>. يُباع TubeBook حصريًا عبر tubebook.org — ليس لدينا موزعون معتمدون أو عروض مدى الحياة أو خطط غير محدودة.</p>
+  <div class="footer-in">
+    <div class="footer-brand">© <span class="year">2026</span> TubeBook. جميع الحقوق محفوظة.</div>
     <div class="footer-links">
-      <a href="/ar/">الرئيسية</a><a href="/ar/help">المساعدة</a><a href="https://tubebook.org/kdp-spine-calculator">حاسبة KDP</a><a href="/ar/privacy">الخصوصية</a><a href="/ar/terms">الشروط</a><a href="/ar/contact">اتصل بنا</a>
+      <a href="https://app.tubebook.org/outline">مخطط مجاني</a>
+      <a href="https://app.tubebook.org/samples">نماذج كتب</a>
+      <a href="https://app.tubebook.org/feedback">آراؤكم</a>
+      <a href="https://app.tubebook.org/ideas">أفكار كتب</a>
+      <a href="https://app.tubebook.org/convert">محوّل ملفات مجاني</a>
+      <a href="https://tubebook.org/kdp-spine-calculator">حاسبة KDP</a>
+      <a href="/ar/help">المساعدة والدروس التعليمية</a>
+      <a href="/ar/privacy">الخصوصية</a>
+      <a href="/ar/terms">الشروط</a>
+      <a href="/ar/contact">اتصل بنا</a>
     </div>
   </div>
-  <div class="footer-note">TubeBook (tubebook.org) هو منتج مستقل و<strong>ليس تابعًا لأي كيان أو تطبيق ذكاء اصطناعي آخر يعمل باسم مشابه</strong>. يُباع TubeBook حصريًا عبر tubebook.org — ليس لدينا موزعون معتمدون أو عروض مدى الحياة أو خطط غير محدودة.</div>
 </footer>
-<script>document.getElementById('y').textContent = new Date().getFullYear();</script>
-<script src="/promo-banner.js" defer></script>
+<script src="/promo-banner.js?v=3e5fb409" defer></script>
+<!-- /site:footer -->
 </body>
 </html>

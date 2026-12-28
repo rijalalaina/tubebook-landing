@@ -142,7 +142,7 @@ footer { background: var(--bg2); border-top: 0.5mm solid var(--amber); padding: 
     <div class="breadcrumb"><a href="/fr/">Accueil</a><span>/</span>Politique de confidentialité</div>
     <h1>Politique de confidentialité</h1>
     <p class="page-lead">Comment TubeBook collecte, utilise et protège vos informations lorsque vous utilisez notre site web et nos applications.</p>
-    <p class="page-meta">Dernière mise à jour : 26 décembre 2026</p>
+    <p class="page-meta">Dernière mise à jour : 28 décembre 2026</p>
   </div>
 
   <div class="toc-box">
@@ -184,6 +184,17 @@ footer { background: var(--bg2); border-top: 0.5mm solid var(--amber); padding: 
     <ul>
       <li>Adresse IP, informations sur le navigateur et l'appareil, horodatages des journaux.</li>
       <li>Événements d'utilisation (générations lancées, crédits consommés, erreurs).</li>
+      <li>Pour la page du plan gratuit, qui ne demande pas de compte : l'adresse de la vidéo, le plan que nous en avons tiré et un décompte des demandes provenant de votre adresse IP, pour éviter les abus.</li>
+    </ul>
+    <h3>Lecteurs d'une page de livre</h3>
+    <ul>
+      <li>Un auteur peut publier une page pour un livre et y proposer un chapitre ou le livre entier. Si vous le demandez, nous conservons votre adresse e-mail, la langue de la page et la date de votre demande et de votre confirmation.</li>
+      <li>L'auteur de ce livre voit votre adresse et peut la transférer vers son propre service d'e-mailing (Mailchimp, Kit ou Brevo). L'auteur décide de ce qu'il vous écrit et en est responsable.</li>
+      <li>Nous vous envoyons uniquement l'e-mail contenant votre lien. Cet e-mail contient aussi un lien qui retire votre adresse de la liste du livre. Une adresse que l'auteur a déjà transférée vers son propre service d'e-mailing doit y être supprimée.</li>
+    </ul>
+    <h3>Invitations</h3>
+    <ul>
+      <li>Si vous vous inscrivez avec le lien d'invitation de quelqu'un, nous conservons le compte qui vous a invité, afin que les deux parties reçoivent leurs crédits. La personne qui vous a invité voit seulement combien de personnes se sont inscrites et ont payé, jamais qui.</li>
     </ul>
   </div>
 
@@ -200,9 +211,11 @@ footer { background: var(--bg2); border-top: 0.5mm solid var(--amber); padding: 
   <p>Pour générer, modifier, vérifier ou traduire des ebooks, le contenu pertinent de vos sources et de votre livre — transcriptions vidéo, texte extrait de pages web ou de documents, texte collé, texte de chapitre et instructions — est envoyé aux fournisseurs de modèles IA configurés via nos intégrations côté serveur. Ces fournisseurs traitent le contenu pour renvoyer le résultat demandé et n'utilisent pas le contenu de l'API pour entraîner leurs modèles conformément aux conditions commerciales/API applicables.</p>
   <div class="card">
     <ul>
-      <li><strong>Supabase / Lovable Cloud</strong> — base de données, authentification, stockage.</li>
+      <li><strong>Supabase</strong> — base de données, authentification, stockage.</li>
       <li><strong>Stripe</strong> — paiements et gestion des abonnements.</li>
       <li><strong>Cloudflare</strong> — hébergement, exécution en périphérie, protection DDoS, et les modèles d'IA utilisés pour les illustrations de chapitres et la narration premium.</li>
+      <li><strong>Brevo</strong> — envoi des e-mails.</li>
+      <li><strong>Supadata</strong> — lecture des sous-titres des vidéos YouTube. Il reçoit l'adresse de la vidéo, et rien sur vous.</li>
       <li><strong>Google</strong> — génération de texte et d'images Gemini lorsqu'il est sélectionné ou utilisé en secours.</li>
       <li><strong>DeepSeek</strong> et <strong>Anthropic</strong> — génération de texte, édition ou revue de qualité lorsqu'ils sont configurés par TubeBook.</li>
     </ul>
@@ -250,12 +263,14 @@ footer { background: var(--bg2); border-top: 0.5mm solid var(--amber); padding: 
     <li>Les ebooks générés sont conservés <strong>jusqu'à ce que vous les supprimiez</strong>, ou jusqu'à la suppression de votre compte. Supprimer un livre dans l'application supprime aussi ses fichiers de notre stockage.</li>
     <li>La narration d'audiobook &mdash; les masters sans perte et tout ce qui en est dérivé &mdash; est conservée et supprimée <strong>en même temps que le livre</strong> auquel elle appartient. L'audio n'est pas conservé plus longtemps que l'ebook.</li>
     <li>Les résultats de recherche de sujet sont mis en cache pendant <strong>14 jours</strong>, après quoi la même niche est recherchée à nouveau. L'enregistrement de vos propres recherches passées reste disponible sur votre compte jusqu'à la suppression de votre compte.</li>
+    <li>Les adresses e-mail des lecteurs sont conservées jusqu'à ce que le lecteur ou l'auteur les retire, ou jusqu'à la suppression du livre ou du compte de l'auteur.</li>
     <li>Les enregistrements de compte et de facturation sont conservés tant que votre compte est actif et comme l'exige la loi (généralement jusqu'à 7 ans pour les factures).</li>
     <li>Vous pouvez demander la suppression de votre compte à tout moment (voir Section 7).</li>
   </ul>
 
   <h2 id="s5"><span class="sec-num">05</span>Cookies</h2>
   <p>Nous utilisons des cookies strictement nécessaires pour l'authentification et la gestion de session, et des cookies d'analyse minimaux pour comprendre l'utilisation du produit. Nous n'exploitons pas de traceurs publicitaires tiers.</p>
+  <p>Si vous ouvrez un lien d'invitation, un cookie retient pendant <strong>30 jours</strong> de quelle invitation il s'agit. Il sert uniquement à créditer les deux parties si vous vous inscrivez.</p>
 
   <h2 id="s6"><span class="sec-num">06</span>Sécurité</h2>
   <p>Nous utilisons TLS en transit, le chiffrement au repos, un accès à la base de données limité (sécurité au niveau des lignes) et des identifiants serveur à privilèges minimaux. Aucun système n'est parfaitement sécurisé ; si vous pensez que votre compte a été compromis, contactez-nous immédiatement à <a href="mailto:support@tubebook.org">support@tubebook.org</a>.</p>

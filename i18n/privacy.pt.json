@@ -68,7 +68,6 @@
   "34659adb5b": "TubeBook ·",
   "d615b20b0e": "tubebook.org",
   "8a584ed9f4": "<strong>Consultas de pesquisa de tópico.</strong> O nicho ou tópico que você digita em Encontrar um tópico, junto com os resultados retornados, são armazenados na sua conta para que você possa reabrir a pesquisa sem pagar novamente. Os resultados da pesquisa são armazenados em cache e podem ser reutilizados para responder a uma consulta equivalente de outro usuário — o registro em cache contém apenas o tópico e dados públicos de mercado, nunca sua identidade ou qualquer material de origem.",
-  "1e82ebab14": "<strong>Supabase / Lovable Cloud</strong> — banco de dados, autenticação, armazenamento.",
   "aec72969df": "<strong>Stripe</strong> — pagamentos e gerenciamento de assinaturas.",
   "e33b140838": "<strong>Cloudflare</strong> — hospedagem, runtime de borda, proteção contra DDoS e os modelos de IA usados para ilustrações de capítulos e narração premium.",
   "4767781422": "<strong>Google</strong> — geração de texto e imagem Gemini quando selecionado ou usado como fallback.",
@@ -91,6 +90,18 @@
   "d9a0394f1a": "Os resultados da pesquisa de tópico são armazenados em cache por <strong>14 dias</strong>, após os quais o mesmo nicho é pesquisado novamente. O registro armazenado de suas próprias pesquisas anteriores permanece disponível na sua conta até que você a exclua.",
   "9a0da03cef": "Calculadora KDP",
   "452dbe6cf0": "Narração de audiolivro &mdash; os masters sem perda e tudo o que for construído a partir deles &mdash; é mantida e excluída <strong>junto com o livro</strong> a que pertence. O áudio não é mantido por mais tempo que o ebook.",
-  "41cd147702": "Última atualização: 26 de dezembro de 2026",
-  "8893e12a00": "Ebooks gerados são mantidos <strong>até você apagá-los</strong> ou até sua conta ser excluída. Apagar um livro no aplicativo também apaga os arquivos dele do nosso armazenamento."
+  "8893e12a00": "Ebooks gerados são mantidos <strong>até você apagá-los</strong> ou até sua conta ser excluída. Apagar um livro no aplicativo também apaga os arquivos dele do nosso armazenamento.",
+  "aec8751c3f": "Última atualização: 28 de dezembro de 2026",
+  "4a65e9cfa5": "Para a página do sumário gratuito, que não precisa de conta: o endereço do vídeo, o sumário que fizemos a partir dele e uma contagem de pedidos do seu endereço IP, para evitar abusos.",
+  "5cf9117615": "Leitores da página de um livro",
+  "1a338c71ff": "Um autor pode publicar uma página para um livro e oferecer nela um capítulo ou o livro inteiro. Se você pedir, guardamos seu endereço de e-mail, o idioma da página e quando você pediu e confirmou.",
+  "95d240855a": "O autor desse livro vê seu endereço e pode levá-lo para o próprio serviço de e-mail (Mailchimp, Kit ou Brevo). O autor decide o que escreve para você e responde por isso.",
+  "c8694ec448": "Nós enviamos apenas o e-mail com o seu link. Esse e-mail também traz um link que remove seu endereço da lista do livro. Um endereço que o autor já levou para o próprio serviço de e-mail precisa ser removido lá.",
+  "9b69a35ab5": "Convites",
+  "c458de1576": "Se você se cadastrar pelo link de convite de alguém, guardamos qual conta convidou você, para que os dois lados recebam seus créditos. Quem convidou vê apenas quantas pessoas entraram e pagaram, nunca quem.",
+  "99a67781cd": "<strong>Supabase</strong> — banco de dados, autenticação, armazenamento.",
+  "59fe96fcef": "<strong>Brevo</strong> — envio de e-mails.",
+  "f3e8b1afba": "<strong>Supadata</strong> — leitura das legendas dos vídeos do YouTube. Recebe o endereço do vídeo e nada sobre você.",
+  "46cf6647c8": "Os endereços de e-mail dos leitores são mantidos até que o leitor ou o autor os remova, ou até que o livro ou a conta do autor seja excluída.",
+  "2f4ac8674b": "Se você abrir um link de convite, um cookie lembra por <strong>30 dias</strong> qual foi o convite. Ele serve apenas para creditar os dois lados se você se cadastrar."
 }

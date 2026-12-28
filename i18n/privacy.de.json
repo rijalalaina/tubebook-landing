@@ -68,7 +68,6 @@
   "34659adb5b": "TubeBook ·",
   "d615b20b0e": "tubebook.org",
   "8a584ed9f4": "<strong>Topic-Rechercheanfragen.</strong> Die Nische oder das Thema, das Sie in „Thema finden“ eingeben, sowie die dafür zurückgegebenen Ergebnisse werden in Ihrem Konto gespeichert, damit Sie die Recherche erneut öffnen können, ohne erneut zu bezahlen. Die Rechercheergebnisse werden zwischengespeichert und können wiederverwendet werden, um eine ähnliche Anfrage eines anderen Benutzers zu beantworten – der zwischengespeicherte Datensatz enthält nur das Thema und öffentliche Marktdaten, niemals Ihre Identität oder Ihr Quellenmaterial.",
-  "1e82ebab14": "<strong>Supabase / Lovable Cloud</strong> – Datenbank, Authentifizierung, Speicher.",
   "aec72969df": "<strong>Stripe</strong> – Zahlungen und Abonnementverwaltung.",
   "e33b140838": "<strong>Cloudflare</strong> – Hosting, Edge-Runtime, DDoS-Schutz und die KI-Modelle für Kapitelillustrationen und Premium-Narration.",
   "4767781422": "<strong>Google</strong> – Gemini-Text- und Bildgenerierung, wenn ausgewählt oder als Fallback verwendet.",
@@ -91,6 +90,18 @@
   "d9a0394f1a": "Topic-Rechercheergebnisse werden <strong>14 Tage</strong> lang zwischengespeichert, danach wird dieselbe Nische neu recherchiert. Der gespeicherte Datensatz Ihrer eigenen früheren Suchen bleibt in Ihrem Konto verfügbar, bis Sie Ihr Konto löschen.",
   "9a0da03cef": "KDP-Rechner",
   "452dbe6cf0": "Hörbuch-Narration &mdash; die verlustfreien Master und alles, was daraus erstellt wurde &mdash; wird <strong>zusammen mit dem zugehörigen Buch</strong> aufbewahrt und gelöscht. Audio wird nicht länger aufbewahrt als das ebook.",
-  "41cd147702": "Zuletzt aktualisiert: 26. Dezember 2026",
-  "8893e12a00": "Generierte ebooks werden aufbewahrt, <strong>bis Sie sie löschen</strong> oder bis Ihr Konto gelöscht wird. Wenn Sie ein Buch in der App löschen, werden auch seine Dateien aus unserem Speicher gelöscht."
+  "8893e12a00": "Generierte ebooks werden aufbewahrt, <strong>bis Sie sie löschen</strong> oder bis Ihr Konto gelöscht wird. Wenn Sie ein Buch in der App löschen, werden auch seine Dateien aus unserem Speicher gelöscht.",
+  "aec8751c3f": "Zuletzt aktualisiert: 28. Dezember 2026",
+  "4a65e9cfa5": "Für die Seite mit der kostenlosen Gliederung, die kein Konto braucht: die Adresse des Videos, die daraus erstellte Gliederung und eine Zählung der Anfragen von Ihrer IP-Adresse, um Missbrauch zu verhindern.",
+  "5cf9117615": "Leser einer Buchseite",
+  "1a338c71ff": "Autoren können für ein Buch eine Seite veröffentlichen und dort ein Kapitel oder das ganze Buch anbieten. Wenn Sie es anfordern, speichern wir Ihre E-Mail-Adresse, die Sprache der Seite und wann Sie angefragt und bestätigt haben.",
+  "95d240855a": "Der Autor oder die Autorin dieses Buches sieht Ihre Adresse und kann sie in den eigenen Mailingdienst übernehmen (Mailchimp, Kit oder Brevo). Was Ihnen von dort geschrieben wird, entscheidet und verantwortet der Autor oder die Autorin.",
+  "c8694ec448": "Wir senden Ihnen nur die E-Mail mit Ihrem Link. Sie enthält auch einen Link, der Ihre Adresse aus der Liste des Buches entfernt. Eine Adresse, die bereits in den eigenen Mailingdienst des Autors oder der Autorin übernommen wurde, muss dort entfernt werden.",
+  "9b69a35ab5": "Einladungen",
+  "c458de1576": "Wenn Sie sich über einen Einladungslink anmelden, speichern wir, welches Konto Sie eingeladen hat, damit beide Seiten ihre Credits erhalten. Wer Sie eingeladen hat, sieht nur, wie viele Personen beigetreten sind und bezahlt haben, nie wer.",
+  "99a67781cd": "<strong>Supabase</strong> – Datenbank, Authentifizierung, Speicher.",
+  "59fe96fcef": "<strong>Brevo</strong> – Versand von E-Mails.",
+  "f3e8b1afba": "<strong>Supadata</strong> – Lesen der Untertitel von YouTube-Videos. Der Dienst erhält die Adresse des Videos und nichts über Sie.",
+  "46cf6647c8": "E-Mail-Adressen von Lesern werden aufbewahrt, bis sie vom Leser oder vom Autor entfernt werden oder bis das Buch oder das Konto des Autors gelöscht wird.",
+  "2f4ac8674b": "Wenn Sie einen Einladungslink öffnen, merkt sich ein Cookie <strong>30 Tage</strong> lang, welche Einladung es war. Es dient nur dazu, beiden Seiten die Credits gutzuschreiben, wenn Sie sich anmelden."
 }

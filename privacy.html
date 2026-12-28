@@ -142,7 +142,7 @@ footer { background: var(--bg2); border-top: 0.5mm solid var(--amber); padding: 
     <div class="breadcrumb"><a href="/">Home</a><span>/</span>Privacy Policy</div>
     <h1>Privacy Policy</h1>
     <p class="page-lead">How TubeBook collects, uses, and protects your information when you use our website and applications.</p>
-    <p class="page-meta">Last updated: December 26, 2026</p>
+    <p class="page-meta">Last updated: December 28, 2026</p>
   </div>
 
   <div class="toc-box">
@@ -184,6 +184,17 @@ footer { background: var(--bg2); border-top: 0.5mm solid var(--amber); padding: 
     <ul>
       <li>IP address, browser and device info, log timestamps.</li>
       <li>Usage events (generations started, credits consumed, errors).</li>
+      <li>For the free outline page, which needs no account: the address of the video, the outline we made from it, and a count of requests from your IP address, to prevent abuse.</li>
+    </ul>
+    <h3>Readers of a book page</h3>
+    <ul>
+      <li>An author can publish a page for a book and offer a chapter or the whole book there. If you ask for it, we store your email address, the language of the page, and when you asked and confirmed.</li>
+      <li>The author of that book sees your address and can move it to their own mailing service (Mailchimp, Kit or Brevo). The author decides what they write to you, and is responsible for it.</li>
+      <li>We send you only the email with your link. That email also has a link that removes your address from the book's list. An address the author has already moved to their own mailing service has to be removed there.</li>
+    </ul>
+    <h3>Invitations</h3>
+    <ul>
+      <li>If you sign up through someone's invitation link, we store which account invited you, so that both sides can receive their credits. The person who invited you sees only how many people joined and paid, never who.</li>
     </ul>
   </div>
 
@@ -200,9 +211,11 @@ footer { background: var(--bg2); border-top: 0.5mm solid var(--amber); padding: 
   <p>To generate, edit, check or translate ebooks, the relevant content of your sources and book — video transcripts, extracted web or document text, pasted text, chapter text and instructions — is sent to the configured AI model providers through our server-side integrations. These providers process the content to return the requested result and do not use API content to train their models under the applicable business/API terms.</p>
   <div class="card">
     <ul>
-      <li><strong>Supabase / Lovable Cloud</strong> — database, authentication, storage.</li>
+      <li><strong>Supabase</strong> — database, authentication, storage.</li>
       <li><strong>Stripe</strong> — payments and subscription management.</li>
       <li><strong>Cloudflare</strong> — hosting, edge runtime, DDoS protection, and the AI models used for chapter illustrations and premium narration.</li>
+      <li><strong>Brevo</strong> — sending emails.</li>
+      <li><strong>Supadata</strong> — reading the captions of YouTube videos. It receives the address of the video, and nothing about you.</li>
       <li><strong>Google</strong> — Gemini text and image generation when selected or used as a fallback.</li>
       <li><strong>DeepSeek</strong> and <strong>Anthropic</strong> — text generation, editing or quality review when configured by TubeBook.</li>
     </ul>
@@ -250,12 +263,14 @@ footer { background: var(--bg2); border-top: 0.5mm solid var(--amber); padding: 
     <li>Generated ebooks are kept <strong>until you delete them</strong>, or until your account is deleted. Deleting a book in the app also deletes its files from our storage.</li>
     <li>Audiobook narration &mdash; the lossless masters and everything built from them &mdash; is kept and deleted <strong>together with the book</strong> it belongs to. Audio is not kept longer than the ebook.</li>
     <li>Topic research results are cached for <strong>14 days</strong>, after which the same niche is researched afresh. The stored record of your own past searches remains available in your account until you delete your account.</li>
+    <li>Email addresses of readers are kept until the reader or the author removes them, or until the book or the author's account is deleted.</li>
     <li>Account and billing records are retained while your account is active and as required by law (typically up to 7 years for invoices).</li>
     <li>You may request deletion of your account at any time (see Section 7).</li>
   </ul>
 
   <h2 id="s5"><span class="sec-num">05</span>Cookies</h2>
   <p>We use strictly necessary cookies for authentication and session management, and minimal analytics cookies to understand product usage. We do not run third-party advertising trackers.</p>
+  <p>If you open an invitation link, a cookie remembers for <strong>30 days</strong> which invitation it was. It is used only to credit both sides if you sign up.</p>
 
   <h2 id="s6"><span class="sec-num">06</span>Security</h2>
   <p>We use TLS in transit, encryption at rest, scoped database access (row-level security), and least-privilege server credentials. No system is perfectly secure; if you believe your account has been compromised, contact us immediately at <a href="mailto:support@tubebook.org">support@tubebook.org</a>.</p>

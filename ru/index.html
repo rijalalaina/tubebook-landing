@@ -43,20 +43,30 @@ nav{position:fixed;top:0;inset-inline-start:0;inset-inline-end:0;z-index:100;dis
 .nav-cta:hover{background:var(--amber2);transform:translateY(-1px);}
 
 /* HERO */
-.hero{min-height:100vh;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:8rem 2rem 6rem;position:relative;overflow:hidden;}
+.hero{min-height:100vh;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:7.5rem 1.5rem 5rem;position:relative;overflow:hidden;}
 .hero-orb-1{position:absolute;top:-180px;left:50%;transform:translateX(-50%);width:700px;height:700px;border-radius:50%;background:radial-gradient(circle,rgba(255,107,0,0.08) 0%,transparent 70%);pointer-events:none;}
 .hero-orb-2{position:absolute;bottom:-120px;inset-inline-end:-160px;width:500px;height:500px;border-radius:50%;background:radial-gradient(circle,rgba(255,59,59,0.07) 0%,transparent 70%);pointer-events:none;}
-.hero-badge{display:inline-flex;align-items:center;gap:8px;background:var(--amber-dim);border:1px solid rgba(255,107,0,0.25);color:var(--amber2);font-size:0.8rem;font-weight:500;padding:0.4rem 1rem;border-radius:100px;margin-bottom:2.2rem;animation:fadeDown 0.6s ease both;}
+.hero-badge{display:inline-flex;align-items:center;gap:8px;background:var(--amber-dim);border:1px solid rgba(255,107,0,0.25);color:var(--amber2);font-size:0.8rem;font-weight:500;padding:0.4rem 1rem;border-radius:100px;margin-bottom:1.6rem;animation:fadeDown 0.6s ease both;}
 .hero-badge svg{width:14px;height:14px;fill:var(--amber2);}
-h1{font-family:'Playfair Display',serif;font-size:clamp(2.8rem,6vw,5.2rem);font-weight:900;line-height:1.1;letter-spacing:-0.02em;color:var(--text);max-width:860px;animation:fadeUp 0.7s 0.1s ease both;}
+h1{font-family:'Playfair Display',serif;font-size:clamp(2.1rem,4.6vw,3.9rem);font-weight:900;line-height:1.12;letter-spacing:-0.02em;color:var(--text);max-width:980px;animation:fadeUp 0.7s 0.1s ease both;}
 h1 em{font-style:italic;color:var(--amber);display:block;}
-.hero-sub{max-width:600px;margin:1.8rem auto 0;font-size:1.1rem;color:var(--muted2);line-height:1.7;animation:fadeUp 0.7s 0.2s ease both;}
+.hero-sub{max-width:700px;margin:1.4rem auto 0;font-size:1.1rem;color:var(--muted2);line-height:1.7;animation:fadeUp 0.7s 0.2s ease both;}
 .hero-sub strong{color:var(--text);}
 .hero-actions{display:flex;align-items:center;gap:1rem;margin-top:2.8rem;flex-wrap:wrap;justify-content:center;animation:fadeUp 0.7s 0.3s ease both;}
 .btn-primary{background:var(--amber);color:#1a1200;font-size:1rem;font-weight:700;padding:0.85rem 2.2rem;border-radius:10px;text-decoration:none;display:flex;align-items:center;gap:8px;transition:background 0.2s,transform 0.15s,box-shadow 0.2s;box-shadow:0 4px 24px rgba(255,107,0,0.25);}
 .btn-primary:hover{background:var(--amber2);transform:translateY(-2px);box-shadow:0 8px 36px rgba(255,107,0,0.35);}
 .btn-secondary{background:transparent;color:var(--muted2);font-size:1rem;font-weight:500;padding:0.85rem 1.8rem;border-radius:10px;text-decoration:none;border:1px solid var(--border2);transition:border-color 0.2s,color 0.2s;}
 .btn-secondary:hover{border-color:var(--amber);color:var(--amber);}
+.hero-try{width:100%;max-width:640px;margin:1.9rem auto 0;animation:fadeUp 0.7s 0.3s ease both;}
+.hero-try label{display:block;font-size:0.95rem;font-weight:600;color:var(--text);margin-bottom:0.7rem;}
+.hero-try-row{display:flex;gap:0.6rem;}
+.hero-try input{flex:1;min-width:0;height:54px;padding:0 1.1rem;border-radius:10px;border:1px solid var(--border2);background:var(--card);color:var(--text);font:inherit;font-size:1rem;}
+.hero-try input::placeholder{color:var(--muted);}
+.hero-try input:focus-visible{outline:2px solid var(--amber);outline-offset:1px;border-color:var(--amber);}
+.hero-try button{height:54px;border:0;cursor:pointer;font-family:inherit;white-space:nowrap;justify-content:center;padding:0 1.6rem;}
+.hero-try p{margin-top:0.8rem;font-size:0.9rem;color:var(--muted2);}
+.hero-try+.hero-actions{margin-top:1.8rem;}
+@media(max-width:600px){.hero-try-row{flex-direction:column;}.hero-try input{flex:none;}.hero-try button{white-space:normal;}}
 .hero-note{margin-top:1.2rem;font-size:0.82rem;color:var(--muted);animation:fadeUp 0.7s 0.4s ease both;}
 
 /* DEMO CARD */
@@ -342,12 +352,17 @@ footer{background:var(--bg2);border-top:0.5mm solid var(--amber);padding:3.5rem 
     Новое: только ваши источники — каждый факт можно проследить до предоставленных материалов
   </div>
   <h1>Найдите тему. Соберите источники.<br><em>Опубликуйте книгу — на любом языке, в печати или в аудио.</em></h1>
-  <p class="hero-sub">TubeBook не транскрибирует — он <strong>пишет полноценную книгу</strong>. Начните с того, чтобы увидеть, <strong>что читатели действительно ищут</strong>, добавьте видео, статьи, документы или свою рукопись, выберите, насколько точно им следовать, и утвердите план до того, как будет написано хоть одно слово. <strong style="color:var(--amber2);">Новые аккаунты получают 50 бесплатных кредитов</strong> — хватит на ваш первый иллюстрированный лид-магнит. По умолчанию каждый факт в книге берётся <strong>из ваших источников и ниоткуда больше</strong>.</p>
+  <p class="hero-sub">TubeBook не расшифровывает — он <strong>пишет полноценную книгу</strong>. Добавьте видео, статьи, документы или свою рукопись, одобрите план до того, как будет написано первое слово, и по умолчанию каждый факт будет взят <strong>только из ваших источников</strong>.</p>
+  <form class="hero-try" action="https://app.tubebook.org/outline" method="get">
+    <label for="try-url">Вставьте ссылку на видео YouTube</label>
+    <div class="hero-try-row">
+      <input id="try-url" name="url" type="text" inputmode="url" autocomplete="off" required maxlength="300" dir="ltr" placeholder="https://www.youtube.com/watch?v=…">
+      <button type="submit" class="btn-primary">Показать, какая книга получится</button>
+    </div>
+    <p>Бесплатно и без аккаунта: TubeBook прочитает видео и покажет название и все главы.</p>
+  </form>
   <div class="hero-actions">
-    <a href="https://app.tubebook.org/signup" class="btn-primary">
-      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M15 10l-4 4-4-4"/><circle cx="12" cy="12" r="10"/></svg>
-      Создайте свою первую электронную книгу бесплатно
-    </a>
+    <a href="https://app.tubebook.org/signup" class="btn-secondary">Создайте свою первую электронную книгу бесплатно</a>
     <a href="#how-it-works" class="btn-secondary">Посмотрите, как это работает</a>
   </div>
   <p class="hero-note">Бесплатный план · 50 кредитов для старта · Без кредитной карты</p>
@@ -416,7 +431,7 @@ footer{background:var(--bg2);border-top:0.5mm solid var(--amber);padding:3.5rem 
         <div class="step-num">02</div>
         <div class="step-icon-wrap red-tint"><svg viewBox="0 0 24 24"><path d="M15 10l-4 4-4-4"/><circle cx="12" cy="12" r="10"/></svg></div>
         <h3>Добавьте источники</h3>
-        <p>Позвольте TubeBook отобрать до 25 видео, статей и документов по вашей теме — только те, которые он действительно может прочитать, — или добавьте свои: URL YouTube, веб-страницы, <strong>файлы Word, PowerPoint и PDF</strong> или вставьте целую рукопись на 500 страниц. До 25 источников на книгу.</p>
+        <p>Позвольте TubeBook отобрать до 25 видео, статей и документов по вашей теме — только те, которые он действительно может прочитать, — или добавьте свои: видео YouTube, целый плейлист или канал, веб-страницы, <strong>файлы Word, PowerPoint и PDF</strong> или вставьте целую рукопись на 500 страниц. До 25 источников на книгу.</p>
         <span class="step-badge">Новое</span>
       </div>
       <div class="step-card">
@@ -1004,6 +1019,14 @@ footer{background:var(--bg2);border-top:0.5mm solid var(--amber);padding:3.5rem 
       <details class="faq-item">
         <summary>Обязательно ли начинать с видео?</summary>
         <div class="faq-a"><p>Нет. Книгу можно создать из веб-статей, документов Word, презентаций PowerPoint и PDF-файлов, а также видео, и их можно смешивать в одной книге. Если у вас вообще нет темы, начните с трендовых досок и исследования тем — они покажут, что люди реально ищут, прежде чем вы потратите кредиты на написание.</p></div>
+      </details>
+      <details class="faq-item">
+        <summary>Можно ли сделать одну книгу из целого плейлиста или канала?</summary>
+        <div class="faq-a"><p>Да. Вставьте ссылку на плейлист или канал, отметьте нужные видео, и они станут одной книгой с единым планом. В книгу входит до 25 источников в зависимости от тарифа, а цена видна до начала.</p></div>
+      </details>
+      <details class="faq-item">
+        <summary>Можно ли увидеть, какой будет книга, до регистрации?</summary>
+        <div class="faq-a"><p>Да. Вставьте ссылку на видео вверху этой страницы, и TubeBook покажет название и главы, которые он бы написал, без аккаунта. Если план понравится, его можно сохранить и сделать по нему книгу.</p></div>
       </details>
       <details class="faq-item">
         <summary>Как долго хранятся мои книги?</summary>

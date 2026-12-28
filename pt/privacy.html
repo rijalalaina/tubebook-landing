@@ -142,7 +142,7 @@ footer { background: var(--bg2); border-top: 0.5mm solid var(--amber); padding: 
     <div class="breadcrumb"><a href="/pt/">Início</a><span>/</span>Política de Privacidade</div>
     <h1>Política de Privacidade</h1>
     <p class="page-lead">Como a TubeBook coleta, usa e protege suas informações quando você usa nosso site e aplicativos.</p>
-    <p class="page-meta">Última atualização: 26 de dezembro de 2026</p>
+    <p class="page-meta">Última atualização: 28 de dezembro de 2026</p>
   </div>
 
   <div class="toc-box">
@@ -184,6 +184,17 @@ footer { background: var(--bg2); border-top: 0.5mm solid var(--amber); padding: 
     <ul>
       <li>Endereço IP, informações do navegador e dispositivo, registros de data e hora.</li>
       <li>Eventos de uso (gerações iniciadas, créditos consumidos, erros).</li>
+      <li>Para a página do sumário gratuito, que não precisa de conta: o endereço do vídeo, o sumário que fizemos a partir dele e uma contagem de pedidos do seu endereço IP, para evitar abusos.</li>
+    </ul>
+    <h3>Leitores da página de um livro</h3>
+    <ul>
+      <li>Um autor pode publicar uma página para um livro e oferecer nela um capítulo ou o livro inteiro. Se você pedir, guardamos seu endereço de e-mail, o idioma da página e quando você pediu e confirmou.</li>
+      <li>O autor desse livro vê seu endereço e pode levá-lo para o próprio serviço de e-mail (Mailchimp, Kit ou Brevo). O autor decide o que escreve para você e responde por isso.</li>
+      <li>Nós enviamos apenas o e-mail com o seu link. Esse e-mail também traz um link que remove seu endereço da lista do livro. Um endereço que o autor já levou para o próprio serviço de e-mail precisa ser removido lá.</li>
+    </ul>
+    <h3>Convites</h3>
+    <ul>
+      <li>Se você se cadastrar pelo link de convite de alguém, guardamos qual conta convidou você, para que os dois lados recebam seus créditos. Quem convidou vê apenas quantas pessoas entraram e pagaram, nunca quem.</li>
     </ul>
   </div>
 
@@ -200,9 +211,11 @@ footer { background: var(--bg2); border-top: 0.5mm solid var(--amber); padding: 
   <p>Para gerar, editar, verificar ou traduzir e-books, o conteúdo relevante de suas fontes e do livro — transcrições de vídeo, texto extraído de páginas da web ou documentos, texto colado, texto de capítulos e instruções — é enviado aos provedores de modelos de IA configurados por meio de nossas integrações no servidor. Esses provedores processam o conteúdo para retornar o resultado solicitado e não usam conteúdo de API para treinar seus modelos sob os termos comerciais/de API aplicáveis.</p>
   <div class="card">
     <ul>
-      <li><strong>Supabase / Lovable Cloud</strong> — banco de dados, autenticação, armazenamento.</li>
+      <li><strong>Supabase</strong> — banco de dados, autenticação, armazenamento.</li>
       <li><strong>Stripe</strong> — pagamentos e gerenciamento de assinaturas.</li>
       <li><strong>Cloudflare</strong> — hospedagem, runtime de borda, proteção contra DDoS e os modelos de IA usados para ilustrações de capítulos e narração premium.</li>
+      <li><strong>Brevo</strong> — envio de e-mails.</li>
+      <li><strong>Supadata</strong> — leitura das legendas dos vídeos do YouTube. Recebe o endereço do vídeo e nada sobre você.</li>
       <li><strong>Google</strong> — geração de texto e imagem Gemini quando selecionado ou usado como fallback.</li>
       <li><strong>DeepSeek</strong> e <strong>Anthropic</strong> — geração de texto, edição ou revisão de qualidade quando configurados pela TubeBook.</li>
     </ul>
@@ -250,12 +263,14 @@ footer { background: var(--bg2); border-top: 0.5mm solid var(--amber); padding: 
     <li>Ebooks gerados são mantidos <strong>até você apagá-los</strong> ou até sua conta ser excluída. Apagar um livro no aplicativo também apaga os arquivos dele do nosso armazenamento.</li>
     <li>Narração de audiolivro &mdash; os masters sem perda e tudo o que for construído a partir deles &mdash; é mantida e excluída <strong>junto com o livro</strong> a que pertence. O áudio não é mantido por mais tempo que o ebook.</li>
     <li>Os resultados da pesquisa de tópico são armazenados em cache por <strong>14 dias</strong>, após os quais o mesmo nicho é pesquisado novamente. O registro armazenado de suas próprias pesquisas anteriores permanece disponível na sua conta até que você a exclua.</li>
+    <li>Os endereços de e-mail dos leitores são mantidos até que o leitor ou o autor os remova, ou até que o livro ou a conta do autor seja excluída.</li>
     <li>Registros de conta e cobrança são retidos enquanto sua conta estiver ativa e conforme exigido por lei (geralmente até 7 anos para faturas).</li>
     <li>Você pode solicitar a exclusão da sua conta a qualquer momento (consulte a Seção 7).</li>
   </ul>
 
   <h2 id="s5"><span class="sec-num">05</span>Cookies</h2>
   <p>Usamos cookies estritamente necessários para autenticação e gerenciamento de sessão, e cookies analíticos mínimos para entender o uso do produto. Não executamos rastreadores de publicidade de terceiros.</p>
+  <p>Se você abrir um link de convite, um cookie lembra por <strong>30 dias</strong> qual foi o convite. Ele serve apenas para creditar os dois lados se você se cadastrar.</p>
 
   <h2 id="s6"><span class="sec-num">06</span>Segurança</h2>
   <p>Usamos TLS em trânsito, criptografia em repouso, acesso a banco de dados com escopo (segurança em nível de linha) e credenciais de servidor com privilégios mínimos. Nenhum sistema é perfeitamente seguro; se você acredita que sua conta foi comprometida, entre em contato conosco imediatamente em <a href="mailto:support@tubebook.org">support@tubebook.org</a>.</p>

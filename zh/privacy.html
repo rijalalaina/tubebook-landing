@@ -142,7 +142,7 @@ footer { background: var(--bg2); border-top: 0.5mm solid var(--amber); padding: 
     <div class="breadcrumb"><a href="/zh/">首页</a><span>/</span>隐私政策</div>
     <h1>隐私政策</h1>
     <p class="page-lead">当您使用我们的网站和应用时，TubeBook 如何收集、使用和保护您的信息。</p>
-    <p class="page-meta">最后更新：2026年12月26日</p>
+    <p class="page-meta">最后更新：2026年12月28日</p>
   </div>
 
   <div class="toc-box">
@@ -184,6 +184,17 @@ footer { background: var(--bg2); border-top: 0.5mm solid var(--amber); padding: 
     <ul>
       <li>IP地址、浏览器和设备信息、日志时间戳。</li>
       <li>使用事件（生成的开始、消耗的积分、错误）。</li>
+      <li>对于无需账户的免费提纲页面：视频地址、我们据此生成的提纲，以及来自您 IP 地址的请求次数（用于防止滥用）。</li>
+    </ul>
+    <h3>图书页面的读者</h3>
+    <ul>
+      <li>作者可以为一本书发布页面，并在其中提供一章或整本书。如果您索取，我们会存储您的电子邮箱地址、页面语言，以及您索取和确认的时间。</li>
+      <li>该书作者可以看到您的地址，并可将其转入自己的邮件服务（Mailchimp、Kit 或 Brevo）。给您写什么由作者决定，并由作者负责。</li>
+      <li>我们只会给您发送包含您的链接的邮件。该邮件中还有一个链接，可将您的地址从该书的名单中移除。如果作者已将地址转入自己的邮件服务，则需要在那里移除。</li>
+    </ul>
+    <h3>邀请</h3>
+    <ul>
+      <li>如果您通过他人的邀请链接注册，我们会存储是哪个账户邀请了您，以便双方都能获得积分。邀请您的人只能看到有多少人加入和付费，看不到具体是谁。</li>
     </ul>
   </div>
 
@@ -200,9 +211,11 @@ footer { background: var(--bg2); border-top: 0.5mm solid var(--amber); padding: 
   <p>为了生成、编辑、检查或翻译电子书，您的源和书籍的相关内容——视频转录、提取的网页或文档文本、粘贴的文本、章节文本和指令——会通过我们的服务器端集成发送给配置的AI模型提供商。这些提供商处理内容以返回请求的结果，并且根据适用的业务/API条款，不会使用API内容来训练他们的模型。</p>
   <div class="card">
     <ul>
-      <li><strong>Supabase / Lovable Cloud</strong>——数据库、身份验证、存储。</li>
+      <li><strong>Supabase</strong>——数据库、身份验证、存储。</li>
       <li><strong>Stripe</strong>——支付和订阅管理。</li>
       <li><strong>Cloudflare</strong>——托管、边缘运行时、DDoS 保护，以及用于章节插图和高级旁白的 AI 模型。</li>
+      <li><strong>Brevo</strong>——发送电子邮件。</li>
+      <li><strong>Supadata</strong>——读取 YouTube 视频的字幕。它只接收视频地址，不会收到任何关于您的信息。</li>
       <li><strong>Google</strong>——Gemini 文本和图像生成（当选中或作为后备时）。</li>
       <li><strong>DeepSeek</strong> 和 <strong>Anthropic</strong>——当 TubeBook 配置时用于文本生成、编辑或质量审查。</li>
     </ul>
@@ -250,12 +263,14 @@ footer { background: var(--bg2); border-top: 0.5mm solid var(--amber); padding: 
     <li>生成的电子书会一直保留，<strong>直到您将其删除</strong>或您的账户被删除为止。在应用中删除一本书时，其文件也会从我们的存储中删除。</li>
     <li>有声书旁白——无损母带及其衍生的所有内容——会<strong>与其所属书籍一起</strong>保留和删除。音频不会比电子书保留更长时间。</li>
     <li>主题研究结果缓存<strong>14 天</strong>，之后同一利基将重新研究。您自己过去搜索的存储记录在您的账户中保持可用，直到您删除账户。</li>
+    <li>读者的电子邮箱地址会一直保留，直到读者或作者将其移除，或该书或作者账户被删除。</li>
     <li>账户和账单记录在您的账户活跃期间以及法律要求的时间内保留（通常最多7年，用于发票）。</li>
     <li>您可以随时请求删除您的账户（见第7节）。</li>
   </ul>
 
   <h2 id="s5"><span class="sec-num">05</span>Cookie</h2>
   <p>我们使用严格必要的cookie进行身份验证和会话管理，并使用最少的分析cookie来了解产品使用情况。我们不运行第三方广告跟踪器。</p>
+  <p>如果您打开邀请链接，一个 cookie 会在 <strong>30 天</strong>内记住是哪个邀请。它仅用于在您注册后为双方发放积分。</p>
 
   <h2 id="s6"><span class="sec-num">06</span>安全</h2>
   <p>我们在传输中使用TLS，静态加密，作用域数据库访问（行级安全），以及最小权限服务器凭据。没有系统是完美安全的；如果您认为您的账户已被入侵，请立即通过以下方式联系我们： <a href="mailto:support@tubebook.org">support@tubebook.org</a>.</p>
